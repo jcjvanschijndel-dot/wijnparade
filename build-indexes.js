@@ -2309,6 +2309,7 @@ Aantallen: ${cnt('wijnhuis')} wijnhuizen, ${cnt('wijnbar')} wijnbars, ${cnt('res
 - [Alle locaties](${SITE_URL}/locaties): alle adressen per land
 - [Wijn en eten](${SITE_URL}/wijn-spijs): welke wijn bij welk gerecht, en omgekeerd
 - [Value Score](${SITE_URL}/value-score): wijnen beoordeeld op prijs-kwaliteit
+- [Studiehulp](${SITE_URL}/studiehulp/): gratis oefenvragen en proeftoetsen voor SDEN niveau 2 en 3, ook bruikbaar voor WSET Level 2 en 3
 ${articles.length ? `- [Artikelen](${SITE_URL}/artikelen): artikelen over wijnreizen en wijnadressen\n` : ''}- [English version](${SITE_URL}/en/): the same guide in English
 
 ## Reisgidsen per land
