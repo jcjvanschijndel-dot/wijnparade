@@ -2492,6 +2492,7 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
       <a href="/wijnkaart">Wijnkaart</a>
       <a href="/wijnreizen">Reisgidsen</a>
       <a href="/wijn-spijs">Wijn &amp; spijs</a>
+      <a href="/studiehulp/">Studiehulp</a>
     </nav>
     ${shopBtn()}${igFollowBtn()}
     ${alt ? EN.langMenu('nl', alt.nlPath, alt.enPath) : ''}
