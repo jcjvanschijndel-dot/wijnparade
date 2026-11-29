@@ -2,8 +2,7 @@
 
 Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communiceer in het **Nederlands**.
 
-- **wijn-parade.nl:** Nederlands, merk "de_wijnparade", Instagram @de_wijnparade
-- **winehotspotter.com:** Engels, merk "WineHotspotter" (aan elkaar), Instagram @winehotspotter
+- **wijn-parade.nl:** Nederlands, merk "de_wijnparade", Instagram @de_wijnparade. De Engelse vertaling staat op `wijn-parade.nl/en/`, op hetzelfde domein (winehotspotter.com, de eerdere losse Engelse site, is per november 2026 stopgezet).
 
 ## Werkwijze met de eigenaar
 
@@ -29,14 +28,11 @@ Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communicee
   `git checkout -q index.html wijnkaart.html wijnreizen.html content/locations/_index.json content/regions/_index.json && git clean -fdq && rm -rf dist-en`
   Draai nooit twee keer achter elkaar een build zonder eerst terug te zetten. Dan krijg je "EN-versie van index.html: tekst niet gevonden".
 - **Front matter:** een eigen parser, dus alleen vlakke velden. `awards` moet het laatste veld zijn.
-- **Netlify:** twee sites op dezelfde repository.
-  - wijnparade publiceert `.`.
-  - winehotspotter publiceert `dist-en`.
-  - `netlify.toml` mag geen `publish` bevatten.
+- **Netlify:** één site (wijnparade), publiceert de hoofdmap `.`. De aparte winehotspotter.com-site (die `dist-en` publiceerde) is stopgezet.
 - **site-config.json**
-  - `en_site`: domein, merk, Instagram, `live`, `analytics_id` (G-T6DRT0Y3PL) en `pinterest_verify`.
+  - `en_site`: domein, merk, Instagram, `live`, `analytics_id` (G-T6DRT0Y3PL) en `pinterest_verify`. `live` staat op `false`: de build maakt `dist-en/` nog wel aan (met noindex), maar dat wordt niet gepubliceerd en de `/en/`-pagina's op wijn-parade.nl zelf redirecten niet door naar een ander domein.
   - `nl_site.pinterest_verify`.
-- **Engelse site:** foto's en `/content/*` worden via een proxy van wijn-parade.nl gehaald (`dist-en/_redirects`). Alle `/en/`-adressen sturen met een 301 door naar winehotspotter.com.
+- **Engelse site:** zit gewoon onder `/en/` op wijn-parade.nl, als normale pagina's zonder noindex of redirect. Zet `en_site.live` niet terug op `true` tenzij er opnieuw een apart Engels domein komt.
 - **Affiliate:** `affiliate.json`. Booking via `link_template` (deeplink met {url} en {sid}); Winalist via `params` (UTM-parameters achter elke `winalist_url`), met een vermelding onder de knop.
 - **Coördinaten:** bij nieuwe locaties direct lat/lng invullen. Haal ze op via de eigen functie:
   `curl -s -X POST https://wijn-parade.nl/.netlify/functions/geocode -H 'Content-Type: application/json' -d '{"address":"<adres>"}'`
@@ -49,8 +45,8 @@ Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communicee
 
 ## Nog open (november 2026)
 
-- Booking-affiliatelink (via CJ) instellen in `affiliate.json` zodra de eigenaar is goedgekeurd. winehotspotter.com moet daar ook als site worden aangemeld.
-- Winalist: krijgt winehotspotter.com een eigen code, dan per site aparte UTM-parameters gebruiken (nu `dewijnparade` voor beide).
+- Booking-affiliatelink (via CJ) instellen in `affiliate.json` zodra de eigenaar is goedgekeurd.
+- Winalist: nu `dewijnparade` als UTM-parameter voor alle `winalist_url`'s.
 - Winalist-locaties: de selectie van 156 wijnhuizen (minstens 50 reviews, 4,6 of hoger) is in zes groepen toegevoegd (155 nieuwe locaties; Finca Bell-lloc stond er al als Brugarol). Foto's: de hoofdfoto van de Winalist-pagina (og:image, via media.winalist.com); de eigenaar heeft daar toestemming voor van Winalist. De volledige lijst van ruim 1.200 Winalist-wijnhuizen is op dezelfde manier op te halen uit sitemap_pages.xml en de regiopagina's van winalist.com.
 - Regiogids Elzas voorstellen (18 locaties, nog geen gids). Terres des Templiers (Banyuls) valt door het kaartvak in de gids Costa Brava in plaats van Languedoc-Roussillon.
 - Onderscheidingen van de nieuwe Winalist-locaties: later in één keer opzoeken (skill `onderscheidingen`), niet per groep.
