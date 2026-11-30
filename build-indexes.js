@@ -314,6 +314,8 @@ function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typ
   <meta property="og:description" content="${metaDesc.replace(/"/g,'&quot;')}">
   <meta property="og:image" content="${image}">
   <meta property="og:url" content="${pageUrl}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${image}">
   <link rel="canonical" href="${pageUrl}">
   <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>
   ${headExtra}
@@ -2477,6 +2479,8 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   <meta property="og:description" content="${escHtml(description)}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${SITE_URL}/profile-photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE_URL}/profile-photo.jpg">
   <link rel="canonical" href="${canonical}">
   ${alt ? EN.altLinks(alt.nlPath, alt.enPath) : ''}
   <link rel="preconnect" href="https://fonts.googleapis.com">
