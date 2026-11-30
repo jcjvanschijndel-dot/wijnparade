@@ -1,14 +1,14 @@
 ---
-title: "SDEN of WSET: welk wijnexamen past bij jou?"
+title: "SDEN, WSET of SVH: welk wijnexamen past bij jou?"
 description: "Het verschil tussen SDEN en WSET, wat elk niveau precies inhoudt, en hoe je er gratis voor kunt oefenen."
 date: 2026-11-29
 image: /uploads/sden-wset-examen.webp
 locations: []
-title_en: "SDEN or WSET: which wine exam suits you?"
+title_en: "SDEN, WSET or SVH: which wine exam suits you?"
 slug_en: sden-wset-difference
 description_en: "The difference between SDEN and WSET, what each level actually involves, and how to practise for free."
 body_en: |-
-  Anyone serious about wine soon runs into two names: SDEN and WSET. Both offer a step-by-step series of exams, but they differ in structure, origin and what you can do with them. Here's what each level actually involves, and how they relate to one another.
+  Anyone serious about wine soon runs into three names: SDEN, WSET and SVH. All three offer a step-by-step series of exams, but they differ in structure, origin and what you can do with them. Here's what each level actually involves, and how they relate to one another.
 
   ## What is SDEN?
 
@@ -51,7 +51,7 @@ body_en: |-
   Whether you're studying for SDEN 2, SDEN 3 or WSET Level 2/3: De Wijnparade's [study help](/en/studiehulp/) lets you practise for free with hundreds of multiple-choice questions per topic, each with an explanation, plus mock exams per level. The study help follows SDEN content, not the SVH exams.
 draft: false
 ---
-Wie serieus met wijn bezig wil, komt al snel twee namen tegen: SDEN en WSET. Allebei bieden ze een stapsgewijze reeks examens, maar ze verschillen in opzet, herkomst en wat je er precies mee kunt. Dit is wat elk niveau inhoudt, en hoe ze zich tot elkaar verhouden.
+Wie serieus met wijn bezig wil, komt al snel drie namen tegen: SDEN, WSET en SVH. Alle drie bieden ze een stapsgewijze reeks examens, maar ze verschillen in opzet, herkomst en wat je er precies mee kunt. Dit is wat elk niveau inhoudt, en hoe ze zich tot elkaar verhouden.
 
 ## Wat is SDEN?
 
