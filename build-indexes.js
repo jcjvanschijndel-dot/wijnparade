@@ -900,6 +900,9 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
   <meta property="og:description" content="${metaDesc.replace(/"/g,'&quot;')}">
   <meta property="og:url" content="${pageUrl}">
   <meta property="og:type" content="article">
+  ${bgImage ? `<meta property="og:image" content="${SITE_URL}${bgImage}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE_URL}${bgImage}">` : ''}
   <link rel="canonical" href="${pageUrl}">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'TouristDestination', name, description, url: pageUrl }).replace(/</g, '\\u003c')}</script>
   <script type="application/ld+json">${JSON.stringify(itemList).replace(/</g, '\\u003c')}</script>
