@@ -409,7 +409,7 @@ const typeLabels = {
 
 const sitemapUrls = [
     `${SITE_URL}/`, `${SITE_URL}/wijnkaart`, `${SITE_URL}/value-score`,
-    `${SITE_URL}/wijnreizen`, `${SITE_URL}/shop`, `${SITE_URL}/studiehulp/`,
+    `${SITE_URL}/wijnreizen`, `${SITE_URL}/shop`, `${SITE_URL}/studiehulp/`, `${SITE_URL}/wijnquiz/`,
 ];
 
 for (const file of locationFiles) {
@@ -2315,6 +2315,7 @@ Aantallen: ${cnt('wijnhuis')} wijnhuizen, ${cnt('wijnbar')} wijnbars, ${cnt('res
 - [Wijn en eten](${SITE_URL}/wijn-spijs): welke wijn bij welk gerecht, en omgekeerd
 - [Value Score](${SITE_URL}/value-score): wijnen beoordeeld op prijs-kwaliteit
 - [Studiehulp](${SITE_URL}/studiehulp/): gratis oefenvragen en proeftoetsen voor SDEN niveau 2 en 3, ook bruikbaar voor WSET Level 2 en 3
+- [Wijnquiz](${SITE_URL}/wijnquiz/): gratis wijnquiz met 150 leuke vragen in 5 rondes, voor een wijnavond of pubquiz
 ${articles.length ? `- [Artikelen](${SITE_URL}/artikelen): artikelen over wijnreizen en wijnadressen\n` : ''}- [English version](${SITE_URL}/en/): the same guide in English
 
 ## Reisgidsen per land

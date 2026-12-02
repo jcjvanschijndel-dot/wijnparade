@@ -23,7 +23,7 @@ Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communicee
 
 ## Techniek
 
-- **Build:** `bash build.sh` draait `geocode-missing.js`, dan `build-indexes.js` (alle NL- en /en/-pagina's) en dan `build-en-site.js` (Engelse site in `dist-en/`).
+- **Build:** `bash build.sh` draait `geocode-missing.js`, dan `build-wijnquiz.js` (maakt `wijnquiz/index.html` uit `studiehulp/index.html`; de quizvragen staan daar in `const QZ`), dan `build-indexes.js` (alle NL- en /en/-pagina's) en dan `build-en-site.js` (Engelse site in `dist-en/`).
 - **Na een lokale build** wijzigt de build bestanden die in git staan. Zet die terug en ruim op:
   `git checkout -q index.html wijnkaart.html wijnreizen.html content/locations/_index.json content/regions/_index.json && git clean -fdq && rm -rf dist-en`
   Draai nooit twee keer achter elkaar een build zonder eerst terug te zetten. Dan krijg je "EN-versie van index.html: tekst niet gevonden".
