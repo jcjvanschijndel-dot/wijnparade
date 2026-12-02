@@ -3,5 +3,6 @@
 # This runs during Netlify build so the site loads content locally (no GitHub API needed)
 
 node geocode-missing.js
+node build-wijnquiz.js
 node build-indexes.js
 node build-en-site.js
