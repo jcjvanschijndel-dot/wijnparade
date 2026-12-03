@@ -58,6 +58,10 @@ seo += '</section>';
 swap(/<section class="seo"[\s\S]*?<\/section>/, seo, 'seo-sectie');
 
 swap(/<div class="brand">(<a [^>]*>de_wijnparade<\/a>) <span>studiehulp<\/span><\/div>/, '<div class="brand">$1 <span>wijnquiz</span></div>', 'brand');
+swap(/<h2 id="gt">[^<]*<\/h2>/, '<h2 id="gt">Welkom bij de wijnquiz van De Wijnparade</h2>', 'gate-titel');
+swap(/<p>Deze studiehulp is gratis\./, '<p>Deze wijnquiz is gratis.', 'gate-tekst');
+swap(/en hoor je als eerste over nieuwe vragen\./, 'en hoor je als eerste over nieuwe quizvragen.', 'gate-tekst2');
+swap(/>Verder naar de studiehulp</, '>Verder naar de wijnquiz<', 'gate-knop');
 swap(/let level="sden3";/, 'let level="quiz";', 'level');
 
 fs.mkdirSync(path.join(__dirname, 'wijnquiz'), { recursive: true });
