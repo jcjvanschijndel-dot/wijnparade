@@ -6,3 +6,4 @@ node geocode-missing.js
 node build-wijnquiz.js
 node build-indexes.js
 node build-en-site.js
+node inject-follow-bar.js
