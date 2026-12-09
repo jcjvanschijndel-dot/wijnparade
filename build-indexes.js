@@ -2816,6 +2816,7 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   const redirectLines = [];
   const addRedirect = (from, to) => {
     for (const f of new Set([from, encodeURI(from)])) {
+      if (f.includes(' ')) continue; // ongeldig in _redirects (witruimte scheidt de kolommen)
       redirectLines.push(`${f} ${to} 301`, `${f}.html ${to} 301`);
     }
   };
