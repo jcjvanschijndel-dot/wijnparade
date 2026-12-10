@@ -155,6 +155,14 @@ if (nlCfg.pinterest_verify) {
     fs.writeFileSync(home, h.replace('<head>', `<head>\n  <meta name="p:domain_verify" content="${nlCfg.pinterest_verify}"/>`));
   }
 }
+// Google Business Profile: wijn-parade.nl claimen (meta-tag op de Nederlandse homepage)
+if (nlCfg.business_profile_verify) {
+  const home = path.join(ROOT, 'index.html');
+  const h = fs.readFileSync(home, 'utf8');
+  if (!h.includes('business-profile-verification')) {
+    fs.writeFileSync(home, h.replace('<head>', `<head>\n  <meta name="business-profile-verification" content="${nlCfg.business_profile_verify}">`));
+  }
+}
 // De map dist-en/ hoort niet op wijn-parade.nl
 let nlR = nlRedirects.trimEnd() + '\n\n# Uitvoer van de Engelse site niet tonen op wijn-parade.nl\n/dist-en/*  /dist-en-niet-gevonden  404!\n';
 if (LIVE) {
