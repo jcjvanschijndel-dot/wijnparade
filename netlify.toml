@@ -7,6 +7,10 @@
 [build.environment]
   NODE_VERSION = "18"
 
+# Elke nacht om 04:00 (UTC) opnieuw bouwen, zodat wijzigingen in de wijnquiz-sheet live komen
+[functions."nightly-build"]
+  schedule = "0 4 * * *"
+
 # Headers for security
 [[headers]]
   for = "/*"
