@@ -23,9 +23,9 @@ Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communicee
 
 ## Techniek
 
-- **Build:** `bash build.sh` draait `geocode-missing.js`, dan `build-wijnquiz.js` (maakt `wijnquiz/index.html` uit `studiehulp/index.html`; de quizvragen staan daar in `const QZ`), dan `build-indexes.js` (alle NL- en /en/-pagina's), dan `build-en-site.js` (Engelse site in `dist-en/`) en tot slot `inject-follow-bar.js` (zet de Instagram-volgbalk `/follow-bar.js` in elke pagina behalve de studiehulp en de wijnquiz).
+- **Build:** `bash build.sh` draait `geocode-missing.js`, dan `build-quiz-from-sheet.js` (haalt de wijnquizvragen uit de Google Sheet "Wijnquiz – 150 vragen ter controle", tabblad "Wijnquiz", en zet ze in `const QZ` in `studiehulp/index.html`; alleen rijen met Live = ja, weetjes alleen met Weetje live = ja; lukt het niet, dan blijft de bestaande quiz staan), dan `build-wijnquiz.js` (maakt `wijnquiz/index.html` uit `studiehulp/index.html`; de quizvragen staan daar in `const QZ`), dan `build-indexes.js` (alle NL- en /en/-pagina's), dan `build-en-site.js` (Engelse site in `dist-en/`) en tot slot `inject-follow-bar.js` (zet de Instagram-volgbalk `/follow-bar.js` in elke pagina behalve de studiehulp en de wijnquiz).
 - **Na een lokale build** wijzigt de build bestanden die in git staan. Zet die terug en ruim op:
-  `git checkout -q index.html wijnkaart.html wijnreizen.html install.html shop.html value-score.html content/locations/_index.json content/regions/_index.json && git clean -fdq && rm -rf dist-en`
+  `git checkout -q studiehulp/index.html index.html wijnkaart.html wijnreizen.html install.html shop.html value-score.html content/locations/_index.json content/regions/_index.json && git clean -fdq && rm -rf dist-en`
   Draai nooit twee keer achter elkaar een build zonder eerst terug te zetten. Dan krijg je "EN-versie van index.html: tekst niet gevonden".
 - **Front matter:** een eigen parser, dus alleen vlakke velden. `awards` moet het laatste veld zijn.
 - **Netlify:** één site (wijnparade), publiceert de hoofdmap `.`. De aparte winehotspotter.com-site (die `dist-en` publiceerde) is stopgezet.
