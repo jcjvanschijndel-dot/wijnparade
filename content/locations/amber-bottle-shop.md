@@ -24,4 +24,8 @@ description_en: >-
   You can taste before you buy, or have a glass at the bar. Besides wine they sell cider and alcohol-free drinks. Recommended for anyone in Antwerp who wants to discover natural wine with advice from people who know the makers personally.
 image: /uploads/amber-bottle-shop.webp
 website: https://amberbottleshop.com/
+seo_title: "Amber Bottle Shop Antwerpen – natuurwijnwinkel met 400+ flessen"
+seo_title_en: "Amber Bottle Shop Antwerp – natural wine shop with 400+ bottles"
+meta_description: "Amber Bottle Shop in Antwerpen: natuurwijnwinkel met meer dan 400 flessen, eigen import via Trubel en proeven voordat je koopt aan de bar."
+meta_description_en: "Amber Bottle Shop in Antwerp: natural wine shop with 400+ bottles, direct imports via Trubel, and tastings at the bar before you buy."
 ---
