@@ -1001,6 +1001,17 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
 // ============================================================
 // ARTIKELEN: eenvoudige markdown naar HTML en het artikel-template
 // ============================================================
+// AdSense in-article-advertentie, halverwege elk artikel (NL en EN).
+const AD_SLOT_ARTICLE = '<ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-8489437464070051" data-ad-slot="7911279911"></ins>\n<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>';
+function injectMidArticleAd(html) {
+  const blocks = html.split('\n');
+  if (blocks.length < 4) return html; // te kort voor een advertentie halverwege
+  let mid = Math.floor(blocks.length / 2);
+  while (mid < blocks.length - 1 && !blocks[mid].startsWith('<p>')) mid++;
+  blocks.splice(mid + 1, 0, AD_SLOT_ARTICLE);
+  return blocks.join('\n');
+}
+
 // Ondersteunt: ## en ### koppen, alinea's, lijsten (- en 1.), > citaat,
 // **vet**, *cursief*, [link](url) en ![foto](pad).
 function mdToHtml(md) {
@@ -2213,12 +2224,12 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     for (const a of articles) {
       const nlP = nlArticlePath(a), enP = enArticlePath(a);
       fs.writeFileSync(path.join(__dirname, nlP.slice(1) + '.html'), renderArticlePage({
-        title: a.title, seoTitle: String(a.seo_title || '').trim(), description: a.description || '', metaDesc: String(a.meta_description || '').replace(/\s+/g, ' ').trim(), date: a.date, image: a.image, bodyHtml: injectStayBlocks(mdToHtml(a.body), 'nl'),
+        title: a.title, seoTitle: String(a.seo_title || '').trim(), description: a.description || '', metaDesc: String(a.meta_description || '').replace(/\s+/g, ' ').trim(), date: a.date, image: a.image, bodyHtml: injectStayBlocks(injectMidArticleAd(mdToHtml(a.body)), 'nl'),
         pageUrl: SITE_URL + nlP, logoHref: '/', relatedHtml: articleRelated(a, 'nl'),
         afterHeader: breadcrumb([{ name: 'Home', path: '/' }, NL_ART, { name: a.title }]) }));
       if (hasEn(a)) {
         fs.writeFileSync(path.join(__dirname, enP.slice(1) + '.html'), renderArticlePage({
-          lang: 'en', title: a.title_en, description: a.description_en || '', date: a.date, image: a.image, bodyHtml: injectStayBlocks(mdToHtml(a.body_en), 'en'),
+          lang: 'en', title: a.title_en, description: a.description_en || '', date: a.date, image: a.image, bodyHtml: injectStayBlocks(injectMidArticleAd(mdToHtml(a.body_en)), 'en'),
           pageUrl: SITE_URL + enP, logoHref: '/en/', relatedHtml: articleRelated(a, 'en'),
           headExtra: altLinks(nlP, enP), headerExtra: langMenu('en', nlP, enP),
           afterHeader: breadcrumb([HOME_EN, EN_ART, { name: a.title_en }], 'en') }));
