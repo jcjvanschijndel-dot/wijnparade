@@ -246,7 +246,7 @@ const isQ=id=>/^q[1-5]$/.test(id);
 const QHOME=location.pathname.startsWith("/wijnquiz");
 const QK=id=>"quiz:"+id;
 const LVINFO={quiz:{s:"Geen examen, gewoon leuke wijnvragen. Voor een wijnavond met vrienden of je eigen pubquiz.",m:"5 quizzen van 30 vragen over wijnrecords, wijn in films en muziek, beroemdheden met een eigen wijngoed, fabels en Champagne. Elke vraag heeft drie antwoordopties en een korte uitleg met het verhaal erachter. Speel samen op je telefoon of lees de vragen voor."},sden2:{s:"Voor SDEN 2, en een goede oefening voor de meerkeuze van WSET 2.",m:"Het SDEN 2-examen heeft 50 meerkeuzevragen in 60 minuten en je bent geslaagd bij 60% (30 goed). WSET 2 vraagt daarnaast de SAT-proefmethode en de kenmerken van de 8 belangrijkste druiven. Dat laatste oefen je hier met vragen over zuur en aroma. Dit is geen officieel examenmateriaal."},sden3:{s:"Voor SDEN 3, en als meerkeuze-oefening voor WSET 3.",m:"Het SDEN 3-examen heeft 60 meerkeuzevragen en je bent geslaagd bij 60% (36 goed). Op het echte examen herken je ook 2 van de 6 wijnen. WSET 3 vraagt daarnaast open vragen en het proeven met de SAT-methode. Dat oefen je hier niet. Dit is geen officieel examenmateriaal."}};
-const LEVELS=[{id:"sden2",t:"Niveau 2",s:"SDEN 2 · ook handig voor WSET 2"},{id:"sden3",t:"Niveau 3",s:"SDEN 3 · ook handig voor WSET 3 (alleen meerkeuze)"},{id:"quiz",t:"Quizvragen",s:"Wijnquiz voor een wijnavond of pubquiz"}];
+const LEVELS=[{id:"sden2",t:"Niveau 2",s:"SDEN 2 · ook handig voor WSET 2"},{id:"sden3",t:"Niveau 3",s:"SDEN 3 · ook handig voor WSET 3 (alleen meerkeuze)"}];
 let level="sden3";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -354,6 +354,7 @@ function result(){
  let h=location.hash.slice(1);
  if(QHOME) level="quiz";
  if(h.startsWith("s2")){level="sden2";h=h.replace(/^s2-?/,"")}
+ if(!QHOME&&(h==="quiz"||isQ(h))){location.replace("/wijnquiz/"+(isQ(h)?"#"+h:""));return}
  if(h==="quiz"||isQ(h)) level="quiz";
  tabs();
  if(level==="quiz") isQ(h)?start(h):quizzen();
