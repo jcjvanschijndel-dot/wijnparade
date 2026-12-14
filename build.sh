@@ -7,3 +7,4 @@ node build-wijnquiz.js
 node build-indexes.js
 node build-en-site.js
 node inject-follow-bar.js
+node inject-adsense.js
