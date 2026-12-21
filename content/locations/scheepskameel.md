@@ -16,7 +16,7 @@ description: >-
   referenties, samengesteld door sommeliers Floris de Hingh en Rens
   Morshuis. Scheepskameel heeft daarvoor zelfs een eigen importbedrijf,
   Wijnkameel. Michelin kende het restaurant een Bib Gourmand toe. Een
-  aanrader voor wie tijdens een bezoek aan Amsterdam-Oost Duitse wijn wil
+  aanrader voor wie tijdens een bezoek aan Amsterdam-Centrum Duitse wijn wil
   ontdekken bij een eerlijke, product-gedreven keuken.
 image: /uploads/scheepskameel.webp
 website: https://scheepskameel.nl/
@@ -32,7 +32,7 @@ description_en: >-
   two hundred references, put together by sommeliers Floris de Hingh and
   Rens Morshuis. Scheepskameel even has its own import business for this,
   Wijnkameel. Michelin awarded the restaurant a Bib Gourmand. Recommended
-  for anyone visiting Amsterdam-Oost who wants to discover German wine
+  for anyone visiting Amsterdam-Centrum who wants to discover German wine
   alongside honest, produce-driven cooking.
 awards:
   - name: "Michelin"
