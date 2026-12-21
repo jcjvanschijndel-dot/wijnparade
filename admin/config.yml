@@ -232,6 +232,25 @@ collections:
       - {label: "Titel voor Google Engels (optioneel)", name: "seo_title_en", widget: "string", required: false}
       - {label: "Korte tekst Engels (optioneel, voor /en/wine-travel)", name: "short_description_en", widget: "text", required: false}
       - {label: "Achtergrondfoto (optioneel; licht op de achtergrond van de gids en de typepagina's)", name: "bg_image", widget: "image", required: false}
+      - {label: "Tekst voor Google (optioneel; anders automatisch)", name: "meta_description", widget: "text", required: false}
+      - {label: "Tekst voor Google Engels (optioneel)", name: "meta_description_en", widget: "text", required: false}
+      - {label: "H1 op de pagina (optioneel; anders automatisch 'Wijntips <stad>'/'Wijnreis <regio>')", name: "h1", widget: "string", required: false}
+      - {label: "H1 op de pagina Engels (optioneel)", name: "h1_en", widget: "string", required: false}
+      - {label: "Intro (optioneel; markdown, vervangt de omschrijving direct onder de H1)", name: "intro", widget: "markdown", required: false}
+      - {label: "Intro Engels (optioneel)", name: "intro_en", widget: "markdown", required: false}
+      - {label: "Aanrader 1 (optioneel; vorm '<locatie-slug> | zin over waarom')", name: "aanrader_1", widget: "string", required: false}
+      - {label: "Aanrader 1 Engels", name: "aanrader_1_en", widget: "string", required: false}
+      - {label: "Aanrader 2", name: "aanrader_2", widget: "string", required: false}
+      - {label: "Aanrader 2 Engels", name: "aanrader_2_en", widget: "string", required: false}
+      - {label: "Aanrader 3", name: "aanrader_3", widget: "string", required: false}
+      - {label: "Aanrader 3 Engels", name: "aanrader_3_en", widget: "string", required: false}
+      - {label: "Aanrader 4", name: "aanrader_4", widget: "string", required: false}
+      - {label: "Aanrader 4 Engels", name: "aanrader_4_en", widget: "string", required: false}
+      - {label: "Aanrader 5", name: "aanrader_5", widget: "string", required: false}
+      - {label: "Aanrader 5 Engels", name: "aanrader_5_en", widget: "string", required: false}
+      - {label: "Veelgestelde vragen (optioneel; markdown, per vraag een kop '### Vraag')", name: "faq", widget: "markdown", required: false}
+      - {label: "Veelgestelde vragen Engels (optioneel)", name: "faq_en", widget: "markdown", required: false}
+      - {label: "Artikel over de wijnbars hier (optioneel; slug, bv. 'wijnbars-amsterdam'). De wijnbars-typepagina van deze gids krijgt dan een canonical naar dat artikel.", name: "wijnbars_artikel", widget: "string", required: false}
       - {label: "Center Breedtegraad", name: "centerLat", widget: "number", value_type: "float"}
       - {label: "Center Lengtegraad", name: "centerLng", widget: "number", value_type: "float"}
       - {label: "Kaart Zoom", name: "zoom", widget: "number", default: 10, value_type: "int"}

@@ -736,6 +736,12 @@ if (fs.existsSync(regionsContentPath)) {
       description: parsed.description || '',
       shortDescription: parsed.short_description || '',
       seoTitle: parsed.seo_title || '',
+      metaDescription: parsed.meta_description || '',
+      h1: parsed.h1 || '',
+      intro: parsed.intro || '',
+      picks: [1, 2, 3, 4, 5].map(n => parsed[`aanrader_${n}`]).filter(Boolean),
+      faq: parsed.faq || '',
+      wijnbarsArtikel: parsed.wijnbars_artikel || '',
       bgImage: parsed.bg_image || '',
       centerLat: parseFloat(parsed.centerLat) || 0,
       centerLng: parseFloat(parsed.centerLng) || 0,
@@ -857,9 +863,65 @@ const shortAddress = a => {
   if (parts.length >= 3 && !/\d/.test(parts[parts.length - 1])) parts.pop();
   return parts.join(', ');
 };
-function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc, pageUrl, logoHref, locs,
+// Eenvoudige HTML-escape voor losse tekstvelden op de regiopagina's (onafhankelijk van
+// escHtml, die verderop in dit bestand wordt gedefinieerd en hier nog niet bestaat)
+const escSimple = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// "Onze aanraders": vlakke velden "<locatie-slug> | zin" boven de lijsten op de hub
+function regionPicks(raw, lang, allLocs, locHref) {
+  const picks = (raw || []).map(line => {
+    const m = String(line).match(/^\s*([^|]+?)\s*\|\s*(.+)$/);
+    if (!m) return null;
+    const loc = allLocs.find(l => l._id === m[1].trim());
+    return loc ? { loc, text: m[2].trim() } : null;
+  }).filter(Boolean);
+  if (!picks.length) return '';
+  const heading = lang === 'en' ? 'Our top picks' : 'Onze aanraders';
+  const readMoreLabel = lang === 'en' ? 'Read more →' : 'Lees meer →';
+  return `<div class="region-section region-picks">
+    <h2 class="region-section-title">${heading}</h2>
+    <div class="region-locs">
+      ${picks.map(p => `
+        <div class="region-loc-card${p.loc.image ? '' : ' no-img'}">
+          ${p.loc.image ? `<img src="${p.loc.image}" alt="${locAlt(p.loc, lang)}" class="region-loc-img" loading="lazy">` : ''}
+          <div class="region-loc-body">
+            <h3 class="region-loc-name"><a href="${locHref(p.loc)}">${escSimple(p.loc.title || p.loc.name)}</a></h3>
+            <div class="region-loc-desc">${escSimple(p.text)}</div>
+            <a href="${locHref(p.loc)}" class="region-loc-link">${readMoreLabel}</a>
+          </div>
+        </div>`).join('')}
+    </div>
+  </div>`;
+}
+
+// Veelgestelde vragen: markdown met per vraag een kop "### Vraag"
+function parseFaqMd(md) {
+  const text = String(md || '').replace(/\r/g, '').trim();
+  if (!text) return [];
+  return text.split(/\n(?=###\s)/).map(p => p.trim()).filter(Boolean).map(p => {
+    const m = p.match(/^###\s+(.+?)\s*\n([\s\S]*)$/);
+    return m ? { q: m[1].trim(), a: m[2].trim() } : null;
+  }).filter(Boolean);
+}
+const stripTagsForSchema = html => String(html).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+function regionFaq(md, lang) {
+  const list = parseFaqMd(md);
+  if (!list.length) return { html: '', schema: null };
+  const heading = lang === 'en' ? 'Frequently asked questions' : 'Veelgestelde vragen';
+  const html = `<section class="region-faq">
+    <h2 class="region-section-title">${heading}</h2>
+    ${list.map(item => `<div class="region-faq-item"><h3>${escSimple(item.q)}</h3>${mdToHtml(item.a)}</div>`).join('')}
+  </section>`;
+  const schema = { '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: list.map(item => ({ '@type': 'Question', name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: stripTagsForSchema(mdToHtml(item.a)) } })) };
+  return { html, schema };
+}
+
+function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc, canonical, pageUrl, logoHref, locs,
                             locHref, locDesc, readMore, headExtra = '', headerExtra = '', afterHeader = '',
-                            typeLinks = {}, afterSections = '', bgImage = '' }) {
+                            typeLinks = {}, beforeSections = '', afterSections = '', bgImage = '', introHtml = '',
+                            faqHtml = '', faqSchema = null }) {
   const t = REGION_TEXT[lang];
   const byType = { wijnhuis: [], wijnbar: [], restaurant: [], wijnwinkel: [] };
   locs.forEach(l => { if (byType[l.type]) byType[l.type].push(l); });
@@ -907,9 +969,10 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
   ${bgImage ? `<meta property="og:image" content="${SITE_URL}${bgImage}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${SITE_URL}${bgImage}">` : ''}
-  <link rel="canonical" href="${pageUrl}">
+  <link rel="canonical" href="${canonical || pageUrl}">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'TouristDestination', name, description, url: pageUrl }).replace(/</g, '\\u003c')}</script>
   <script type="application/ld+json">${JSON.stringify(itemList).replace(/</g, '\\u003c')}</script>
+  ${faqSchema ? `<script type="application/ld+json">${JSON.stringify(faqSchema).replace(/</g, '\\u003c')}</script>` : ''}
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -945,6 +1008,16 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
     .region-loc-link{display:inline-block;font-size:0.78rem;color:var(--navy);font-weight:500;text-decoration:none;margin-right:0.75rem}
     .region-loc-link:hover{text-decoration:underline}
     @media(max-width:600px){.region-loc-card{grid-template-columns:76px 1fr;gap:0.7rem}.region-loc-img{width:76px;min-height:76px}.region-loc-desc{-webkit-line-clamp:3}}
+    .region-intro{line-height:1.7;color:var(--gray-900);font-size:0.95rem;margin:0.5rem 0 0}
+    .region-intro p,.region-intro ul,.region-intro ol{margin:0 0 0.9rem}
+    .region-intro li{margin-bottom:0.3rem}
+    .region-intro a{color:var(--navy);font-weight:500}
+    .region-article-link{margin:0 0 1.25rem;font-size:0.9rem}
+    .region-article-link a{color:var(--navy);font-weight:600}
+    .region-faq{margin-top:1rem}
+    .region-faq-item{margin-bottom:1.25rem}
+    .region-faq-item h3{font-size:1rem;color:var(--navy);margin:0 0 0.35rem}
+    .region-faq-item p{margin:0 0 0.6rem;font-size:0.9rem;line-height:1.6;color:var(--gray-900)}
   </style>
 </head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-57CJ2STYT6"></script>
@@ -966,15 +1039,17 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
   <div class="region-hero">
     <div class="container">
       <h1>${h1}</h1>
+      ${introHtml ? `<div class="region-intro">${introHtml}</div>` : `
       <p class="region-hero-desc" id="regionDesc">${description}</p>
       <button type="button" class="region-desc-more" id="regionDescMore" hidden>${t.more}</button>
       <script>(function(){var d=document.getElementById('regionDesc'),b=document.getElementById('regionDescMore');
-        if(d.scrollHeight>d.clientHeight+2){b.hidden=false;b.onclick=function(){d.classList.add('open');b.hidden=true;};}})();</script>
+        if(d.scrollHeight>d.clientHeight+2){b.hidden=false;b.onclick=function(){d.classList.add('open');b.hidden=true;};}})();</script>`}
     </div>
   </div>
 
   <main class="main">
     <div class="container">
+      ${beforeSections}
       <div class="region-stats">
         ${Object.entries(byType).filter(([,v])=>v.length).map(([t,v])=>`
           <div class="region-stat">
@@ -987,6 +1062,7 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
       ${renderSection('wijnbar', byType.wijnbar)}
       ${renderSection('wijnwinkel', byType.wijnwinkel)}
       ${afterSections}
+      ${faqHtml}
     </div>
   </main>
 
@@ -1142,6 +1218,39 @@ const regionsIndex = [];
 const regionLastmod = {};   // gids-id -> laatste wijziging van de gids of een van zijn adressen
 const typePageUrls = [];   // { path, region, type, lastmod } voor sitemap en Engelse versie
 
+// Vroege, beperkte indexering van artikelen (titel, Engelse titel/slug), alleen om de
+// canonical en linkregel van een wijnbars-typepagina met een "wijnbars_artikel" te kunnen
+// zetten. De volledige artikel-rendering (met body-HTML) gebeurt verderop in dit bestand.
+const articlesMetaById = new Map();
+{
+  const articlesDirEarly = path.join(CONTENT_DIR, 'articles');
+  if (fs.existsSync(articlesDirEarly)) {
+    for (const f of fs.readdirSync(articlesDirEarly).filter(f => f.endsWith('.md'))) {
+      const d = parseFrontmatter(fs.readFileSync(path.join(articlesDirEarly, f), 'utf8')) || {};
+      const id = f.replace('.md', '');
+      const slugEn = String(d.slug_en || id).trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+      articlesMetaById.set(id, {
+        title: d.title || '', titleEn: d.title_en || '', slugEn,
+        hasEn: !!(d.title_en && String(d.body_en || '').trim()),
+      });
+    }
+  }
+}
+// Linkregel boven een wijnbars-typepagina die naar haar eigen artikel verwijst, bv.
+// "Uitgebreide gids per wijk: De wijnbars van Amsterdam →". Het label ("per wijk"/"per
+// buurt") en de korte titel worden afgeleid van het artikel zelf (het stuk vóór de
+// eerste dubbele punt, en het laatste stuk na de laatste komma van de rest).
+function wijnbarsArticleLink(art, lang) {
+  const title = lang === 'en' ? art.titleEn : art.title;
+  if (!title) return null;
+  const [before, ...rest] = title.split(':');
+  const short = before.trim();
+  if (lang === 'en') return { prefix: 'Full guide by neighbourhood', short };
+  const afterColon = rest.join(':').trim();
+  const lastPart = afterColon.split(',').pop().trim();
+  return { prefix: `Uitgebreide gids${lastPart ? ` ${lastPart}` : ''}`, short };
+}
+
 for (const region of REGIONS) {
   // Filter locations that fall within bounding box
   const locs = allLocations.filter(l => {
@@ -1153,18 +1262,23 @@ for (const region of REGIONS) {
 
   const pageUrl = `${SITE_URL_REGIONS}${regionPath(region.id)}`;
   const seo = regionSeo(region);
-  const metaDesc = regionMetaDesc('nl', region.shortDescription, CITY_REGIONS.has(region.id), region.name, locs.map(l => l.title || l.name));
+  const metaDesc = region.metaDescription || regionMetaDesc('nl', region.shortDescription, CITY_REGIONS.has(region.id), region.name, locs.map(l => l.title || l.name));
 
   const types = typePageTypes(locs);
   const typePath = t => `/${TYPE_PAGES[t].nl}/${region.id}`;
   const siblings = types.map(t => ({ type: t, path: typePath(t) }));
   const locHrefNl = l => `/locations/${l._id}`;
+  const introHtml = region.intro ? mdToHtml(region.intro) : '';
+  const picksHtml = regionPicks(region.picks, 'nl', allLocations, locHrefNl);
+  const faq = regionFaq(region.faq, 'nl');
+  const artMeta = region.wijnbarsArtikel && articlesMetaById.get(region.wijnbarsArtikel);
 
   const html = renderRegionPage({ bgImage: region.bgImage,
-    name: region.name, description: region.description, h1: seo.h1, title: seo.title,
+    name: region.name, description: region.description, h1: region.h1 || seo.h1, title: seo.title,
     metaDesc, pageUrl,
     logoHref: '/wijnreizen', locs, locHref: locHrefNl, locDesc: l => l.description, readMore: () => 'Lees meer →',
     typeLinks: Object.fromEntries(siblings.map(s => [s.type, s.path])),
+    introHtml, beforeSections: picksHtml, faqHtml: faq.html, faqSchema: faq.schema,
     afterHeader: breadcrumb([{ name: 'Home', path: '/' }, { name: 'Reisgidsen', path: '/wijnreizen' }, { name: region.name }]) });
 
   fs.writeFileSync(path.join(__dirname, regionPath(region.id).slice(1) + '.html'), html);
@@ -1175,9 +1289,12 @@ for (const region of REGIONS) {
     const items = locs.filter(l => l.type === t);
     const tx = typePageTexts('nl', t, region.name, items);
     const p = typePath(t);
+    const wbLink = t === 'wijnbar' && artMeta ? wijnbarsArticleLink(artMeta, 'nl') : null;
     const typeHtml = renderRegionPage({ bgImage: region.bgImage,
       name: region.name, description: tx.intro, h1: TYPE_PAGES[t].nlH1(region.name), title: TYPE_PAGES[t].nlTitle(region.name),
       metaDesc: tx.meta, pageUrl: SITE_URL_REGIONS + p,
+      canonical: wbLink ? `${SITE_URL_REGIONS}/artikelen/${region.wijnbarsArtikel}` : undefined,
+      beforeSections: wbLink ? `<p class="region-article-link"><a href="/artikelen/${region.wijnbarsArtikel}">${escSimple(wbLink.prefix)}: ${escSimple(wbLink.short)} →</a></p>` : '',
       logoHref: '/wijnreizen', locs: items, locHref: locHrefNl, locDesc: l => l.description, readMore: () => 'Lees meer →',
       afterSections: typePageMore('nl', t, region.name, regionPath(region.id), `Volledige gids: ${seo.link}`, siblings),
       afterHeader: breadcrumb([{ name: 'Home', path: '/' }, { name: 'Reisgidsen', path: '/wijnreizen' },
@@ -1835,6 +1952,11 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       descriptionEn: d.description_en,
       shortDescriptionEn: d.short_description_en || '',
       seoTitleEn: d.seo_title_en || '',
+      metaDescriptionEn: d.meta_description_en || '',
+      h1En: d.h1_en || '',
+      introEn: d.intro_en || '',
+      picksEn: [1, 2, 3, 4, 5].map(n => d[`aanrader_${n}_en`]).filter(Boolean),
+      faqEn: d.faq_en || '',
       isCity,
       enPath: `/en/${isCity ? 'wine-tips' : 'wine-travel'}/${slug}`,
     });
@@ -1958,7 +2080,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     const title = r.seoTitleEn || (r.isCity
       ? `${r.nameEn} wine tips: the best wine bars, wine shops and restaurants`
       : `${r.nameEn} wine travel guide: wineries, wine bars and restaurants`);
-    const metaDesc = regionMetaDesc('en', r.shortDescriptionEn, r.isCity, r.nameEn, locs.map(l => l.title || l.name));
+    const metaDesc = r.metaDescriptionEn || regionMetaDesc('en', r.shortDescriptionEn, r.isCity, r.nameEn, locs.map(l => l.title || l.name));
     // Typepagina's: dezelfde types als op de NL-gids
     const types = typePageUrls.filter(u => u.region === r.id).map(u => u.type);
     const slug = r.enPath.split('/').pop();
@@ -1967,11 +2089,16 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     const siblings = types.map(t => ({ type: t, path: enTypePath(t) }));
     const enLocDesc = l => l.description_en || l.description || '';
     const enReadMore = l => l.description_en ? 'Read more →' : 'Read more (in Dutch) →';
+    const introHtmlEn = r.introEn ? mdToHtml(r.introEn) : '';
+    const picksHtmlEn = regionPicks(r.picksEn, 'en', allLocations, enLocHref);
+    const faqEn = regionFaq(r.faqEn, 'en');
+    const artMetaEn = r.wijnbarsArtikel && articlesMetaById.get(r.wijnbarsArtikel);
     const html = renderRegionPage({ bgImage: r.bgImage,
-      lang: 'en', name: r.nameEn, description: r.descriptionEn, h1: regionTitleEn(r), title, metaDesc,
+      lang: 'en', name: r.nameEn, description: r.descriptionEn, h1: r.h1En || regionTitleEn(r), title, metaDesc,
       pageUrl: SITE_URL + r.enPath, logoHref: '/en/wine-travel',
       locs, locHref: enLocHref, locDesc: enLocDesc, readMore: enReadMore,
       typeLinks: Object.fromEntries(siblings.map(s => [s.type, s.path])),
+      introHtml: introHtmlEn, beforeSections: picksHtmlEn, faqHtml: faqEn.html, faqSchema: faqEn.schema,
       headExtra: altLinks(regionPath(r.id), r.enPath), headerExtra: langMenu('en', regionPath(r.id), r.enPath),
       afterHeader: breadcrumb([HOME_EN, GUIDES_EN, { name: r.nameEn }], 'en') });
     const file = path.join(__dirname, r.enPath.slice(1) + '.html');
@@ -1983,9 +2110,12 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       const items = locs.filter(l => l.type === t);
       const tx = typePageTexts('en', t, r.nameEn, items);
       const p = enTypePath(t);
+      const wbLinkEn = t === 'wijnbar' && artMetaEn && artMetaEn.hasEn ? wijnbarsArticleLink(artMetaEn, 'en') : null;
       const typeHtml = renderRegionPage({ bgImage: r.bgImage,
         lang: 'en', name: r.nameEn, description: tx.intro, h1: TYPE_PAGES[t].enH1(r.nameEn), title: TYPE_PAGES[t].enTitle(r.nameEn),
         metaDesc: tx.meta, pageUrl: SITE_URL + p, logoHref: '/en/wine-travel',
+        canonical: wbLinkEn ? `${SITE_URL}/en/articles/${artMetaEn.slugEn}` : undefined,
+        beforeSections: wbLinkEn ? `<p class="region-article-link"><a href="/en/articles/${artMetaEn.slugEn}">${escSimple(wbLinkEn.prefix)}: ${escSimple(wbLinkEn.short)} →</a></p>` : '',
         locs: items, locHref: enLocHref, locDesc: enLocDesc, readMore: enReadMore,
         afterSections: typePageMore('en', t, r.nameEn, r.enPath, `Full guide: ${regionTitleEn(r)}`, siblings),
         headExtra: altLinks(nlTypePath(t), p), headerExtra: langMenu('en', nlTypePath(t), p),
