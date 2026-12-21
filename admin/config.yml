@@ -251,6 +251,8 @@ collections:
       - {label: "Veelgestelde vragen (optioneel; markdown, per vraag een kop '### Vraag')", name: "faq", widget: "markdown", required: false}
       - {label: "Veelgestelde vragen Engels (optioneel)", name: "faq_en", widget: "markdown", required: false}
       - {label: "Artikel over de wijnbars hier (optioneel; slug, bv. 'wijnbars-amsterdam'). De wijnbars-typepagina van deze gids krijgt dan een canonical naar dat artikel.", name: "wijnbars_artikel", widget: "string", required: false}
+      - {label: "Vaste linkregel boven de wijnbars-typepagina (optioneel; vorm '<label>: <korte titel>', bv. 'Uitgebreide gids: Wijnbars en wijnwinkels in Utrecht'). Leeg laten leidt de tekst automatisch af uit de artikeltitel.", name: "wijnbars_link", widget: "string", required: false}
+      - {label: "Vaste linkregel boven de wijnbars-typepagina Engels (optioneel)", name: "wijnbars_link_en", widget: "string", required: false}
       - {label: "Center Breedtegraad", name: "centerLat", widget: "number", value_type: "float"}
       - {label: "Center Lengtegraad", name: "centerLng", widget: "number", value_type: "float"}
       - {label: "Kaart Zoom", name: "zoom", widget: "number", default: 10, value_type: "int"}
