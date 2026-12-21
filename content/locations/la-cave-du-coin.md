@@ -1,5 +1,5 @@
 ---
-name: "La Cave du Coin "
+name: La Cave du Coin
 type: wijnbar
 address: 24 Rue de la Tournette, 74290 Veyrier-du-Lac, Frankrijk
 lat: 45.8831502

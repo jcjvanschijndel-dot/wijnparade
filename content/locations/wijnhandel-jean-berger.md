@@ -14,7 +14,7 @@ description: >-
   Rondleidingen door de eeuwenoude gewelfde kelders zijn mogelijk: met twee wijnen (circa één uur) of een uitgebreide proeverij (circa 2,5 uur). Op de Open Huisdagen staan talloze ambachtelijke wijnen open ter keuring. Wat dit huis écht uniek maakt: Jean Berger is een van de weinige bedrijven die wijnen zelf ambachtelijk opvoedt en afvult in de middeleeuwse kelders.
 
 
-  Uitsluitend eigen import, geen grote inkoopkanalen. Wijnen die je hier aantreft, vind je in de regel niet bij andere wijnwinkels in Nederland. Veel keuze in oudere jaargangen en Bordeauxwijnen voor een verticale proeverij. Van €5 voor een eenvoudige huiswijn tot meer dan €1.000 voor een Château Pétrus.
+  Uitsluitend eigen import, geen grote inkoopkanalen. Wijnen die je hier aantreft, vind je in de regel niet bij andere wijnwinkels in Nederland. Veel keuze in oudere jaargangen en Bordeauxwijnen voor een verticale proeverij. Van een eenvoudige huiswijn tot een Château Pétrus.
 image: /uploads/jean-berger.webp
 website: https://www.jeanbergerwijn.nl/
 description_en: >-
@@ -28,6 +28,5 @@ description_en: >-
   still raise and bottle wines themselves, by hand, in the medieval cellars.
   Only their own imports, no large purchasing channels, so as a rule the wines
   you find here aren't available at other wine shops in the Netherlands. A wide
-  choice of older vintages and Bordeaux wines for a vertical tasting. From €5
-  for a simple house wine to more than €1,000 for a Château Pétrus.
+  choice of older vintages and Bordeaux wines for a vertical tasting. From a simple house wine to a Château Pétrus.
 ---

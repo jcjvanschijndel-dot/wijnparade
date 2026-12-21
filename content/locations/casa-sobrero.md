@@ -1,5 +1,5 @@
 ---
-name: casa sobrero
+name: Casa Sobrero
 type: wijnhuis
 address: Via Brunella, 1, 12060 Castiglione Falletto CN, Italië
 lat: 44.6219453

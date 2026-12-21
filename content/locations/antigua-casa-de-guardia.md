@@ -40,7 +40,7 @@ description: >-
   Vermut — eigengemaakte vermouth op basis van de huiswijnen
 
 
-  Prijzen per glas zijn historisch laag — de meest exclusieve wijn kost zelden meer dan €2-3 per glas. Alles ook per fles mee te nemen.
+  Ook de prijzen per glas zijn nog als vanouds: zelfs de meest exclusieve wijnen zijn er voordelig. Alles ook per fles mee te nemen.
 image: /uploads/antigua.webp
 website: https://antiguacasadeguardia.com/
 description_en: >-
@@ -84,8 +84,7 @@ description_en: >-
   and aged, for those who want to avoid the sweet style), Málaga Quina (with
   added cinchona bark, historically drunk as an aperitif), Málaga Dulce (fully
   sweet, ideal with dessert) and Vermut (home-made vermouth based on the house
-  wines). Prices by the glass are historically low: the most exclusive wine
-  rarely costs more than €2-3 a glass. Everything is also available by the
+  wines). Prices by the glass are still old-fashioned: even the most exclusive wines are inexpensive. Everything is also available by the
   bottle to take away.
 seo_title: "Antigua Casa de Guardia – oudste wijnbar van Málaga"
 seo_title_en: "Antigua Casa de Guardia – Málaga's oldest wine bar (1840)"

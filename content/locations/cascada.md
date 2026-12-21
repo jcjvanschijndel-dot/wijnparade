@@ -9,7 +9,7 @@ description: >-
   rivier.
 
 
-  Het degustatiemenu (€85, vijf gangen) wisselt per seizoen en is beschikbaar met een wijnpairing voor €30. Terugkerende hoogtepunten zijn eigen charcuterie, vis bereid op olijfhout en gerechten als foie gras au torchon en zeebaars gecureerd in pekel. 
+  Het vijfgangen-degustatiemenu wisselt per seizoen en is ook met een wijnpairing te bestellen. Terugkerende hoogtepunten zijn eigen charcuterie, vis bereid op olijfhout en gerechten als foie gras au torchon en zeebaars gecureerd in pekel. 
 
 
   De wijnkaart focust op Spaanse en Franse wijnen. De Wine & Spirits Club is een terugkerend evenement waarbij een degustatiemenu met zorgvuldig geselecteerde wijnpairings centraal staat.
@@ -20,8 +20,7 @@ image: /uploads/cascada.webp
 website: https://cascadamarbella.com/
 description_en: >-
   Hidden in the hills of Sierra Blanca, next to a waterfall and a small river.
-  The tasting menu (€85, five courses) changes with the seasons and is available
-  with a wine pairing for €30. Recurring highlights are house-made charcuterie,
+  The five-course tasting menu changes with the seasons and can be ordered with a wine pairing. Recurring highlights are house-made charcuterie,
   fish cooked over olive wood and dishes such as foie gras au torchon and
   brine-cured sea bass. The wine list focuses on Spanish and French wines. The
   Wine & Spirits Club is a recurring event centred on a tasting menu with

@@ -6,7 +6,7 @@ lat: 52.2730482
 lng: 5.243383
 description: >-
   Finalist WK L'Oeuf Mayonaise...dan heb je m'n aandacht. Mooie Franse menu- en
-  wijnkaart. En een Bib Gourmand menu voor €49,50. Altijd het proberen waard!
+  wijnkaart. En een Bib Gourmand-menu. Altijd het proberen waard!
 
 
   Bistrôt Chapeau ligt aan de Huizerweg in Blaricum, in het Gooi. Een gezellige
@@ -16,8 +16,7 @@ image: /uploads/chapeau.webp
 website: https://chapeaublaricum.nl/
 description_en: >-
   A finalist in the world championship of oeuf mayonnaise... that gets my
-  attention. A lovely French menu and wine list. And a Bib Gourmand menu for
-  €49.50. Always worth a try!
+  attention. A lovely French menu and wine list. And a Bib Gourmand menu. Always worth a try!
 
 
   Bistrôt Chapeau is on the Huizerweg in Blaricum, in Het Gooi. A cosy French

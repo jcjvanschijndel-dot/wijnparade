@@ -11,7 +11,7 @@ description: >-
   appellation — wat zorgt voor diepe beworteling en optimale terroir-expressie.
 
 
-  Rondleiding door de kuiperij en de "Tannat Cathedral" — de rijpingskelder van Château Montus, een van de mooiste vatenkelders ter wereld — gevolgd door een becommentarieerde proeverij met hapjes. Prijs: €20 per persoon, duur 2,5 uur. Uitsluitend op reservering.
+  Rondleiding door de kuiperij en de "Tannat Cathedral" — de rijpingskelder van Château Montus, een van de mooiste vatenkelders ter wereld — gevolgd door een becommentarieerde proeverij met hapjes. Duur: 2,5 uur. Uitsluitend op reservering.
 image: /uploads/montus.webp
 website: https://www.brumont.fr/
 description_en: >-
@@ -21,7 +21,7 @@ description_en: >-
   deep rooting and optimal expression of the terroir. A tour of the vat room and
   the "Tannat Cathedral", Château Montus's ageing cellar and one of the most
   beautiful barrel cellars in the world, followed by a guided tasting with
-  snacks. Price: €20 per person, duration 2.5 hours. By reservation only.
+  snacks. Duration: 2.5 hours. By reservation only.
 taste_note: "Rondleiding door de 'Tannat Cathedral', de vatenkelder, met proeverij en hapjes; alleen op reservering"
 taste_note_en: "Tour of the 'Tannat Cathedral' barrel cellar, with a tasting and snacks; booking required"
 ---

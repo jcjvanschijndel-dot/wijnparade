@@ -1,5 +1,5 @@
 ---
-name: "Chai Banban "
+name: Chai Banban
 type: wijnwinkel
 address: 3 Pl. de la Motte, 87000 Limoges, Frankrijk
 lat: 45.8291829

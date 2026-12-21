@@ -7,7 +7,7 @@ lng: -1.9744152
 description: >-
   Meer dan 1.500 etiketten beschikbaar voor ontkurking, en een gezellig terras
   voor wanneer het weer meezit. Elke fles uit het rek kan je ter plekke openen
-  voor slechts €6 kurkengeld — een van de eerlijkste arrangementen van de stad.
+  voor een klein kurkengeld — een van de eerlijkste arrangementen van de stad.
   Maandelijks organiseert Curdelón een besloten proeverij van vijf exclusieve
   referenties uit de oude en nieuwe wereld, altijd met champagne — inclusief een
   hapje.
@@ -19,7 +19,7 @@ website: curdelon.com
 description_en: >-
   More than 1,500 labels available to uncork, and a cosy terrace for when the
   weather cooperates. Any bottle from the rack can be opened on the spot for
-  just €6 corkage, one of the fairest arrangements in the city. Every month
+  a small corkage fee, one of the fairest arrangements in the city. Every month
   Curdelón holds a private tasting of five exclusive wines from the old and new
   world, always including champagne, with a bite to eat. Besides wine by the
   glass: the best Ibérico pata negra, cheeses, pâtés, pintxos and the absolute

@@ -17,7 +17,7 @@ description: >-
 
   Op maandag t/m vrijdag zijn exclusieve begeleide wijnervaringen beschikbaar met een proeverij van zes geselecteerde wijnen, op afspraak en afhankelijk van beschikbaarheid. 
 
-  Een bijzondere formule is de combinatie kelderrondleiding + lunch bij Restaurant Leopold: start om 11.00 uur met een kelderrondleiding van circa een uur, gevolgd door lunch vanaf 12.30 uur. Prijs: €20 per persoon voor de tasting, plus menuprijs en dranken. Beschikbaar maandag t/m donderdag, maximaal 15 deelnemers, reserveren verplicht.
+  Een bijzondere formule is de combinatie kelderrondleiding + lunch bij Restaurant Leopold: start om 11.00 uur met een kelderrondleiding van circa een uur, gevolgd door lunch vanaf 12.30 uur. De tasting wordt apart gerekend van het menu en de dranken. Beschikbaar maandag t/m donderdag, maximaal 15 deelnemers, reserveren verplicht.
 
 
   Restaurant Leopold bevindt zich in een prachtig gerenoveerde voormalige stal op het domein. Fjordforel, parelhoen, asperges, dumplings — topkwaliteit producten perfect bereid. De Rieslings van Von Winning worden aangeboden aan een vriendelijke prijs. Reserveren sterk aanbevolen, zeker in het weekend.
@@ -35,8 +35,7 @@ description_en: >-
   wine experiences with a tasting of six selected wines are available by
   appointment, subject to availability. A special option is the cellar tour +
   lunch at Restaurant Leopold: starting at 11.00 with a cellar tour of about an
-  hour, followed by lunch from 12.30. Price: €20 per person for the tasting,
-  plus the menu and drinks. Available Monday to Thursday, maximum 15
+  hour, followed by lunch from 12.30. The tasting is charged separately from the menu and drinks. Available Monday to Thursday, maximum 15
   participants, booking required. Restaurant Leopold is in a beautifully
   renovated former stable on the estate: fjord trout, guinea fowl, asparagus,
   dumplings, top-quality produce perfectly prepared. Von Winning's Rieslings are

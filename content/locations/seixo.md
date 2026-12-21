@@ -1,5 +1,5 @@
 ---
-name: "Seixo "
+name: Seixo
 type: restaurant
 address: Q.ta do Seixo, 5120-495 Tabuaço, Portugal
 lat: 41.1681293

@@ -16,7 +16,7 @@ description: >-
   Klassieke rondleiding + proeverij — kelderbezoek en historische gebouwen, gevolgd door een proeverij van drie Bandol-wijnen. Gidsen als Mathilde en Nicholas spreken uitstekend Engels en zijn bijzonder goed in het uitleggen van de wijnen en de geschiedenis van het domein. 
 
 
-  Jeep-tour + picknick — rondleiding door de wijngaard en kelder, gevolgd door een 4x4-tocht langs de wijngaarden en een picknick met uitzicht over de Middellandse Zee. Een mand vol lokale charcuterie, kazen en spreads, plus een fles wijn — €49 per persoon. Bezoekers noemen dit unaniem als hoogtepunt. 
+  Jeep-tour + picknick — rondleiding door de wijngaard en kelder, gevolgd door een 4x4-tocht langs de wijngaarden en een picknick met uitzicht over de Middellandse Zee. Een mand vol lokale charcuterie, kazen en spreads, plus een fles wijn. Bezoekers noemen dit unaniem als hoogtepunt. 
 
 
   Rondleiding + maaltijd — proeverij van de wijnen gevolgd door een maaltijd op het domein.
@@ -35,8 +35,7 @@ description_en: >-
   English and are particularly good at explaining the wines and the history of
   the estate. Jeep tour + picnic: a tour of the vineyard and cellar, followed by
   a 4x4 ride through the vineyards and a picnic overlooking the Mediterranean,
-  with a basket of local charcuterie, cheeses and spreads plus a bottle of wine,
-  for €49 per person. Visitors unanimously name this as the highlight. Tour +
+  with a basket of local charcuterie, cheeses and spreads plus a bottle of wine. Visitors unanimously name this as the highlight. Tour +
   meal: a tasting of the wines followed by a meal on the estate.
 taste_note: "Klassieke rondleiding met drie Bandol-wijnen, of een jeeptocht met picknick boven de zee"
 taste_note_en: "Classic tour with three Bandol wines, or a jeep tour with a picnic above the sea"

@@ -1,5 +1,5 @@
 ---
-name: "Les Enfants du Rhône "
+name: Les Enfants du Rhône
 type: wijnbar
 address: 8 Rue des Mariniers, 69420 Condrieu, Frankrijk
 lat: 45.4584805

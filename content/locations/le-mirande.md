@@ -11,8 +11,7 @@ description: >-
   het terras aan de voet van de Palais des Papes. La Table Haute is de
   bijzonderste ervaring: tot 12 gasten schuiven aan een grote tafel in de oude
   19e-eeuwse keuken, terwijl de chef het diner kookt op het oorspronkelijke
-  houtskoolaankoken — de avond begint met een aperitief in de wijnkelder (€120
-  p.p. inclusief wijnparing). Le Bistrot Pamard voor een ontspannen à la carte
+  houtskoolaankoken — de avond begint met een aperitief in de wijnkelder (inclusief wijnpairing). Le Bistrot Pamard voor een ontspannen à la carte
   lunch of diner. Le Mirage is een taverne met dagmenu van biologische en lokale
   producten, bereid in een open keuken met houtoven. Verder een kookschool ("Le
   Marmiton") en een bar met afternoon tea.
@@ -28,7 +27,7 @@ description_en: >-
   terrace at the foot of the Palais des Papes. La Table Haute is the most
   special experience: up to 12 guests sit at a big table in the old 19th-century
   kitchen while the chef cooks dinner on the original charcoal range; the
-  evening starts with an aperitif in the wine cellar (€120 p.p. including wine
+  evening starts with an aperitif in the wine cellar (including wine
   pairing). Le Bistrot Pamard is for a relaxed à la carte lunch or dinner. Le
   Mirage is a tavern with a daily menu of organic and local produce, made in an
   open kitchen with a wood-fired oven. There's also a cookery school ("Le

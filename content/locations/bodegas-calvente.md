@@ -13,7 +13,7 @@ description: >-
 
   Bezoeken zijn persoonlijk en intiem — de winery is relatief klein en rondleidingen worden vaak verzorgd door leden van de familie zelf. Het hoogtepunt is regelmatig de setting: proeverijen vinden plaats op een terras met uitzicht over het dal en het dramatische berglandschap van de Sierra de Lújar.
 
-  De rondleiding duurt circa twee uur en omvat een wijngaardbezoek, een kelderrondleiding en een proeverij van vijf wijnen met lokale tapas voor €25 per persoon. Kinderen zijn welkom met een eigen proeverijprogramma voor €10. Rondleidingen zijn beschikbaar in het Spaans en Engels.
+  De rondleiding duurt circa twee uur en omvat een wijngaardbezoek, een kelderrondleiding en een proeverij van vijf wijnen met lokale tapas. Kinderen zijn welkom met een eigen proeverijprogramma. Rondleidingen zijn beschikbaar in het Spaans en Engels.
 image: /uploads/calvente.webp
 website: https://bodegascalvente.com/
 description_en: >-
@@ -25,8 +25,8 @@ description_en: >-
   tastings take place on a terrace overlooking the valley and the dramatic
   mountain landscape of the Sierra de Lújar. The tour lasts about two hours and
   includes a vineyard visit, a cellar tour and a tasting of five wines with
-  local tapas for €25 per person. Children are welcome, with their own tasting
-  programme for €10. Tours are available in Spanish and English.
+  local tapas. Children are welcome, with their own tasting
+  programme. Tours are available in Spanish and English.
 taste_note: "Kleinschalige rondleiding door de familie, met proeverij op een terras boven het dal"
 taste_note_en: "Small-scale tour by the family, with a tasting on a terrace above the valley"
 winalist_url: "https://www.winalist.com/hosts/1895/bodegas-calvente"

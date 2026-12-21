@@ -1,5 +1,5 @@
 ---
-name: "Quinta Nova "
+name: Quinta Nova
 type: wijnhuis
 address: Quinta Nova, 5085-222 Covas do Douro, Portugal
 lat: 41.1628349

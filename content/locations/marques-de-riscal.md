@@ -5,7 +5,7 @@ address: C. Torrea Kalea, 1, 01340 Elciego, Álava, Spanje
 lat: 42.5117433
 lng: -2.6182244
 description: >-
-  De oudste bodega van de streek (opgericht 1858) wilde met haar nieuwe gebouw
+  Een van de oudste bodega's van de streek (opgericht 1858) wilde met haar nieuwe gebouw
   een statement maken dat door niemand overtroffen kon worden — en haalde
   daarvoor Frank Gehry binnen, de architect van het Guggenheim Bilbao. Het
   resultaat: een golvend dak van titanium platen in roze, goud en zilver boven
@@ -17,7 +17,7 @@ description: >-
 image: /uploads/riscal.jpg
 website: https://www.marriott.com/en-us/hotels/biolc-hotel-marques-de-riscal-a-luxury-collection-hotel-elciego/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0
 description_en: >-
-  The region's oldest bodega (founded in 1858) wanted its new building to make a
+  One of the region's oldest bodegas (founded in 1858) wanted its new building to make a
   statement nobody could top, and brought in Frank Gehry, the architect of the
   Guggenheim Bilbao. The result: an undulating roof of titanium sheets in pink,
   gold and silver above the traditional 19th-century winery, now one of the most

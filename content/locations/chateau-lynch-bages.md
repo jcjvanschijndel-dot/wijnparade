@@ -13,7 +13,7 @@ description: >-
 
   Open maandag tot zaterdag van 9.00 tot 12.30 uur en van 14.00 tot 18.00 uur, uitsluitend op afspraak. 
 
-  Er zijn verschillende proefformules, vanaf €75 per persoon: een introductie tot proeven, de Médoc-appellations, de kunst van het blenden, de grote terroirs van Bordeaux en spijs-wijn combinaties. Zowel beginners als kenners worden goed bediend.
+  Er zijn verschillende proefformules: een introductie tot proeven, de Médoc-appellations, de kunst van het blenden, de grote terroirs van Bordeaux en spijs-wijn combinaties. Zowel beginners als kenners worden goed bediend.
 
 
   Het bistro van het domein, gevestigd in het gerestaureerde dorpje. De wijnkaart telt meer dan 1.800 wijnen, samengesteld door hoofdsommelier Arnaud Le Saux. Een Enoline-systeem laat gasten tot acht rode wijnen per glas proeven in verschillende porties — perfect voor wie wil vergelijken zonder meteen een fles te bestellen. Ideale lunchplek tijdens een dag rijden door de Médoc. 
@@ -27,8 +27,7 @@ description_en: >-
   the Gironde estuary. Originally owned by the Irish Lynch family, it was bought
   by the Cazes family in 1939, and it has since become one of the best-loved
   châteaux in the whole Médoc. Open Monday to Saturday from 9.00 to 12.30 and
-  from 14.00 to 18.00, by appointment only. There are various tasting formats,
-  from €75 per person: an introduction to tasting, the Médoc appellations, the
+  from 14.00 to 18.00, by appointment only. There are various tasting formats: an introduction to tasting, the Médoc appellations, the
   art of blending, the great terroirs of Bordeaux, and food and wine pairing.
   Beginners and connoisseurs alike are well served. The estate's bistro is
   housed in the restored village, with a wine list of more than 1,800 wines put

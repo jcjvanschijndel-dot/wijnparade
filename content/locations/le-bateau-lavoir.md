@@ -16,7 +16,7 @@ description: >-
   De tijd heeft hier stilgestaan, maar laat je je daar niet door afschrikken. De prijzen namelijk ook.
 
 
-  Traditionele Franse keuken met regionale producten: foie gras-terrine met Ratafia de Champagne en vijgenconfituur, sint-jakobsschelpen met rivierkreeftjes en champagne, kalfszwezerik met pleurotes. Menu's van €31 tot €38. De champagnekaart is de ster van de avond: een brede selectie van producenten uit de Marne-vallei, gedronken aan de bar of bij het diner in de panoramische eetzaal met uitzicht op de Marne en de wijngaarden.
+  Traditionele Franse keuken met regionale producten: foie gras-terrine met Ratafia de Champagne en vijgenconfituur, sint-jakobsschelpen met rivierkreeftjes en champagne, kalfszwezerik met pleurotes. De champagnekaart is de ster van de avond: een brede selectie van producenten uit de Marne-vallei, gedronken aan de bar of bij het diner in de panoramische eetzaal met uitzicht op de Marne en de wijngaarden.
 image: /uploads/bateau.jpg
 website: https://www.le-bateau-lavoir.fr/
 description_en: >-
@@ -29,7 +29,7 @@ description_en: >-
   but don't let that put you off, because the prices have too. Traditional
   French cooking with regional produce: foie gras terrine with Ratafia de
   Champagne and fig jam, scallops with crayfish and champagne, veal sweetbreads
-  with oyster mushrooms. Menus from €31 to €38. The champagne list is the star
+  with oyster mushrooms. The champagne list is the star
   of the evening: a broad selection of producers from the Marne valley, drunk at
   the bar or with dinner in the panoramic dining room overlooking the Marne and
   the vineyards.
