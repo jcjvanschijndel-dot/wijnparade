@@ -93,16 +93,16 @@ intro_en: |-
     - In Davayé, [Domaine Gaillard](/en/locations/domaine-gaillard) makes Pouilly-Fuissé.
 
   More on the wine bars of Beaune and a route through the villages? Read [A wine trip through Burgundy](/en/articles/burgundy-wine-trip).
-aanrader_1: "loiseau-des-vignes | 32 wijnen per glas uit vier klimaatkasten, vlak bij de Hospices in Beaune."
-aanrader_1_en: "loiseau-des-vignes | 32 wines by the glass from four climate cabinets, near the Hospices in Beaune."
+aanrader_1: "bistrot-du-coin | Het kleinste grote wijncafé van Beaune aan het Place Ziem, waar de waardin zelf met je meedenkt over welke domaines je die dag moet bezoeken."
+aanrader_1_en: "bistrot-du-coin | The smallest great wine café in Beaune on the Place Ziem, where the hostess herself helps plan which domaines to visit that day."
 aanrader_2: "caveau-de-lhotel-les-charmes | Bijna 500 wijnen in Meursault, waaronder alle premiers crus van het dorp."
 aanrader_2_en: "caveau-de-lhotel-les-charmes | Almost 500 wines in Meursault, including all of the village's premiers crus."
-aanrader_3: "domaine-trapet | Maximaal vier gasten, met een Bourgondische maaltijd en vijf wijnen."
-aanrader_3_en: "domaine-trapet | No more than four guests, with a Burgundian meal and five wines."
-aanrader_4: "le-clos-du-moulin-aux-moines | Wijngaarden aangelegd in 962 door monniken van Cluny, in Auxey-Duresses."
-aanrader_4_en: "le-clos-du-moulin-aux-moines | Vineyards planted in 962 by monks from Cluny, in Auxey-Duresses."
-aanrader_5: "chablis-wine-not | Wijnbar in een oude apotheek in Chablis, waar ook de wijnmakers drinken."
-aanrader_5_en: "chablis-wine-not | Wine bar in an old pharmacy in Chablis, where the winemakers drink too."
+aanrader_3: "chateau-de-marsannay | Château zes kilometer van Dijon, in de meest noordelijke gemeente van de Côte d'Or, met dubbele, in cisterciënzerstijl gewelfde kelders."
+aanrader_3_en: "chateau-de-marsannay | Château six kilometres from Dijon, in the northernmost commune of the Côte d'Or, with double cellars vaulted in Cistercian style."
+aanrader_4: "maison-denis-perret | Wijnwinkel in Beaune opgericht in 1974 door vijf grote Beaunoise négociants, waaronder Bouchard Père & Fils en Louis Jadot, vlak bij de Hospices de Beaune."
+aanrader_4_en: "maison-denis-perret | Wine shop in Beaune founded in 1974 by five major Beaune négociants, including Bouchard Père & Fils and Louis Jadot, close to the Hospices de Beaune."
+aanrader_5: "le-soufflot | Restaurant van chef Jérémy Pèze in een voormalig wijnboerdershuis in het hart van Meursault, geopend in 2018 en inmiddels hét adres van de Côte de Beaune onder wijnmakers en liefhebbers."
+aanrader_5_en: "le-soufflot | Restaurant of chef Jérémy Pèze in a former winegrower's house in the heart of Meursault, opened in 2018 and now the go-to address of the Côte de Beaune among winemakers and enthusiasts."
 faq: |-
   ### Wat is de beste uitvalsbasis voor een wijnreis door de Bourgogne?
   Beaune. In het centrum zitten tientallen wijnbars, en binnen een half uur rijden ben je in de wijndorpen van de Côte d'Or. Chablis ligt apart, meer dan een uur rijden naar het noorden.

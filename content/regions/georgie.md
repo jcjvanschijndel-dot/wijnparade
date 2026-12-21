@@ -37,4 +37,14 @@ short_description_en: >-
   Qvevri wine from saperavi and rkatsiteli in Kakheti, with Tbilisi and
   Mtskheta as your base.
 bg_image: /uploads/chateau-mukhrani.webp
+aanrader_1: "8000-vintages | Wijnbar en -winkel genoemd naar de achtduizend jaar oude Georgische wijntraditie, met een ruime kaart Georgische wijnen per glas en bij de fles."
+aanrader_1_en: "8000-vintages | A wine bar and shop named after Georgia's eight-thousand-year-old wine tradition, with a wide range of Georgian wines by the glass or bottle."
+aanrader_2: "chateau-mukhrani | 19e-eeuws kasteel in de Mukhrani-vallei bij Tbilisi, gebouwd door prins Ivane Mukhranbatoni en in 2002 gerestaureerd; stond in 2026 op plek 55 van de World's Best Vineyards."
+aanrader_2_en: "chateau-mukhrani | 19th-century castle in the Mukhrani valley near Tbilisi, built by Prince Ivane Mukhranbatoni and restored in 2002; ranked 55th in the World's Best Vineyards 2026."
+aanrader_3: "shumi-winery | Wijnhuis in Tsinandali, Kachetië, met een historische druivencollectie en een museum voor Georgische wijn; nieuwkomer op plek 70 van de World's Best Vineyards 2026."
+aanrader_3_en: "shumi-winery | Winery in Tsinandali, Kakheti, with a historic grape collection and a museum of Georgian wine; a new entry at 70th in the World's Best Vineyards 2026."
+aanrader_4: "vino-underground | De eerste bar van Tbilisi die zich volledig op natuurwijn richtte, mede opgericht door Georgische wijnmakers, met zo'n 350 Georgische natuurwijnen in een gewelfde kelder."
+aanrader_4_en: "vino-underground | Tbilisi's first bar devoted entirely to natural wine, co-founded by Georgian winemakers, with around 350 Georgian natural wines in a vaulted cellar."
+aanrader_5: "iagos-winery | Wijnmakerij van Iago Bitarishvili in het dorp Chardakhi bij Tbilisi, een van de weinigen die de bijna uitgestorven druif Chinuri uitsluitend in qvevri maakt, zonder additieven of filters."
+aanrader_5_en: "iagos-winery | Winery of Iago Bitarishvili in the village of Chardakhi near Tbilisi, one of the few making the near-extinct Chinuri grape entirely in qvevri, with no additives or filtering."
 ---

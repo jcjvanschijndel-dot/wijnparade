@@ -52,16 +52,16 @@ intro_en: |-
   - **Delfshaven:** [’t Ouwe Bruggetje](/en/locations/t-ouwe-bruggetje), on the water since 1989, with wines from its own imports and a wine shop next door.
 
   Only looking for a wine bar? Read [Wine bars in Rotterdam, by neighbourhood](/en/articles/wine-bars-rotterdam).
-aanrader_1: "wijnbar-het-eigendom | De eerste wijnbar van de Witte de Withstraat, met 35 wijnen per glas."
-aanrader_1_en: "wijnbar-het-eigendom | The first wine bar on the Witte de Withstraat, with 35 wines by the glass."
-aanrader_2: "vineum | Meer dan 1.750 wijnen, en dure flessen per glas via de Coravin."
-aanrader_2_en: "vineum | More than 1,750 wines, and expensive bottles by the glass via Coravin."
-aanrader_3: "notk | Restaurant, wijnbar en wijnwinkel in één, op Katendrecht."
-aanrader_3_en: "notk | Restaurant, wine bar and wine shop in one, on Katendrecht."
-aanrader_4: "juni-rotterdam | De eerste wijn- en kaasbar van Rotterdam, zonder reservering."
-aanrader_4_en: "juni-rotterdam | Rotterdam's first wine and cheese bar, walk-in only."
-aanrader_5: "wijnkoperij-platenburg | Wijnwinkel van bijna 130 jaar met wijnbar Proef ernaast."
-aanrader_5_en: "wijnkoperij-platenburg | A wine shop of almost 130 years, with the Proef wine bar next door."
+aanrader_1: "restobar-vista | Restaurant op de begane grond van De Rotterdam, tweede zaak van Ingrid en Henrie van der Heijden naast het Michelinster-restaurant Vista in Willemstad, met zicht op de Nieuwe Maas."
+aanrader_1_en: "restobar-vista | Restaurant on the ground floor of De Rotterdam, the second venture of Ingrid and Henrie van der Heijden alongside their Michelin-starred Vista in Willemstad, overlooking the Nieuwe Maas."
+aanrader_2: "cafe-verward | Café in Rotterdam van sommelier Ward de Zeeuw en chef Bas Fraterman, geopend in 2016 met koffie, eten en een persoonlijke wijnkaart."
+aanrader_2_en: "cafe-verward | Café in Rotterdam by sommelier Ward de Zeeuw and chef Bas Fraterman, opened in 2016, combining coffee, food and a personal wine list."
+aanrader_3: "wijnkoperij-platenburg | Wijnwinkel van bijna 130 jaar met wijnbar Proef ernaast."
+aanrader_3_en: "wijnkoperij-platenburg | A wine shop of almost 130 years, with the Proef wine bar next door."
+aanrader_4: "rotonde | Restaurant aan de Goudsesingel in Rotterdam met vegetarisch, grotendeels plantaardig eten op open houtvuur, en een wijnkaart van alleen natuurlijke en biodynamische wijnen van Birk Heijkants."
+aanrader_4_en: "rotonde | Restaurant on the Goudsesingel in Rotterdam serving vegetarian, largely plant-based food over an open wood fire, with a wine list of only natural and biodynamic wines curated by Birk Heijkants."
+aanrader_5: "notk | Restaurant, wijnbar en wijnwinkel in één, op Katendrecht."
+aanrader_5_en: "notk | Restaurant, wine bar and wine shop in one, on Katendrecht."
 faq: |-
   ### Waar drink je natuurwijn in Rotterdam?
   Bij Café Verward aan de Hoogstraat, zonder vaste kaart, en bij Bar Bocht aan de Goudsesingel. LUX aan de 's-Gravendijkwal schenkt alleen natuurwijn, en in het Oude Noorden kun je terecht bij Café Kiem en Klaargemaakt.

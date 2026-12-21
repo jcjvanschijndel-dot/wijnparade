@@ -58,16 +58,16 @@ intro_en: |-
   - **Wine shops:** natural wine at [Vleck](/en/locations/vleck-wijnen) and small wine estates at [Chatobi](/en/locations/chatobi), both on the Nachtegaalstraat in Oost. In the city centre, [De Vinotheek](/en/locations/de-vinotheek), [Utregs Wijnhuis](/en/locations/utregs-wijnhuis) behind the Dom and importer [Welkom aan Tafel](/en/locations/welkom-aan-tafel), with a tasting cellar under the shop.
 
   Only looking for a wine bar or wine shop? Read [Wine bars and wine shops in Utrecht](/en/articles/wine-bars-utrecht).
-aanrader_1: "wijnbar-vinvin | Geen gedrukte wijnkaart: het team helpt je kiezen uit ruim dertig wijnen."
-aanrader_1_en: "wijnbar-vinvin | No printed list: the team helps you choose from over thirty wines."
-aanrader_2: "talud9 | Meer dan 50 wijnen per glas, tussen het Domplein en de Oudegracht."
-aanrader_2_en: "talud9 | More than 50 wines by the glass, between the Domplein and the Oudegracht."
-aanrader_3: "cafe-restaurant-terroir | Eerst je wijn kiezen uit zo'n 500, dan je gerecht."
-aanrader_3_en: "cafe-restaurant-terroir | Choose your wine first from around 500, then your dish."
-aanrader_4: "wijnbar-vino | Meer dan 140 wijnen in de Winkel van Sinkel aan de Oudegracht."
-aanrader_4_en: "wijnbar-vino | More than 140 wines in the Winkel van Sinkel on the Oudegracht."
-aanrader_5: "vleck-wijnen | Natuurwijn van kleine wijnmakers, op vrijdag vaak een proeverij."
-aanrader_5_en: "vleck-wijnen | Natural wine from small winemakers, often a tasting on Fridays."
+aanrader_1: "bistro-madeleine | Franse bar-bistro aan 't Wed in Utrecht met een bijna dagelijks wisselende kaart en wijnen gekozen door sommelier Apolline Hüni."
+aanrader_1_en: "bistro-madeleine | French bar-bistro on 't Wed in Utrecht with an almost daily changing menu and wines chosen by sommelier Apolline Hüni."
+aanrader_2: "bar-bet | Wijnbistro aan 't Wed in Utrecht, geopend in 2024, met een kaart van zo'n 250 flessen en 30 wijnen per glas: klassiekers, toegankelijke wijnen en naturel door elkaar."
+aanrader_2_en: "bar-bet | Wine bistro on 't Wed in Utrecht, opened in 2024, with a list of around 250 bottles and 30 wines by the glass: classics, accessible wines and natural wine side by side."
+aanrader_3: "chatobi | Wijnwinkel in de Nachtegaalstraat in Utrecht-Oost, begonnen als webwinkel van programmamaker Tobias Camman en sinds september 2025 met een vaste winkel."
+aanrader_3_en: "chatobi | Wine shop in the Nachtegaalstraat in Utrecht-Oost, started as a webshop by TV producer Tobias Camman and open as a physical shop since September 2025."
+aanrader_4: "cafe-restaurant-terroir | Eerst je wijn kiezen uit zo'n 500, dan je gerecht."
+aanrader_4_en: "cafe-restaurant-terroir | Choose your wine first from around 500, then your dish."
+aanrader_5: "fico | Restaurant aan de Veilinghaven in Utrecht, opvolger van Restaurant de Veiling, met een Italiaanse keuken zonder à-la-carte: alleen menu's van vier tot zes gangen."
+aanrader_5_en: "fico | Restaurant on the Veilinghaven in Utrecht, successor to Restaurant de Veiling, serving Italian cuisine with no à la carte: only four- to six-course menus."
 faq: |-
   ### Waar drink je natuurwijn in Utrecht?
   Bij VinVin in de Predikherenstraat, bij Bar Bet aan 't Wed en bij Rosie aan het Lucasbolwerk. Bij Talud9 is een deel van de kaart naturel. Voor een fles ga je naar Vleck in Oost of De Vinotheek in de binnenstad.

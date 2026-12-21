@@ -95,16 +95,16 @@ intro_en: |-
     - Near Poggi del Sasso is [Colle Massaro](/en/locations/colle-massaro), with a cellar on the Toscana Wine Architecture circuit.
 
   Want to stay at a winery? Read [Wine hotels in Tuscany](/en/articles/wine-stays-tuscany).
-aanrader_1: "antinori | Wijnmakerij in de heuvel met een spiraaltrap, in 2022 de beste ter wereld volgens World's Best Vineyards."
-aanrader_1_en: "antinori | A winery built into the hill with a spiral staircase, named the world's best by World's Best Vineyards in 2022."
-aanrader_2: "casdtello-di-brolio | Sinds 1141 van de familie Ricasoli, waar de originele formule voor Chianti werd bedacht."
-aanrader_2_en: "casdtello-di-brolio | Owned by the Ricasoli family since 1141, where the original formula for Chianti was devised."
-aanrader_3: "castello-di-ama | Wijn en hedendaagse kunst, met lunch in een villa uit de achttiende eeuw."
-aanrader_3_en: "castello-di-ama | Wine and contemporary art, with lunch in an 18th-century villa."
-aanrader_4: "enoteca-la-fortezza-di-montalcino | Brunello's naast elkaar proeven in het fort van Montalcino."
-aanrader_4_en: "enoteca-la-fortezza-di-montalcino | Taste Brunellos side by side in the fortress of Montalcino."
-aanrader_5: "tenuta-meraviglia | Bolgheri met uitzicht op zee, en een kelder in een oude steengroeve."
-aanrader_5_en: "tenuta-meraviglia | Bolgheri with a sea view and a cellar in an old quarry."
+aanrader_1: "le-vecchie-mura | Restaurant in Toscane met een heerlijk terras, een vast adres voor een maaltijd tijdens een wijnreis door de streek."
+aanrader_1_en: "le-vecchie-mura | Restaurant in Tuscany with a lovely terrace, a reliable address for a meal during a wine trip through the region."
+aanrader_2: "enoteca-la-fortezza-di-montalcino | Brunello's naast elkaar proeven in het fort van Montalcino."
+aanrader_2_en: "enoteca-la-fortezza-di-montalcino | Taste Brunellos side by side in the fortress of Montalcino."
+aanrader_3: "icario | Wijnhuis bij Montepulciano dat Vino Nobile DOCG maakt naast olijfolie van 2.500 eigen bomen, met Villa Icario voor overnachting."
+aanrader_3_en: "icario | Winery near Montepulciano making Vino Nobile DOCG alongside olive oil from 2,500 of its own trees, with Villa Icario offering overnight stays."
+aanrader_4: "enoteca-alessi | Enoteca in het hart van de Florentijnse oude stad, geopend in 1952 en sindsdien gerund door de familie Alessi, met meer dan tweeduizend wijnetiketten."
+aanrader_4_en: "enoteca-alessi | Wine shop in the heart of Florence's old town, opened in 1952 and run by the Alessi family ever since, with more than two thousand wine labels."
+aanrader_5: "tenuta-di-capezzana | Landgoed in Carmignano bij Florence, geleid door de familie Contini Bonacossi sinds 1926, bekend om de Trefiano, een Carmignano Riserva uit wijngaarden rond een 16e-eeuwse villa."
+aanrader_5_en: "tenuta-di-capezzana | Estate in Carmignano near Florence, run by the Contini Bonacossi family since 1926, known for the Trefiano, a Carmignano Riserva from vineyards around a 16th-century villa."
 faq: |-
   ### Wat is de beste uitvalsbasis voor een wijnreis door Toscane?
   Florence en Siena. De wijnhuizen van de Chianti Classico liggen ertussenin, op rijafstand van allebei. Voor Montalcino en Montepulciano zit je verder naar het zuiden, en Bolgheri ligt aan de kust.

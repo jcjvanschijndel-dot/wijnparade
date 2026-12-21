@@ -93,16 +93,16 @@ intro_en: |-
     - [Quinta de Lourosa](/en/locations/quinta-de-lourosa) is forty kilometres from Porto.
 
   Only visiting the port lodges? Read [Visiting Port houses in Porto: the cellars of Vila Nova de Gaia](/en/articles/port-houses-porto).
-aanrader_1: "caves-ferreira | Het enige grote porthuis dat sinds 1751 volledig Portugees is gebleven."
-aanrader_1_en: "caves-ferreira | The only big port house that has stayed fully Portuguese since 1751."
+aanrader_1: "bomfim-1896 | Restaurant van chef Pedro Lemos op Quinta do Bomfim, aan de rivier bij Pinhão."
+aanrader_1_en: "bomfim-1896 | Chef Pedro Lemos's restaurant at Quinta do Bomfim, by the river at Pinhão."
 aanrader_2: "prova | Wijnbar in Porto waar je elke wijn uit de schappen per glas bestelt."
 aanrader_2_en: "prova | Porto wine bar where you can order any wine on the shelves by the glass."
-aanrader_3: "quinta-do-crasto | Misschien wel het mooiste uitzicht van de Douro, tussen Régua en Pinhão."
-aanrader_3_en: "quinta-do-crasto | Perhaps the finest view in the Douro, between Régua and Pinhão."
-aanrader_4: "quinta-do-vallado | Een van de oudste quinta's van de Douro, terug tot 1716, met overnachting."
-aanrader_4_en: "quinta-do-vallado | One of the oldest quintas in the Douro, dating back to 1716, with rooms."
-aanrader_5: "bomfim-1896 | Restaurant van chef Pedro Lemos op Quinta do Bomfim, aan de rivier bij Pinhão."
-aanrader_5_en: "bomfim-1896 | Chef Pedro Lemos's restaurant at Quinta do Bomfim, by the river at Pinhão."
+aanrader_3: "quinta-de-sao-luiz-kopke | Bakermat van het merk Kopke aan de linkeroever van de Douro bij Pinhão, met een wandeling door de wijngaarden en een proeverij van Kopke-port en Douro-wijn."
+aanrader_3_en: "quinta-de-sao-luiz-kopke | Birthplace of the Kopke brand on the left bank of the Douro near Pinhão, with a walk through the vineyards and a tasting of Kopke Port and Douro wine."
+aanrader_4: "marthas-wines-spirits | Wijnwinkel bij Abaças in de Douro, ontstaan tussen de wijngaarden, met herinneringen aan generaties wijnpassie bewaard in elke fles."
+aanrader_4_en: "marthas-wines-spirits | Wine shop near Abaças in the Douro, born among the vineyards, carrying generations of wine passion in every bottle."
+aanrader_5: "seixo | Restaurant hoog boven de Douro, alleen open voor lunch, met een van de mooiste uitzichten van de vallei, goed te combineren met een Sandeman-portproeverij."
+aanrader_5_en: "seixo | Restaurant high above the Douro, lunch only, with one of the valley's finest views, easily combined with a Sandeman Port tasting."
 faq: |-
   ### Welke porthuizen kun je in Porto bezoeken?
   In Vila Nova de Gaia liggen Caves Ferreira, Sandeman, Churchill's en Espaço Porto Cruz op loopafstand van elkaar. In Graham's Lodge zit restaurant en wijnbar Vinum. Je combineert makkelijk twee of drie bezoeken op een dag.

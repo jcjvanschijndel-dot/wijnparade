@@ -61,14 +61,14 @@ intro_en: |-
   Only looking for a wine bar? Read [The wine bars of Amsterdam, by neighbourhood](/en/articles/wine-bars-amsterdam).
 aanrader_1: "oocker | Gezellige wijnbar aan het Frederiksplein, met veel originele wijnen per glas."
 aanrader_1_en: "oocker | A cosy wine bar on the Frederiksplein, with plenty of original wines by the glass."
-aanrader_2: "sinck | Zo'n 400 wijnen in een souterrain aan de Prinsengracht."
-aanrader_2_en: "sinck | Around 400 wines in a basement on the Prinsengracht."
-aanrader_3: "bar-francois | Franse buurtwijnbar in Oud-West, solo gerund door Paco."
-aanrader_3_en: "bar-francois | French neighbourhood wine bar in Oud-West, run solo by Paco."
-aanrader_4: "rijsel | Bib Gourmand met een van de meest doordachte wijnkaarten van het land."
-aanrader_4_en: "rijsel | Bib Gourmand with one of the country's most thoughtful wine lists."
-aanrader_5: "cave-rokin | Wijnwinkel sinds 1987, in de kelder van een 17e-eeuws pand."
-aanrader_5_en: "cave-rokin | Wine shop since 1987, in the cellar of a 17th-century building."
+aanrader_2: "rijsel | Bib Gourmand met een van de meest doordachte wijnkaarten van het land."
+aanrader_2_en: "rijsel | Bib Gourmand with one of the country's most thoughtful wine lists."
+aanrader_3: "cave-rokin | Wijnwinkel sinds 1987, in de kelder van een 17e-eeuws pand."
+aanrader_3_en: "cave-rokin | Wine shop since 1987, in the cellar of a 17th-century building."
+aanrader_4: "zoldering | Restaurant in Amsterdam waar de wijnkaart en de gerechten tot de top van de stad behoren, met eigen wijnwinkel Lof om de wijnen ook mee te nemen; reserveer op tijd."
+aanrader_4_en: "zoldering | Restaurant in Amsterdam where the wine list and the food both rank among the city's best, with its own wine shop, Lof, to take the wines home; book ahead."
+aanrader_5: "bistrot-neuf | Frans restaurant in Amsterdam waar wijn het vertrekpunt van de kaart is, bekroond met een Star Wine List White Star en By the Glass List of the Year 2024."
+aanrader_5_en: "bistrot-neuf | French restaurant in Amsterdam where wine is the starting point of the menu, awarded a Star Wine List White Star and By the Glass List of the Year 2024."
 faq: |-
   ### Waar drink je natuurwijn in Amsterdam?
   Bij GlouGlou in De Pijp, sinds 2015 de eerste naturelwijnbar van Nederland. Bottleshop aan de Wibautstraat schenkt alleen natuurwijn, met meer dan 350 flessen. Ook Buurtcafé de Tros in Watergraafsmeer legt de nadruk op natuurwijn.

@@ -95,16 +95,16 @@ intro_en: |-
     - Cannes has the wine bars [Quille](/en/locations/quille) and [Gencel](/en/locations/cave-et-bar-a-vins-gencel), and [UVA](/en/locations/uva) with more than 200 wines.
     - From April to October you can take a boat to the monks of [Lérins Abbey](/en/locations/lerins-abdij) for a tasting.
     - In the hills behind Nice is [La Cave de Tourrettes](/en/locations/la-cave-de-tourrettes), and in Antibes you eat under a fig tree at [Le Figuier de Saint-Esprit](/en/locations/le-figuier-de-saint-esprit).
-aanrader_1: "lerins-abdij | Per boot naar de monniken van Lérins voor een proeverij, van april tot oktober."
-aanrader_1_en: "lerins-abdij | By boat to the monks of Lérins for a tasting, from April to October."
-aanrader_2: "domaine-de-la-begude | Op het hoogste punt van Bandol, als een balkon boven zee."
-aanrader_2_en: "domaine-de-la-begude | At the highest point of Bandol, like a balcony above the sea."
-aanrader_3: "chateau-de-la-gaude | Bastide met uitzicht op de Sainte-Victoire, tien minuten van Aix."
-aanrader_3_en: "chateau-de-la-gaude | A bastide with views of the Sainte-Victoire, ten minutes from Aix."
-aanrader_4: "mas-des-infirmieres | Wijn uit de Luberon tussen de filmdecors van Ridley Scott."
-aanrader_4_en: "mas-des-infirmieres | Luberon wine among Ridley Scott's film sets."
-aanrader_5: "domaine-du-paternel | Witte Cassis proeven zonder afspraak, gewoon binnenlopen."
-aanrader_5_en: "domaine-du-paternel | Taste white Cassis without booking: just walk in."
+aanrader_1: "la-bonne-mere | Klein pizza-adres in een smal steegje van de historische binnenstad van Cassis, vlak bij de Sint-Michielskerk, waar mensen van ver voor komen."
+aanrader_1_en: "la-bonne-mere | Small pizza spot in a narrow alley of Cassis's historic centre, near the Saint-Michel church, that draws visitors from far away."
+aanrader_2: "cave-et-bar-a-vins-gencel | Wijnbar in de oude stad van Cannes, vlak bij de haven, voorheen vooral actief in wijnlevering aan boten."
+aanrader_2_en: "cave-et-bar-a-vins-gencel | Wine bar in Cannes' old town, close to the harbour, previously known mainly for supplying wine to boats."
+aanrader_3: "chateau-vaudois | Landgoed van 93 hectare op de heuvels van het Massif des Maures, tussen Saint-Raphaël en Saint-Tropez, met achttien hectare wijngaard en zicht op de Middellandse Zee."
+aanrader_3_en: "chateau-vaudois | 93-hectare estate on the hills of the Massif des Maures, between Saint-Raphaël and Saint-Tropez, with eighteen hectares of vines overlooking the Mediterranean."
+aanrader_4: "la-chipote | Restaurant in de baai van Renécros, de rustigste hoek van Bandol, onderdeel van Hôtel Plein Large maar open voor iedereen, met uitzicht op de Middellandse Zee."
+aanrader_4_en: "la-chipote | Restaurant in the bay of Renécros, the quietest corner of Bandol, part of Hôtel Plein Large but open to all, overlooking the Mediterranean."
+aanrader_5: "le-figuier-de-saint-esprit | Restaurant van chef Christian Morisset in de vestingmuren van het oude Antibes, gebouwd rond een patio onder een eeuwenoude vijgenboom, gerund met zijn zonen Jordan en Matthias."
+aanrader_5_en: "le-figuier-de-saint-esprit | Restaurant of chef Christian Morisset within the old ramparts of Antibes, built around a patio beneath a centuries-old fig tree, run with his sons Jordan and Matthias."
 faq: |-
   ### Waar kun je wijn proeven in de Provence zonder afspraak?
   Bij Domaine du Paternel in Cassis loop je gewoon binnen voor een eenvoudige proeverij. Ook de proefkelder van Domaine des Peyre in de Luberon is het hele jaar open. Bij Terrebrune bij Bandol kun je van maandag tot en met zaterdag proeven, maar voor een rondleiding maak je een afspraak.

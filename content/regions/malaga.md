@@ -89,16 +89,16 @@ intro_en: |-
     - [Cascada](/en/locations/cascada) is in the hills of the Sierra Blanca.
 
   More about the wine bars and wineries? Read [Wine in Málaga and Marbella: wine bars, bodegas and wineries](/en/articles/wine-malaga-marbella).
-aanrader_1: "antigua-casa-de-guardia | De oudste wijnbar van Málaga, sinds 1840, met wijn uit 24 vaten."
-aanrader_1_en: "antigua-casa-de-guardia | Málaga's oldest wine bar, since 1840, with wine from 24 barrels."
-aanrader_2: "los-patios-de-beatas | Meer dan 600 wijnen, waarvan meer dan 50 per glas, bij het Picassomuseum."
-aanrader_2_en: "los-patios-de-beatas | More than 600 wines, over 50 by the glass, near the Picasso Museum."
-aanrader_3: "vertical | Sommelier Julio Barluenga laat je wijnen van kleine producenten proeven."
-aanrader_3_en: "vertical | Sommelier Julio Barluenga has you taste wines from small producers."
-aanrader_4: "bodegas-bentomiz | Wijnhuis in de Axarquía op 500 tot 800 meter, met uitzicht op zee."
-aanrader_4_en: "bodegas-bentomiz | Winery in the Axarquía at 500 to 800 metres, with a sea view."
-aanrader_5: "adivino | Wijnbar, wijnwinkel en galerie in Marbella, met begeleide proeverijen."
-aanrader_5_en: "adivino | Wine bar, wine shop and gallery in Marbella, with guided tastings."
+aanrader_1: "araboka | 'Casa de vinos y comidas' in het oude centrum van Málaga met familierecepten uit Andalusië en een wijnkaart die Peñín de hoogste score geeft."
+aanrader_1_en: "araboka | A 'casa de vinos y comidas' in Málaga's old centre, serving Andalusian family recipes with a wine list rated top score by Peñín."
+aanrader_2: "adivino | Wijnbar, wijnwinkel en galerie in Marbella, met begeleide proeverijen."
+aanrader_2_en: "adivino | Wine bar, wine shop and gallery in Marbella, with guided tastings."
+aanrader_3: "bodega-dona-felisa | Familiewijnhuis op 900 meter hoogte bij Ronda, opgericht in 1999, in een gebied dat al sinds de Romeinse tijd wijn maakt."
+aanrader_3_en: "bodega-dona-felisa | Family winery at 900 metres altitude near Ronda, founded in 1999, in an area that has made wine since Roman times."
+aanrader_4: "crespillo-innova | Wijnwinkel en slager tussen het centrum van Málaga en het strand, met Spaanse topwijnen scherp geprijsd en een ruime keuze Iberico-ham."
+aanrader_4_en: "crespillo-innova | Wine shop and butcher between central Málaga and the beach, with sharply priced Spanish top wines and a wide choice of Iberico ham."
+aanrader_5: "arte-de-cozina | Restaurant in een gerestaureerd 17e-eeuws pand in Málaga dat oude lokale recepten laat herleven, rond een overdekte patio, met kamers om te overnachten."
+aanrader_5_en: "arte-de-cozina | Restaurant in a restored 17th-century building in Málaga reviving old local recipes, set around a covered patio, with rooms to stay overnight."
 faq: |-
   ### Wat is de oudste wijnbar van Málaga?
   Antigua Casa de Guardia aan de Alameda Principal, sinds 1840. Langs de achterwand liggen 24 eikenhouten vaten. De barmannen tappen de wijn direct in kleine glazen en schrijven je rekening met krijt op de bar.

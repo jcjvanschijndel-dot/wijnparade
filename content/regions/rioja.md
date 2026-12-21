@@ -65,14 +65,14 @@ intro_en: |-
     - The [Ysios](/en/locations/bodegas-ysios) building was designed by Santiago Calatrava and has a wave-shaped aluminium roof.
     - [Viña Real](/en/locations/vina-real) keeps its barrels in two 125-metre tunnels carved into the mountain.
     - In Elciego you'll find [Marqués de Riscal](/en/locations/marques-de-riscal), with a titanium roof by Frank Gehry, a hotel and a restaurant.
-aanrader_1: "marques-de-riscal | Het titanium dak van Frank Gehry, met hotel en restaurant, in Elciego."
-aanrader_1_en: "marques-de-riscal | Frank Gehry's titanium roof, with a hotel and restaurant, in Elciego."
-aanrader_2: "muga | Een van de weinige wijnhuizen met een eigen kuiperij, in Haro."
-aanrader_2_en: "muga | One of the few wineries with its own cooperage, in Haro."
-aanrader_3: "bodegas-casa-primicia | Het enige wijnhuis binnen de muren van Laguardia, met kelders van 900 jaar oud."
-aanrader_3_en: "bodegas-casa-primicia | The only winery inside the walls of Laguardia, with 900-year-old cellars."
-aanrader_4: "bodegas-ysios | Gebouw van Santiago Calatrava, onder de Sierra de Cantabria."
-aanrader_4_en: "bodegas-ysios | A Santiago Calatrava building beneath the Sierra de Cantabria."
+aanrader_1: "bodega-marques-de-murrieta | Rioja-wijnhuis met 300 hectare eigen wijngaard, traditionele stijl met lange eikenhoutrijping, bekend om de Castillo Ygay Gran Reserva."
+aanrader_1_en: "bodega-marques-de-murrieta | Rioja winery with 300 hectares of its own vineyards, a traditional style with long oak ageing, known for its Castillo Ygay Gran Reserva."
+aanrader_2: "baco | Wijnwinkel en ontmoetingsplek in Rioja met regelmatige thema-proeverijen, 'Wine Flights' en lezingen over de geschiedenis van Riojawijn."
+aanrader_2_en: "baco | Wine shop and meeting place in Rioja with regular theme tastings, 'Wine Flights' and talks on the history of Rioja wine."
+aanrader_3: "bodegas-ysios | Gebouw van Santiago Calatrava, onder de Sierra de Cantabria."
+aanrader_3_en: "bodegas-ysios | A Santiago Calatrava building beneath the Sierra de Cantabria."
+aanrader_4: "marques-de-riscal | Het titanium dak van Frank Gehry, met hotel en restaurant, in Elciego."
+aanrader_4_en: "marques-de-riscal | Frank Gehry's titanium roof, with a hotel and restaurant, in Elciego."
 aanrader_5: "bodega-miguel-merino | De familie leidt je zelf rond, in het dorp Briones."
 aanrader_5_en: "bodega-miguel-merino | The family shows you round themselves, in the village of Briones."
 faq: |-

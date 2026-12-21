@@ -107,16 +107,16 @@ intro_en: |-
     - Also in Sauternes: [Rayne Vigneau](/en/locations/chateau-de-rayne-vigneau) and [Lafaurie-Peyraguey](/en/locations/chateau-lafaurie-peyraguey), with a hotel full of Lalique crystal.
 
   Want to stay at a château? Read [Stay at a château in Bordeaux](/en/articles/wine-stays-bordeaux).
-aanrader_1: "chateau-les-carmes-haut-brion | Het enige château midden in de stad, bereikbaar met de tram."
-aanrader_1_en: "chateau-les-carmes-haut-brion | The only château in the middle of the city, reachable by tram."
-aanrader_2: "chateau-haut-bailly | Wijn, eten en slapen samen, in Pessac-Léognan."
-aanrader_2_en: "chateau-haut-bailly | Wine, food and a place to stay together, in Pessac-Léognan."
-aanrader_3: "chateau-pichon-longueville-baron | De torens en de vijver aan de Route des Châteaux in Pauillac."
-aanrader_3_en: "chateau-pichon-longueville-baron | The towers and pond on the Route des Châteaux in Pauillac."
-aanrader_4: "chateau-villemaurine | Zeven hectare ondergrondse kalksteengroeven onder Saint-Émilion."
-aanrader_4_en: "chateau-villemaurine | Seven hectares of underground limestone quarries beneath Saint-Émilion."
-aanrader_5: "chateau-la-tour-blanche | Premier Cru Classé van Sauternes, van de staat en met een eigen wijnschool."
-aanrader_5_en: "chateau-la-tour-blanche | A Sauternes Premier Cru Classé owned by the state, with its own wine school."
+aanrader_1: "le-caffe-cuisine | Gezellig adres bij Saint-Émilion, goed te combineren met een fietstocht door de wijnvelden, met een relaxed terras."
+aanrader_1_en: "le-caffe-cuisine | Relaxed address near Saint-Émilion, easy to combine with a bike ride through the vineyards, with a laid-back terrace."
+aanrader_2: "musee-du-vin-et-du-negoce | Museum in de Chartrons in Bordeaux over de geschiedenis van de Bordeaux-wijnhandel, in drie gewelfde kelders, met workshops en een afsluitende proeverij van kleinere producenten."
+aanrader_2_en: "musee-du-vin-et-du-negoce | Museum in Bordeaux's Chartrons district on the history of the Bordeaux wine trade, in three vaulted cellars, with workshops and a closing tasting of smaller producers."
+aanrader_3: "chateau-pape-clement | Wijndomein in Pessac, op zo'n 15 minuten van het centrum van Bordeaux, een van de oudste en meest gerenommeerde châteaux van de Graves."
+aanrader_3_en: "chateau-pape-clement | Winery in Pessac, around 15 minutes from the centre of Bordeaux, one of the oldest and most renowned châteaux of the Graves."
+aanrader_4: "chateau-troplong-mondot | Château op het hoogste punt van Saint-Émilion, met het sterrenrestaurant Les Belles Perdrix, overnachtingsmogelijkheden en het hele jaar rondleidingen met proeverij over de wijngaarden."
+aanrader_4_en: "chateau-troplong-mondot | Château on the highest point of Saint-Émilion, with starred restaurant Les Belles Perdrix, overnight stays and year-round tours ending in a tasting overlooking the vineyards."
+aanrader_5: "chateau-siran | Château in de Médoc dat Margaux-kwaliteit biedt zonder de wachtlijsten en prijskaartjes van de grote namen, met een rondleiding vol verrassingen."
+aanrader_5_en: "chateau-siran | Château in the Médoc offering Margaux-quality wine without the waiting lists and price tags of the big names, with a tour full of surprises."
 faq: |-
   ### Kun je een château bezoeken zonder auto?
   Ja. [Les Carmes Haut-Brion](/locations/chateau-les-carmes-haut-brion) ligt midden in de stad, op zes straten van de tram. [Pape Clement](/locations/chateau-pape-clement) in Pessac ligt op een kwartier van het centrum. Saint-Émilion verken je goed te voet of met de fiets. Voor de Médoc en Sauternes heb je een auto nodig.
