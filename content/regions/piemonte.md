@@ -89,16 +89,16 @@ intro_en: |-
     - [Garrone Evasio & Figlio](/en/locations/garrone-evasio-figlio) is in the hills of the Monferrato.
 
   For a route village by village, read [Visiting Barolo and Barbaresco](/en/articles/visiting-barolo-barbaresco). To sleep among the vineyards, read [Where to stay in the Langhe](/en/articles/wine-stays-piedmont).
-aanrader_1: "produttori-del-barbaresco | Coöperatie van 53 boeren in Barbaresco, opgericht in 1894."
-aanrader_1_en: "produttori-del-barbaresco | A cooperative of 53 growers in Barbaresco, founded in 1894."
-aanrader_2: "locanda-in-cannubi | Midden in de cru Cannubi, met drie pagina's Barolo Cannubi op de kaart."
-aanrader_2_en: "locanda-in-cannubi | In the heart of the Cannubi cru, with three pages of Barolo Cannubi on the list."
-aanrader_3: "vinoteca-centro-storico | Enoteca onder het kasteel van Serralunga d'Alba."
-aanrader_3_en: "vinoteca-centro-storico | An enoteca below the castle of Serralunga d'Alba."
-aanrader_4: "la-piola | Het eenvoudige restaurant van de familie Ceretto, tegenover de kathedraal van Alba."
-aanrader_4_en: "la-piola | The Ceretto family's simple restaurant, opposite Alba's cathedral."
-aanrader_5: "coppo | Barbera proeven in tufstenen tunnels onder Canelli, UNESCO-werelderfgoed."
-aanrader_5_en: "coppo | Barbera tasting in tufa tunnels below Canelli, a UNESCO World Heritage site."
+aanrader_1: "ant | Restaurant in een Piemontese boerderij met verbonden gewelfde ruimtes, in het stille, authentieke Novello — een van de elf Barolo-gemeenten."
+aanrader_1_en: "ant | Restaurant in a Piedmontese farmhouse of interconnected vaulted rooms, in the quiet, authentic village of Novello — one of the eleven Barolo communes."
+aanrader_2: "al-nido-della-cinciallegra | Oudste enoteca van Neive, een van de mooiste dorpen van de Langhe en het hart van Barbaresco, met een rustige, persoonlijke aanpak sinds 2011."
+aanrader_2_en: "al-nido-della-cinciallegra | Oldest enoteca of Neive, one of the finest villages of the Langhe and the heart of Barbaresco, run with a calm, personal touch since 2011."
+aanrader_3: "coppo | Barbera proeven in tufstenen tunnels onder Canelli, UNESCO-werelderfgoed."
+aanrader_3_en: "coppo | Barbera tasting in tufa tunnels below Canelli, a UNESCO World Heritage site."
+aanrader_4: "vinoland | Privé-wijnwinkel aan de Via Roma in Barolo met de grote namen van Barolo en Barbaresco, inclusief back vintages van 20 tot 30 jaar oud, en deskundig persoonlijk advies."
+aanrader_4_en: "vinoland | Private wine shop on the Via Roma in Barolo with the great names of Barolo and Barbaresco, including back vintages of 20 to 30 years, and expert personal advice."
+aanrader_5: "gd-vajra | Wijnhuis in Vergne, de hoogstgelegen gemeente van Barolo, dat sinds 2009 ook het kleinschalige Luigi Baudana-landgoed beheert; die Barolo 2022 won een Decanter Best in Show."
+aanrader_5_en: "gd-vajra | Winery in Vergne, the highest-altitude commune of Barolo, which since 2009 has also run the small Luigi Baudana estate; its 2022 Barolo won a Decanter Best in Show."
 faq: |-
   ### Wat is het verschil tussen Barolo en Barbaresco?
   Allebei zijn ze van nebbiolo. Barolo komt uit elf gemeenten ten zuidwesten van Alba en Barbaresco uit drie gemeenten ten oosten ervan. Barolo is meestal krachtiger, met meer tannine, en moet langer rijpen. Barbaresco is vaak wat eleganter.

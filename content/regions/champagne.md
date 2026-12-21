@@ -96,16 +96,16 @@ intro_en: |-
     - Further along the Marne: [Philippe Martin](/en/locations/champagne-philippe-martin) in Cumières, [Du Rédempteur](/en/locations/champagne-du-redempteur) in Venteuil, [Bochet-Lemoine](/en/locations/champagne-bochet-lemoine) in Cormoyeux, [Le Bateau Lavoir](/en/locations/le-bateau-lavoir) in Damery, [Charlier et fils](/en/locations/champagne-charlier-et-fils) in Châtillon-sur-Marne and [Le Gallais](/en/locations/champagne-le-gallais) in Boursault.
 
   Mainly interested in small growers and champagne bars? Read [Visiting Champagne: small growers and Champagne bars](/en/articles/visiting-champagne).
-aanrader_1: "champagne-taittinger | Kelders onder de resten van een dertiende-eeuwse abdij in Reims."
-aanrader_1_en: "champagne-taittinger | Cellars beneath the remains of a 13th-century abbey in Reims."
-aanrader_2: "champagne-mercier | Achttien kilometer kelders en een reuzenvat uit 1889, aan de Avenue de Champagne."
-aanrader_2_en: "champagne-mercier | Eighteen kilometres of cellars and a giant cask from 1889, on the Avenue de Champagne."
+aanrader_1: "la-cave-a-champagne | Restaurant in Epernay met een hoofdzaal waard om op tijd voor te reserveren, aan de rand van de Avenue de Champagne."
+aanrader_1_en: "la-cave-a-champagne | Restaurant in Épernay with a main dining room worth booking ahead for, close to the Avenue de Champagne."
+aanrader_2: "champagne-bochet-lemoine | Champagnehuis van de familie Bochet-Lemoine in Cormoyeux, een dorpje van nauwelijks 200 inwoners in een zijdal van de Marne, met hellingen vol Pinot Noir, Chardonnay en Meunier."
+aanrader_2_en: "champagne-bochet-lemoine | Champagne house of the Bochet-Lemoine family in Cormoyeux, a village of barely 200 people in a side valley of the Marne, surrounded by slopes of Pinot Noir, Chardonnay and Meunier."
 aanrader_3: "brut | Alleen champagne van growers, tussen de grote huizen in Épernay."
 aanrader_3_en: "brut | Only growers' champagne, among the great houses of Épernay."
-aanrader_4: "diebolt-vallois | Blanc de blancs van stokken uit 1950 in Cramant, Côte des Blancs."
-aanrader_4_en: "diebolt-vallois | Blanc de blancs from vines planted in 1950 in Cramant, Côte des Blancs."
-aanrader_5: "champagne-richard-fliniaux | In een elektrische auto langs de grand cru-wijngaarden van Aÿ."
-aanrader_5_en: "champagne-richard-fliniaux | An electric-car tour of the grand cru vineyards of Aÿ."
+aanrader_4: "chateau-de-sacy | Negentiende-eeuws landhuis op een heuvel midden in de wijngaarden van de Montagne de Reims, zo'n 20 minuten van Reims."
+aanrader_4_en: "chateau-de-sacy | 19th-century manor on a hill amid the vineyards of the Montagne de Reims, around 20 minutes from Reims."
+aanrader_5: "sacre-bistro | Restaurant en bar in Épernay op de Place Auban Moët, vlak bij de Avenue de Champagne, waar burgers verrassend goed samengaan met champagne en artisanale wijn."
+aanrader_5_en: "sacre-bistro | Restaurant and bar in Épernay on the Place Auban Moët, close to the Avenue de Champagne, where burgers pair surprisingly well with champagne and artisan wine."
 faq: |-
   ### Reims of Épernay: waar overnacht je het best?
   Allebei is goed. In Reims liggen de meeste grote huizen met krijtkelders en de meeste champagnebars. Épernay heeft de Avenue de Champagne, en vanuit Épernay ben je snel in Aÿ, Hautvillers en de Côte des Blancs. Ook tussen de wijngaarden kun je slapen, zoals bij Château de Sacy of het hotel van Le Bellevue in Champillon.

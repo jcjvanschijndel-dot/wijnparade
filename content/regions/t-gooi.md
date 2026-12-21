@@ -55,16 +55,16 @@ intro_en: |-
   - **Around Het Gooi:** [Wijnbar Vijf](/en/locations/wijnbar-vijf) by the lock in Muiden, [Somm](/en/locations/somm-bistro-a-vin) in Weesp with more than 250 wines, and two Michelin-starred restaurants: [De Nederlanden](/en/locations/de-nederlanden) and ['t Amsterdammertje](/en/locations/t-amsterdammertje).
 
   More by town? Read [Wine in Het Gooi: wine bars and wine shops in Bussum, Laren and Blaricum](/en/articles/wine-het-gooi).
-aanrader_1: "ottovino | Meer dan dertig wijnen per glas in Blaricum, zelf opgehaald bij de wijnhuizen."
-aanrader_1_en: "ottovino | More than thirty wines by the glass in Blaricum, collected from the estates."
-aanrader_2: "de-buren | Wijnbar in Bussum met originele wijnen en een vaste toeslag per fles."
-aanrader_2_en: "de-buren | Bussum wine bar with original wines and a fixed mark-up per bottle."
-aanrader_3: "de-larense-wijnkoperij | Meer dan 600 wijnen in een monumentale boerderij in Laren."
-aanrader_3_en: "de-larense-wijnkoperij | More than 600 wines in a listed farmhouse in Laren."
-aanrader_4: "vineria-nebbiolo | 450 Italiaanse wijnen en een wekelijks wisselend menu in Baarn."
-aanrader_4_en: "vineria-nebbiolo | 450 Italian wines and a weekly changing menu in Baarn."
-aanrader_5: "bussumsche-wijnkooperij | Groot assortiment in Bussum, met oudere jaargangen en topwijnen."
-aanrader_5_en: "bussumsche-wijnkooperij | A big range in Bussum, with older vintages and top wines."
+aanrader_1: "bussumsche-wijnkooperij | Groot assortiment in Bussum, met oudere jaargangen en topwijnen."
+aanrader_1_en: "bussumsche-wijnkooperij | A big range in Bussum, with older vintages and top wines."
+aanrader_2: "somm-bistro-a-vin | Wijnbistro in het historische centrum van Weesp met meer dan 250 wijnen van toegankelijk tot exclusief en twee Gault&Millau-koksmutsen."
+aanrader_2_en: "somm-bistro-a-vin | Wine bistro in the historic centre of Weesp with more than 250 wines ranging from accessible to exclusive and two Gault&Millau toques."
+aanrader_3: "the-winebar | Wijnbar in het centrum van Bussum van dezelfde eigenaar als A-Fusion, met een eenvoudige kaart maar een notitieboekje met absolute topwijnen op aanvraag."
+aanrader_3_en: "the-winebar | Wine bar in the centre of Bussum from the same owner as A-Fusion, with a simple menu but a notebook of top wines available on request."
+aanrader_4: "de-nederlanden | Restaurant in Vreeland met 1 Michelinster en een plek in de Lekker 500, met een wijnkaart die klassieke namen combineert met originele vondsten van over de hele wereld; elf kamers boven het restaurant."
+aanrader_4_en: "de-nederlanden | Restaurant in Vreeland with 1 Michelin star and a place in the Lekker 500, with a wine list combining classic names with original finds from around the world; eleven rooms above the restaurant."
+aanrader_5: "de-buren | Wijnbar in Bussum met originele wijnen en een vaste toeslag per fles."
+aanrader_5_en: "de-buren | Bussum wine bar with original wines and a fixed mark-up per bottle."
 faq: |-
   ### Waar vind je een wijnbar in Bussum?
   In het centrum zitten The Winebar aan de Kerkstraat en, om de hoek, de Buren in de Kapelstraat. Bij de Buren betaal je een vaste toeslag per fles, waardoor een mooie fles betaalbaar blijft.

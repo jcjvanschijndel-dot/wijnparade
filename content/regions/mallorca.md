@@ -73,16 +73,16 @@ intro_en: |-
     - [Oliver Moragues](/en/locations/bodegas-oliver-moragues) sits at 265 metres on the Possessió Binicomprat and farms biodynamically.
   - **The west coast:**
     - In the artists' village of Deià, eat at [Miró](/en/locations/miro), the restaurant of Belmond La Residencia, with original works by Joan Miró on the walls.
-aanrader_1: "celler-macia-batle | Met de trein vanuit Palma, proeven met uitzicht op de Tramuntana."
-aanrader_1_en: "celler-macia-batle | By train from Palma, tasting with a view of the Tramuntana."
-aanrader_2: "biniagual | Vinoteca in een gehucht van veertien huizen, het hele jaar open zonder reservering."
-aanrader_2_en: "biniagual | A vinoteca in a hamlet of fourteen houses, open all year without booking."
-aanrader_3: "son-mayol | Rode wijn van de oud-hoofdwijnmaker van Mouton-Rothschild, twintig minuten van Palma."
-aanrader_3_en: "son-mayol | Red wine by Mouton-Rothschild's former head winemaker, twenty minutes from Palma."
-aanrader_4: "bodega-can-gelat | Biologisch landgoed van een Nederlandse familie, met villa's aan de Tramuntana."
-aanrader_4_en: "bodega-can-gelat | An organic estate owned by a Dutch family, with villas at the foot of the Tramuntana."
-aanrader_5: "clandesti-taller | Kies je fles zelf uit de kelder, in Palma."
-aanrader_5_en: "clandesti-taller | Pick your own bottle from the cellar, in Palma."
+aanrader_1: "miro | Restaurant van Belmond La Residencia, het iconische vijfsterrenhotel in Deià op Mallorca, genoemd naar de collectie originele werken van Joan Miró in het hotel; de wijnkaart kreeg een Star Wine List White Star."
+aanrader_1_en: "miro | Restaurant of Belmond La Residencia, the iconic five-star hotel in Deià, Mallorca, named after the hotel's collection of original Joan Miró works; its wine list received a Star Wine List White Star."
+aanrader_2: "clandesti-taller | Kies je fles zelf uit de kelder, in Palma."
+aanrader_2_en: "clandesti-taller | Pick your own bottle from the cellar, in Palma."
+aanrader_3: "biniagual | Vinoteca in een gehucht van veertien huizen, het hele jaar open zonder reservering."
+aanrader_3_en: "biniagual | A vinoteca in a hamlet of fourteen houses, open all year without booking."
+aanrader_4: "nus | Restaurant in Palma van chef Irene Martínez, die Japanse precisie en Andalusische ziel combineert na stages bij DINS Santi Taura en DiverXO."
+aanrader_4_en: "nus | Restaurant in Palma by chef Irene Martínez, combining Japanese precision with Andalusian soul after stints at DINS Santi Taura and DiverXO."
+aanrader_5: "bodega-can-gelat | Biologisch landgoed van een Nederlandse familie, met villa's aan de Tramuntana."
+aanrader_5_en: "bodega-can-gelat | An organic estate owned by a Dutch family, with villas at the foot of the Tramuntana."
 faq: |-
   ### Kun je een wijnhuis op Mallorca bezoeken zonder auto?
   Ja. Vanuit Palma ben je met de trein in twintig minuten in Santa Maria del Camí. Vanaf het station loop je in drie minuten naar Macià Batle. Voor de andere bodega's is een auto handig.

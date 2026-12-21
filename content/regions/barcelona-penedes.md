@@ -86,16 +86,16 @@ intro_en: |-
     - Near Manresa is [Oller del Mas](/en/locations/oller-del-mas), a castle with a view of Montserrat.
 
   Mainly here to taste cava? Read [Tasting cava in the Penedès: wineries near Barcelona](/en/articles/cava-penedes).
-aanrader_1: "recaredo | Kelder uit 1924 midden in Sant Sadurní, met alleen brut nature."
-aanrader_1_en: "recaredo | A 1924 cellar in the middle of Sant Sadurní, making only brut nature."
-aanrader_2: "juve-camps | Zes verdiepingen tunnels, waar flessen nog met de hand worden gedraaid."
-aanrader_2_en: "juve-camps | Six levels of tunnels where bottles are still turned by hand."
+aanrader_1: "cal-xim | Instituut dat al meer dan 51 jaar lamskoteletten grilt in Sant Pau d'Ordal, midden in het Penedès, met een indrukwekkende kelder onder een privézaal."
+aanrader_1_en: "cal-xim | Institution that has grilled lamb chops for more than 51 years in Sant Pau d'Ordal, in the heart of Penedès, with an impressive cellar beneath a private room."
+aanrader_2: "abadal | Wijnhuis in Bages met meer dan acht eeuwen geschiedenis, met de inheemse witte picapoll en rode mandó als visitekaartje van de DO Pla de Bages."
+aanrader_2_en: "abadal | Winery in Bages with more than eight centuries of history, showcasing the native white picapoll and red mandó grapes of DO Pla de Bages."
 aanrader_3: "albet-i-noya | De eerste biologische wijnmaker van Spanje, in Sant Pau d'Ordal."
 aanrader_3_en: "albet-i-noya | Spain's first organic winemaker, in Sant Pau d'Ordal."
-aanrader_4: "pares-balta | Sinds 1790 wijn, biodynamisch, met eigen schapen op de landgoederen."
-aanrader_4_en: "pares-balta | Making wine since 1790, biodynamic, with its own sheep on the estates."
-aanrader_5: "alella-vinicola | Vlak boven Barcelona, in een modernistisch gebouw van een leerling van Gaudí."
-aanrader_5_en: "alella-vinicola | Just north of Barcelona, in a modernist building by a pupil of Gaudí."
+aanrader_4: "alella-vinicola | Vlak boven Barcelona, in een modernistisch gebouw van een leerling van Gaudí."
+aanrader_4_en: "alella-vinicola | Just north of Barcelona, in a modernist building by a pupil of Gaudí."
+aanrader_5: "blancher-capdevila-pujol | Cava-wijnhuis in Sant Sadurní d'Anoia, geleid door de derde generatie, met ondergrondse kelders in typisch Catalaans gewelf en alleen reserva's en gran reserva's."
+aanrader_5_en: "blancher-capdevila-pujol | Cava winery in Sant Sadurní d'Anoia, run by the third generation, with underground cellars in classic Catalan vaults, making only reserva and gran reserva cavas."
 faq: |-
   ### Hoe kom je van Barcelona naar de Penedès?
   Met de trein ben je in een uur in Sant Sadurní d'Anoia, waar je verschillende kelders te voet kunt bezoeken. Met de auto ligt de Penedès op een half uur tot een uur rijden.

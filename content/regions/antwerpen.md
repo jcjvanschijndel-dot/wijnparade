@@ -59,16 +59,16 @@ intro_en: |-
   - **Outside the centre:** [The Butcher's Son](/en/locations/the-butchers-son) has a Michelin star and around 400 wines, in the De Koninck city brewery. In Edegem you'll find [Stable](/en/locations/stable), in the old stables of a castle.
 
   More by neighbourhood? Read [Wine in Antwerp: wine bars and wine restaurants by neighbourhood](/en/articles/wine-antwerp).
-aanrader_1: "het-archief | Meer dan 25 wijnen per glas in het oude Provinciaal Archief."
-aanrader_1_en: "het-archief | More than 25 wines by the glass in the old Provincial Archive."
-aanrader_2: "spiridon | Natuurwijnbar op het Zuid, met een slagerskoelkast als wijnkelder."
-aanrader_2_en: "spiridon | Natural wine bar in the Zuid, with a butcher's fridge as its cellar."
-aanrader_3: "restaurant-marcel | Zo'n 800 wijnen in een voormalige zeemanskerk naast het MAS."
-aanrader_3_en: "restaurant-marcel | Around 800 wines in a former seamen's church next to the MAS."
-aanrader_4: "amber-bottle-shop | Meer dan 400 natuurwijnen, ook per glas aan de bar."
-aanrader_4_en: "amber-bottle-shop | More than 400 natural wines, also by the glass at the bar."
-aanrader_5: "ta-nnin | Zo'n 25 wijnen per glas, ook uit Midden- en Oost-Europa."
-aanrader_5_en: "ta-nnin | Around 25 wines by the glass, including Central and Eastern Europe."
+aanrader_1: "nage | Restaurant in een voormalig pakhuis in de Antwerpse Seefhoek waar chef Koen Lenaerts eigentijdse, precieze Franse gerechten maakt, met Niki Van Sant als gastvrouw en sommelier."
+aanrader_1_en: "nage | Restaurant in a former warehouse in Antwerp's Seefhoek district, where chef Koen Lenaerts cooks precise, contemporary French food, with Niki Van Sant as host and sommelier."
+aanrader_2: "belgian-wines | Wijnbar aan de Oudevaartplaats in Antwerpen die uitsluitend Belgische wijn schenkt, per glas of per fles, van mousserend tot rood."
+aanrader_2_en: "belgian-wines | Wine bar on the Oudevaartplaats in Antwerp pouring only Belgian wine, by the glass or bottle, from sparkling to red."
+aanrader_3: "amber-bottle-shop | Meer dan 400 natuurwijnen, ook per glas aan de bar."
+aanrader_3_en: "amber-bottle-shop | More than 400 natural wines, also by the glass at the bar."
+aanrader_4: "bar-krijt | Wijnbar in Antwerpen-Zuid met zo'n dertig wijnen per glas en een lijst van meer dan tweehonderd referenties, met pairings op maat van sommelier Sally Lauwers."
+aanrader_4_en: "bar-krijt | Wine bar in Antwerp-Zuid with around thirty wines by the glass and a list of more than two hundred bottles, with pairings tailored by sommelier Sally Lauwers."
+aanrader_5: "bistrot-lilot | Kleine bistro op het Eilandje in Antwerpen van Sander De Saegher, voormalig sommelier bij Graanmarkt 13, met seizoensgebonden Frans eten om te delen."
+aanrader_5_en: "bistrot-lilot | Small bistro on Antwerp's Eilandje run by Sander De Saegher, former sommelier at Graanmarkt 13, serving seasonal French food to share."
 faq: |-
   ### Waar drink je natuurwijn in Antwerpen?
   Bij Spiridon op het Zuid, dat vooral natuurwijn schenkt. Bij Amber Bottle Shop in de Schermersstraat kies je uit meer dan 400 natuurwijnen. Je kunt er aan de bar ook een glas drinken.

@@ -57,16 +57,16 @@ intro_en: |-
   - **Big wine shops:** [Caves Augé](/en/locations/caves-auge) on the Boulevard Haussmann has 3,000 to 4,000 wines. With more than 6,500 wines, [Lavinia](/en/locations/lavinia) is the biggest wine shop in Paris.
 
   Only looking for a wine bar? Read [Wine bars in Paris: from natural wine in Belleville to big wine shops](/en/articles/wine-bars-paris).
-aanrader_1: "garde-robe | Sinds 2006 een van de eerste natuurwijnbars van Parijs, vlak bij het Louvre."
-aanrader_1_en: "garde-robe | One of the first natural wine bars in Paris since 2006, near the Louvre."
-aanrader_2: "le-barav | Al meer dan vijftien jaar een buurtadres in de Haut-Marais, met 250 wijnen."
-aanrader_2_en: "le-barav | A Haut-Marais neighbourhood favourite for over fifteen years, with 250 wines."
-aanrader_3: "lavant-comptoir-de-la-terre-et-mer | Staand aan de bar met een glas en kleine hapjes, bij het Odéon."
-aanrader_3_en: "lavant-comptoir-de-la-terre-et-mer | Standing at the bar with a glass and small bites, by the Odéon."
+aanrader_1: "cafe-ventura | Klassiek buurtcafé-restaurant aan de Rue des Martyrs in Parijs met een overzichtelijke kaart Franse wijnen per 12, 24 of 50 cl."
+aanrader_1_en: "cafe-ventura | Classic neighbourhood café-restaurant on the Rue des Martyrs in Paris with a clear, well-organised list of French wines by the 12, 24 or 50 cl."
+aanrader_2: "garde-robe | Sinds 2006 een van de eerste natuurwijnbars van Parijs, vlak bij het Louvre."
+aanrader_2_en: "garde-robe | One of the first natural wine bars in Paris since 2006, near the Louvre."
+aanrader_3: "caves-auge | Wijnwinkel aan de Boulevard Haussmann in Parijs met 3.000 à 4.000 wijnen op regio gerangschikt, een sterke Loire-sectie en maandelijkse gratis proeverijen op het trottoir."
+aanrader_3_en: "caves-auge | Wine shop on the Boulevard Haussmann in Paris with 3,000 to 4,000 wines arranged by region, a strong Loire section and monthly free tastings on the pavement."
 aanrader_4: "duvin | Ruime wijnkaart en Franse bistroklassiekers in het 9e."
 aanrader_4_en: "duvin | A broad wine list and French bistro classics in the 9th."
-aanrader_5: "legrand-filles-et-fils | Wijnwinkel bij het Palais-Royal, sterk in Bourgogne, Rhône en Loire."
-aanrader_5_en: "legrand-filles-et-fils | Wine shop by the Palais-Royal, strong on Burgundy, the Rhône and the Loire."
+aanrader_5: "lavant-comptoir-de-la-terre-et-mer | Staand aan de bar met een glas en kleine hapjes, bij het Odéon."
+aanrader_5_en: "lavant-comptoir-de-la-terre-et-mer | Standing at the bar with a glass and small bites, by the Odéon."
 faq: |-
   ### Waar drink je natuurwijn in Parijs?
   Bij Garde Robe vlak bij het Louvre, een van de eerste natuurwijnbars van de stad. In Belleville heeft Liquiderie meer dan 400 natuurwijnen. Bij Septime en Septime La Cave in de Rue de Charonne staan veel biodynamische en natuurwijnen op de kaart.
