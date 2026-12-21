@@ -797,6 +797,10 @@ function regionMetaDesc(lang, short, isCity, name, names) {
 // Pagina's per type binnen een gids (bijv. /wijnbars/amsterdam), alleen bij minstens
 // TYPE_PAGE_MIN adressen van dat type. Eigen titel voor zoekopdrachten als "wijnbar Antwerpen".
 const TYPE_PAGE_MIN = 3;
+// Boven dit aandeel van de gids is de typepagina vrijwel een kopie van de gids zelf
+// (zelfde adressen, zwakkere titel): dan maken we geen typepagina, en sturen we de
+// oude URL door naar de gids.
+const TYPE_PAGE_MAX_SHARE = 0.8;
 const TYPE_PAGES = {
   wijnhuis:   { nl: 'wijnhuizen',  en: 'wineries',
                 nlTitle: n => `Wijnhuizen bezoeken in ${n}: wijnproeverijen en tips`, nlH1: n => `Wijnhuizen in ${n}`,
@@ -813,7 +817,19 @@ const TYPE_PAGES = {
 };
 const TYPE_PLURAL_LC = { nl: { wijnhuis: 'wijnhuizen', wijnbar: 'wijnbars', restaurant: 'restaurants', wijnwinkel: 'wijnwinkels' },
                          en: { wijnhuis: 'wineries', wijnbar: 'wine bars', restaurant: 'restaurants', wijnwinkel: 'wine shops' } };
-const typePageTypes = locs => Object.keys(TYPE_PAGES).filter(t => locs.filter(l => l.type === t).length >= TYPE_PAGE_MIN);
+function typePageCounts(locs) {
+  return Object.fromEntries(Object.keys(TYPE_PAGES).map(t => [t, locs.filter(l => l.type === t).length]));
+}
+const typePageTypes = locs => {
+  const counts = typePageCounts(locs);
+  return Object.keys(TYPE_PAGES).filter(t => counts[t] >= TYPE_PAGE_MIN && counts[t] < TYPE_PAGE_MAX_SHARE * locs.length);
+};
+// Typen die zonder TYPE_PAGE_MAX_SHARE wel een typepagina zouden krijgen, maar er nu
+// overheen zitten: voor de 301-redirects naar de gids.
+const typePageDroppedTypes = locs => {
+  const counts = typePageCounts(locs);
+  return Object.keys(TYPE_PAGES).filter(t => counts[t] >= TYPE_PAGE_MIN && counts[t] >= TYPE_PAGE_MAX_SHARE * locs.length);
+};
 // Intro en meta description van een typepagina
 function typePageTexts(lang, type, name, items) {
   const en = lang === 'en', pl = TYPE_PLURAL_LC[lang][type], n = items.length;
@@ -1242,6 +1258,8 @@ try {
 const regionsIndex = [];
 const regionLastmod = {};   // gids-id -> laatste wijziging van de gids of een van zijn adressen
 const typePageUrls = [];   // { path, region, type, lastmod } voor sitemap en Engelse versie
+const droppedTypePages = [];   // { id, type } voor typepagina's die TYPE_PAGE_MAX_SHARE vervalt, voor de 301's
+const regionEnPathById = {};   // regio-id -> EN-pad, gevuld in het EN-blok, gebruikt bij diezelfde 301's
 
 // Vroege, beperkte indexering van artikelen (titel, Engelse titel/slug), alleen om de
 // canonical en linkregel van een wijnbars-typepagina met een "wijnbars_artikel" te kunnen
@@ -1297,6 +1315,7 @@ for (const region of REGIONS) {
   const metaDesc = region.metaDescription || regionMetaDesc('nl', region.shortDescription, CITY_REGIONS.has(region.id), region.name, locs.map(l => l.title || l.name));
 
   const types = typePageTypes(locs);
+  for (const t of typePageDroppedTypes(locs)) droppedTypePages.push({ id: region.id, type: t });
   const typePath = t => `/${TYPE_PAGES[t].nl}/${region.id}`;
   const siblings = types.map(t => ({ type: t, path: typePath(t) }));
   const locHrefNl = l => `/locations/${l._id}`;
@@ -1992,6 +2011,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       isCity,
       enPath: `/en/${isCity ? 'wine-tips' : 'wine-travel'}/${slug}`,
     });
+    regionEnPathById[region.id] = `/en/${isCity ? 'wine-tips' : 'wine-travel'}/${slug}`;
   }
   const regionOf = l => enRegions.filter(r => inBounds(l, r)).sort((a, b) => boxSize(a) - boxSize(b))[0];
   const enLocs = allLocations.filter(l => l.name && l._id && l.description_en &&
@@ -2998,6 +3018,12 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     }
   };
   for (const r of regionsIndex) addRedirect(`/regio/${r.id}`, r.url);
+  // Typepagina's die TYPE_PAGE_MAX_SHARE heeft laten vervallen: oude URL naar de gids
+  for (const { id, type } of droppedTypePages) {
+    addRedirect(`/${TYPE_PAGES[type].nl}/${id}`, regionPath(id));
+    const enPath = regionEnPathById[id];
+    if (enPath) addRedirect(`/en/${TYPE_PAGES[type].en}/${enPath.split('/').pop()}`, enPath);
+  }
   for (const d of dishes) if (slugOf(d._id) !== d._id) addRedirect(`/wijn-bij/${d._id}`, `/wijn-bij/${slugOf(d._id)}`);
   for (const w of wines) if (slugOf(w._id) !== w._id) addRedirect(`/eten-bij/${w._id}`, `/eten-bij/${slugOf(w._id)}`);
   // Hernoemde locaties (o.a. adressen zonder accenten): oud adres -> nieuw adres, NL en EN
