@@ -24,4 +24,10 @@ description_en: >-
   Oocker is on the Frederiksplein in Amsterdam, close to the Utrechtsestraat. A
   nice wine bar for drinks after work or a whole evening of wine and food with
   friends.
+seo_title: "Oocker Amsterdam – wijnbar met veel per glas, Frederiksplein"
+seo_title_en: "Oocker Amsterdam – wine bar with lots by the glass"
+meta_description: "Wijnbar aan het Frederiksplein, vlak bij de Utrechtsestraat: originele wijnen en bekende toppers, veel per glas en een prima eetkaart."
+meta_description_en: "Wine bar on Frederiksplein near Utrechtsestraat: original wines and familiar favourites, lots by the glass and a solid food menu."
+h1: "Oocker: wijnbar aan het Frederiksplein in Amsterdam"
+h1_en: "Oocker: wine bar on Frederiksplein in Amsterdam"
 ---

@@ -26,4 +26,10 @@ description_en: >-
   carefully put together: natural wine dominates, but more classic choices are
   there too. Dining and chatting at the long bar is the recommended way to
   experience this café.
+seo_title: "Café Binnenvisser Amsterdam – wijn & weekmenu in West"
+seo_title_en: "Café Binnenvisser Amsterdam – wine & weekly menu in West"
+meta_description: "Hoekcafé aan de Bilderdijkstraat in Amsterdam West: wekelijks wisselende kaart, hiphop en soul op de achtergrond en in het weekend altijd feest."
+meta_description_en: "Corner café on Bilderdijkstraat in Amsterdam West: a weekly changing menu, hip-hop and soul in the background and a party every weekend."
+h1: "Café Binnenvisser: wijncafé in Amsterdam West"
+h1_en: "Café Binnenvisser: wine café in Amsterdam West"
 ---

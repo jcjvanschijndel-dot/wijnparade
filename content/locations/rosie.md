@@ -30,4 +30,10 @@ description_en: >-
   natural wine.
 image: /uploads/rosie.webp
 website: https://rosieutrecht.nl/
+seo_title: "Rosie Utrecht – restobar met natuurwijn aan de singel"
+seo_title_en: "Rosie Utrecht – restobar with natural wine"
+meta_description: "Restobar aan het Lucasbolwerk: creatieve keuken van chef Jac Rijks, aan de bar een glas met bitterballen of oesters, en veel natuurwijn."
+meta_description_en: "Restobar on Utrecht's Lucasbolwerk: creative cooking by chef Jac Rijks, a glass at the bar with bitterballen or oysters, and lots of natural wine."
+h1: "Rosie: restobar met natuurwijn in Utrecht"
+h1_en: "Rosie: restobar with natural wine in Utrecht"
 ---

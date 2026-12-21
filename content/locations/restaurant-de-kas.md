@@ -29,6 +29,12 @@ description_en: >-
   and minimal intervention, chosen from winemaker friends who work the same way
   as the restaurant. No wine pairing, but the sommelier guides you by the bottle
   or by the glass.
+seo_title: "Restaurant De Kas Amsterdam – Michelinster in een kas"
+seo_title_en: "Restaurant De Kas Amsterdam – Michelin star in a greenhouse"
+meta_description: "Michelinster en Groene Ster in een kwekerij uit 1926 in Park Frankendael. 'From plant to plate' sinds 2001. Lees onze review en wijntips."
+meta_description_en: "Michelin star and Green Star in a 1926 greenhouse in Park Frankendael. 'From plant to plate' since 2001. Read our review and wine tips."
+h1: "Restaurant De Kas: Michelinster in Amsterdam-Oost"
+h1_en: "Restaurant De Kas: Michelin-starred in Amsterdam-Oost"
 awards:
   - name: Michelin
     detail: 1 ster

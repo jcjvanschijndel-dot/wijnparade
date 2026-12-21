@@ -25,4 +25,10 @@ description_en: >-
   Café de Klepel is on the Prinsenstraat in the Jordaan, in the centre of
   Amsterdam. Highly recommended for wine lovers who want a cosy meal in
   Amsterdam with a special glass of wine.
+seo_title: "Café de Klepel Amsterdam – bijzondere wijnen in de Jordaan"
+seo_title_en: "Café de Klepel Amsterdam – special wines in the Jordaan"
+meta_description: "Knus restaurant in de Prinsenstraat in de Jordaan met een uitgebreide wijnkaart vol bijzondere wijnen en een sommelier met altijd iets extra's."
+meta_description_en: "Cosy Jordaan restaurant on Prinsenstraat with an extensive list of special wines and a sommelier who always has something extra."
+h1: "Café de Klepel: wijnrestaurant in de Jordaan"
+h1_en: "Café de Klepel: wine restaurant in the Jordaan"
 ---

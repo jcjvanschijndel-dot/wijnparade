@@ -30,8 +30,10 @@ description_en: >-
   dishes. The wine list centres on France (Burgundy, the Loire and the Rhône),
   alongside wines from Austria and South Africa, with a changing selection by
   the glass. Recommended for a glass of wine or a bistro dinner in The Hague.
-seo_title: "Bar Bowie Den Haag – wijnbar met terras het hele jaar open"
-seo_title_en: "Bar Bowie The Hague – wine bar with a terrace open all year"
-meta_description: "Bar Bowie in Den Haag: Frans-mediterrane wijnbar en bistro met terras dat het hele jaar open is, en wijn uit Bourgogne, Loire en de Rhône per glas."
-meta_description_en: "Bar Bowie in The Hague: French-Mediterranean wine bar and bistro with a terrace open all year, and wines from Burgundy, the Loire and the Rhône by the glass."
+seo_title: "Bar Bowie Den Haag – Parijse wijnbistro met winterterras"
+seo_title_en: "Bar Bowie The Hague – Parisian wine bistro, all-year terrace"
+meta_description: "Wijnbar en bistro aan de Regentesselaan: Parijse sfeer, Frans-mediterrane keuken van ontbijt tot laat en een terras dat ook in de winter open is."
+meta_description_en: "Wine bar and bistro on Regentesselaan: Parisian feel, French-Mediterranean food from breakfast till late and a terrace that stays open in winter."
+h1: "Bar Bowie: Parijse wijnbistro in Den Haag"
+h1_en: "Bar Bowie: Parisian wine bistro in The Hague"
 ---

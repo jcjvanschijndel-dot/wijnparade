@@ -30,4 +30,10 @@ description_en: >-
   anywhere else in Amsterdam. Paco knows them all personally and gives advice
   without any fuss. An evening at Bar François feels like dinner at the home of
   a good friend who happens to have excellent wine.
+seo_title: "Bar François Amsterdam – Franse wijnbar in Oud-West"
+seo_title_en: "Bar François Amsterdam – French wine bar in Oud-West"
+meta_description: "Fransman Paco runt deze wijnbar in Oud-West helemaal solo, van keuken tot wijnkaart. Franse sfeer vlak bij de Ten Katemarkt. Lees onze tips."
+meta_description_en: "Frenchman Paco runs this Oud-West wine bar entirely solo, from kitchen to wine list. A true French feel near the Ten Kate market."
+h1: "Bar François: Franse wijnbar in Amsterdam Oud-West"
+h1_en: "Bar François: French wine bar in Amsterdam Oud-West"
 ---

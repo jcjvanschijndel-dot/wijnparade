@@ -23,4 +23,10 @@ description_en: >-
   walk in. Wine and cheese as equal partners: the combination is central to
   everything Juni does. Carefully selected wines by the glass, alternating with
   artisan cheeses and small sharing boards.
+seo_title: "Juni Rotterdam – eerste wijn- en kaasbar, in Kralingen"
+seo_title_en: "Juni Rotterdam – wine & cheese bar in Kralingen"
+meta_description: "Juni in Kralingen is de eerste wijn- en kaasbar van Rotterdam: klein, intiem en zonder reserveringen. Wijn en kaas als gelijkwaardige partners."
+meta_description_en: "Juni in Kralingen is Rotterdam's first wine and cheese bar: small, intimate and walk-in only, with wine and cheese as equal partners."
+h1: "Juni: wijn- en kaasbar in Rotterdam-Kralingen"
+h1_en: "Juni: wine and cheese bar in Rotterdam-Kralingen"
 ---

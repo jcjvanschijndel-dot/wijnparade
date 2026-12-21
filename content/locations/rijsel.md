@@ -38,6 +38,12 @@ description_en: >-
   renowned Meursault, a mature Rhône or a surprising natural wine from a small
   producer, at Rijsel you feel in every sip and at every table that the
   restaurant is run by true epicureans.
+seo_title: "Rijsel Amsterdam – Bib Gourmand met topwijnkaart"
+seo_title_en: "Rijsel Amsterdam – Bib Gourmand with a stellar wine list"
+meta_description: "Bib Gourmand in Amsterdam-Oost: Frans-Belgische rotisseriekeuken en een van de meest doordachte wijnkaarten van het land, sterk in Bourgogne."
+meta_description_en: "Bib Gourmand in Amsterdam-Oost: French-Belgian rotisserie cooking and one of the country's most thoughtful wine lists, strong on Burgundy."
+h1: "Rijsel: Bib Gourmand-restaurant in Amsterdam-Oost"
+h1_en: "Rijsel: Bib Gourmand restaurant in Amsterdam-Oost"
 awards:
   - name: Michelin
     detail: Bib Gourmand

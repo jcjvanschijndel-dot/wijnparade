@@ -27,8 +27,10 @@ description_en: >-
   oysters and rabbit bitterballen, à la carte and to share if you like. Wine
   plays a leading role, with a list of around 500 wines, including mature
   bottles. Recommended for an evening of food and wine in De Pijp, Amsterdam.
-seo_title: "De Badcuyp Amsterdam – wijn en open vuur in De Pijp"
-seo_title_en: "De Badcuyp Amsterdam – wine and open fire in De Pijp"
-meta_description: "De Badcuyp in De Pijp: restaurant in een badhuis uit 1931 bij de Albert Cuyp, met gerechten van open vuur en een wijnkaart van zo'n 500 wijnen."
-meta_description_en: "De Badcuyp in De Pijp, Amsterdam: a restaurant in a 1931 bathhouse by the Albert Cuyp market, with food from the open fire and around 500 wines."
+seo_title: "De Badcuyp Amsterdam – 500 wijnen & open vuur in De Pijp"
+seo_title_en: "De Badcuyp Amsterdam – 500 wines & open-fire cooking"
+meta_description: "Restaurant in een voormalig badhuis bij de Albert Cuypmarkt: koken op open vuur en een wijnkaart met zo'n 500 wijnen, waaronder gerijpte flessen."
+meta_description_en: "Restaurant in a former bathhouse by the Albert Cuyp market: open-fire cooking and a list of around 500 wines, including aged bottles."
+h1: "De Badcuyp: wijnrestaurant met open vuur in De Pijp"
+h1_en: "De Badcuyp: open-fire wine restaurant in De Pijp"
 ---
