@@ -59,8 +59,8 @@ intro_en: |-
   - **Noord:** the urban winery [Chateau Amsterdam](/en/locations/chateau-amsterdam) and [Wijnbar Vindict](/en/locations/wijnbar-vindict), with more than 800 bottles you can also take home.
 
   Only looking for a wine bar? Read [The wine bars of Amsterdam, by neighbourhood](/en/articles/wine-bars-amsterdam).
-aanrader_1: "glouglou-1 | De eerste naturelwijnbar van Nederland, in De Pijp."
-aanrader_1_en: "glouglou-1 | The Netherlands' first natural wine bar, in De Pijp."
+aanrader_1: "oocker | Gezellige wijnbar aan het Frederiksplein, met veel originele wijnen per glas."
+aanrader_1_en: "oocker | A cosy wine bar on the Frederiksplein, with plenty of original wines by the glass."
 aanrader_2: "sinck | Zo'n 400 wijnen in een souterrain aan de Prinsengracht."
 aanrader_2_en: "sinck | Around 400 wines in a basement on the Prinsengracht."
 aanrader_3: "bar-francois | Franse buurtwijnbar in Oud-West, solo gerund door Paco."
