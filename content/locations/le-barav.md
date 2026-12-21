@@ -28,4 +28,10 @@ description_en: >-
   In fine weather there's a big terrace on the street. A fun extra: the "vin
   mystère", a blind tasting where you try to guess the wine. With it: boards of
   cheese and charcuterie, truffle ham, ravioles gratinées, tapas.
+seo_title: "Le Barav Parijs – buurtwijnbar met 250 wijnen in de Marais"
+seo_title_en: "Le Barav Paris – neighbourhood wine bar, 250 wines, Marais"
+meta_description: "Al ruim 15 jaar dé buurtwijnbar van de Haut-Marais, vlak bij de Rue de Bretagne. 250 wijnen, toegankelijk en altijd vol sfeer."
+meta_description_en: "The Haut-Marais neighbourhood wine bar for over 15 years, near Rue de Bretagne. 250 wines, kept accessible, and always lively."
+h1: "Le Barav: buurtwijnbar in de Marais, Parijs"
+h1_en: "Le Barav: neighbourhood wine bar in the Marais, Paris"
 ---

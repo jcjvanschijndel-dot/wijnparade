@@ -28,4 +28,10 @@ description_en: >-
   good, young staff. Don't fancy a burger? No worries, there are plenty of other
   options on the menu. The côte de boeuf with béarnaise sauce is also
   recommended.
+seo_title: "Sacré Bistro Épernay – champagne & burgers bij de Avenue"
+seo_title_en: "Sacré Bistro Épernay – champagne & burgers by the Avenue"
+meta_description: "Burgers én champagne op de Place Auban Moët, twee minuten van de Avenue de Champagne. Artisanale wijnen: de ideale stop tussen kelderbezoeken."
+meta_description_en: "Burgers and champagne on Place Auban Moët, two minutes from the Avenue de Champagne. Artisan wines: the perfect stop between cellar visits."
+h1: "Sacré Bistro: champagne en burgers in Épernay"
+h1_en: "Sacré Bistro: champagne and burgers in Épernay"
 ---

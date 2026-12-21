@@ -32,4 +32,10 @@ description_en: >-
   optional matching wine pairing or alcohol-free pairing. The wine list is at
   least as special as the food: innovative wines, a wide selection of natural
   wines, good beers and partly home-made syrups and fermented drinks.
+seo_title: "Klaargemaakt Rotterdam – huiskamerrestaurant bij Centraal"
+seo_title_en: "Klaargemaakt Rotterdam – cosy restaurant near Centraal"
+meta_description: "Huiskamerrestaurant op 7 minuten van Rotterdam Centraal: kaarslicht, glas-in-lood en een Italiaanse keuken met groente in de hoofdrol."
+meta_description_en: "Living-room style restaurant 7 minutes from Rotterdam Centraal: candlelight, stained glass and Italian-leaning cooking built around vegetables."
+h1: "Klaargemaakt: huiskamerrestaurant in Rotterdam"
+h1_en: "Klaargemaakt: living-room restaurant in Rotterdam"
 ---

@@ -23,4 +23,10 @@ description_en: >-
   when the evening calls for it. No trendy concept, no fuss: just one of the
   most reliable and cosiest places in the Jordaan, where you're always in good
   hands.
+seo_title: "Café Parlotte Amsterdam – wijn & dagmenu in de Jordaan"
+seo_title_en: "Café Parlotte Amsterdam – wine & daily menu in the Jordaan"
+meta_description: "Restaurant in de Westerstraat met een serieuze maar toegankelijke wijnkaart, een dagwisselend 3- of 4-gangenmenu, oesters en charcuterie."
+meta_description_en: "Restaurant on Westerstraat with a serious yet approachable wine list, a daily 3- or 4-course menu, oysters and charcuterie."
+h1: "Café Parlotte: wijnrestaurant in de Jordaan"
+h1_en: "Café Parlotte: wine restaurant in the Jordaan"
 ---

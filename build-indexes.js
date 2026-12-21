@@ -296,7 +296,7 @@ const awardsBlock = (loc, lang) => {
         return `<li><strong>${esc(a.name)}</strong>${rest ? `<span>${rest}</span>` : ''}</li>`;
       }).join('')}</ul></div>`;
 };
-function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typeLabel, city, seoTitle, image, pageUrl, schema,
+function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typeLabel, city, seoTitle, h1, image, pageUrl, schema,
                               logoHref = '/wijnkaart', headExtra = '', headerExtra = '', afterHeader = '', beforeCard = '' }) {
   const t = LOC_TEXT[lang];
   // Adres linkt naar de eigen wijnkaart, ingezoomd op deze locatie (met de popup open)
@@ -363,7 +363,7 @@ function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typ
   ${afterHeader}
   <main class="main"><div class="container">
     ${loc.image ? `<img src="${loc.image}" alt="${locAlt(loc, lang)}" class="location-hero">` : ''}
-    <h1 class="loc-title">${name} — ${typeLabel}${city ? ` in ${city}` : ''}</h1>
+    <h1 class="loc-title">${h1 ? String(h1).replace(/&/g, '&amp;').replace(/</g, '&lt;') : `${name} — ${typeLabel}${city ? ` in ${city}` : ''}`}</h1>
     ${awardsBlock(loc, lang)}
     <div class="info-section"><div class="info-value">${String(description).split(/\n+/).map(p => `<p>${p}</p>`).join('')}</div></div>
     ${tasteBlock(loc, lang)}
@@ -437,7 +437,9 @@ for (const file of locationFiles) {
         ...(locAwards(loc).length ? { award: locAwards(loc).map(a => awardText(a, 'nl')) } : {})
     };
 
-    const html = renderLocationPage({ loc: { ...loc, _id: id }, name, description, metaDesc, typeLabel, city, seoTitle, image, pageUrl, schema });
+    const h1 = loc.h1 ? String(loc.h1).trim() : '';
+
+    const html = renderLocationPage({ loc: { ...loc, _id: id }, name, description, metaDesc, typeLabel, city, seoTitle, h1, image, pageUrl, schema });
 
     fs.writeFileSync(path.join(staticLocationsDir, `${id}.html`), html);
     sitemapUrls.push(pageUrl.replace(".html", ""));
@@ -2029,10 +2031,11 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     </p>
   </div></section>
   `;
+    const h1En = l.h1_en ? String(l.h1_en).trim() : '';
     const html = renderLocationPage({
       lang: 'en', loc: l, name, description, metaDesc: l.meta_description_en ? String(l.meta_description_en).replace(/\s+/g, ' ').trim() : metaFromText(description),
       typeLabel: EN_LABEL[l.type] || '', city, seoTitle: l.seo_title_en ? `${String(l.seo_title_en).trim()} | de_wijnparade` : `${name}${type ? ` – ${type}${city ? ` in ${city}` : ''}` : ''} | de_wijnparade`,
-      image, pageUrl, schema, logoHref: '/en/wine-map',
+      h1: h1En, image, pageUrl, schema, logoHref: '/en/wine-map',
       headExtra: altLinks(nlPath, enPath), headerExtra: langMenu('en', nlPath, enPath),
       afterHeader: breadcrumb(r ? [HOME_EN, GUIDES_EN, { name: r.nameEn, path: r.enPath }, { name }]
                                 : [HOME_EN, { name: 'All locations', path: '/en/all-locations' }, { name }], 'en'),

@@ -17,4 +17,10 @@ description_en: >-
   work with a fixed mark-up per bottle, which we love, because it makes ordering
   a nice bottle more accessible. And the small dishes to share alongside are
   certainly worth it too!
+seo_title: "De Buren Bussum – wijnbar met eerlijke flesprijzen"
+seo_title_en: "De Buren Bussum – wine bar with fair bottle prices"
+meta_description: "Wijnbar en restaurant in het centrum van Bussum met originele wijnen, een vaste toeslag per fles en kleine gerechten om te delen."
+meta_description_en: "Wine bar and restaurant in central Bussum with original wines, a fixed mark-up per bottle and small plates to share."
+h1: "De Buren: wijnbar en restaurant in Bussum"
+h1_en: "De Buren: wine bar and restaurant in Bussum"
 ---

@@ -19,4 +19,10 @@ description_en: >-
   list rewards both the connoisseur and the open-minded drinker: a broad
   selection by the glass, good temperatures and decent glassware. Sitting at the
   bar looking into the open kitchen is the best spot in the restaurant.
+seo_title: "Troef Amsterdam – dagverse kaart en een sterke wijnkaart"
+seo_title_en: "Troef Amsterdam – daily à la carte & a great wine list"
+meta_description: "À la carte, nooit een vast menu: de chef kookt dagelijks met wat er mooi is. Brede selectie wijn per glas en een bar met zicht op de open keuken."
+meta_description_en: "À la carte, never a set menu: the chef cooks daily with what's best. A broad by-the-glass list and a bar overlooking the open kitchen."
+h1: "Troef: restaurant met dagverse kaart in Amsterdam"
+h1_en: "Troef: daily-changing restaurant in Amsterdam"
 ---

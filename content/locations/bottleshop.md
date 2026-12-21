@@ -31,8 +31,10 @@ description_en: >-
   orange wine, alongside sake, cider, beer and Champagne. With it you eat small
   dishes with French-Japanese influences, seasonal and made with local produce.
   Recommended for anyone who wants to explore natural wine in Amsterdam.
-seo_title: "Bottleshop Amsterdam – natuurwijnbar aan de Wibautstraat"
-seo_title_en: "Bottleshop Amsterdam – natural wine bar on the Wibautstraat"
-meta_description: "Bottleshop in Amsterdam-Oost: wijnbar met meer dan 350 natuurwijnen, oranje wijn, sake en cider, en kleine gerechten met Frans-Japanse invloeden."
-meta_description_en: "Bottleshop in Amsterdam-Oost: wine bar with more than 350 natural wines, orange wine, sake and cider, and small dishes with French-Japanese influences."
+seo_title: "Bottleshop Amsterdam – 350+ natuurwijnen aan de Wibautstraat"
+seo_title_en: "Bottleshop Amsterdam – 350+ natural wines on Wibautstraat"
+meta_description: "Natuurwijnbar in het Thonik-gebouw in Amsterdam-Oost met 350+ natuurwijnen, oranje wijn, sake en cider. Van de oprichter van Sec Wines."
+meta_description_en: "Natural wine bar in the Thonik building in Amsterdam-Oost: 350+ natural wines, orange wine, sake and cider. From the founder of Sec Wines."
+h1: "Bottleshop: natuurwijnbar in Amsterdam-Oost"
+h1_en: "Bottleshop: natural wine bar in Amsterdam-Oost"
 ---

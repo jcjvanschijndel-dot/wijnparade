@@ -87,4 +87,10 @@ description_en: >-
   wines). Prices by the glass are historically low: the most exclusive wine
   rarely costs more than €2-3 a glass. Everything is also available by the
   bottle to take away.
+seo_title: "Antigua Casa de Guardia – oudste wijnbar van Málaga"
+seo_title_en: "Antigua Casa de Guardia – Málaga's oldest wine bar (1840)"
+meta_description: "De oudste wijnbar van Málaga, sinds 1840 aan de Alameda Principal en nog altijd een echte wijnbar. Lees de geschiedenis en wat je er drinkt."
+meta_description_en: "Málaga's oldest wine bar, open since 1840 on the Alameda Principal and still a true wine bar. Read its story and what to drink there."
+h1: "Antigua Casa de Guardia: de oudste wijnbar van Málaga"
+h1_en: "Antigua Casa de Guardia: Málaga's oldest wine bar"
 ---

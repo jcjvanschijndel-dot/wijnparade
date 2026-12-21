@@ -24,8 +24,10 @@ description_en: >-
   The list is mostly natural wine, and what you like you can also take home as a bottle. With the wine you can have small dishes such as Gordal olives, Ibérico paleta or veal tongue with salsa verde. In good weather you sit on the terrace. Recommended for an evening of natural wine in the Zuid.
 image: /uploads/spiridon.webp
 website: https://spiridon-antwerp.be/
-seo_title: "Spiridon Antwerpen – natuurwijnbar van de makers van Fiskebar"
-seo_title_en: "Spiridon Antwerp – natural wine bar from the makers of Fiskebar"
-meta_description: "Spiridon in Antwerpen: natuurwijnbar op het Zuid van Nikolaj Kovdal (Fiskebar), wijn per glas of fles en kleine gerechten zoals Ibérico paleta."
-meta_description_en: "Spiridon in Antwerp: natural wine bar in the Zuid district from Nikolaj Kovdal (Fiskebar), wine by the glass or bottle, small dishes like Ibérico paleta."
+seo_title: "Spiridon Antwerpen – natuurwijnbar op het Zuid"
+seo_title_en: "Spiridon Antwerp – natural wine bar by the Fiskebar team"
+meta_description: "Natuurwijnbar op het Zuid van Nikolaj Kovdal (Fiskebar): lemen muren, kleine gerechten en natuurwijn die je ook als fles mee naar huis neemt."
+meta_description_en: "Natural wine bar in Antwerp's Zuid by Nikolaj Kovdal (Fiskebar): clay walls, small plates and natural wines you can also take home."
+h1: "Spiridon: natuurwijnbar in Antwerpen"
+h1_en: "Spiridon: natural wine bar in Antwerp"
 ---

@@ -23,4 +23,10 @@ description_en: >-
   list is put together with real knowledge of the German wine landscape, from
   Mosel Riesling to Baden Spätburgunder. Star Wine List White Star. Booking
   recommended, but there's sometimes still room at the bar.
+seo_title: "Weinlokal Stern Amsterdam – Duitse wijnbar aan de Singel"
+seo_title_en: "Weinlokal Stern Amsterdam – German wine bar on the Singel"
+meta_description: "Zo Duits mogelijk aan de Singel: schnitzel, spätzle en Schweinshaxe, met een wijnkaart vol Duitse wijnen en veel per glas. Lees onze review."
+meta_description_en: "As German as it gets on the Singel: schnitzel, spätzle and Schweinshaxe with a German-focused wine list and plenty by the glass."
+h1: "Weinlokal Stern: Duitse wijnbar in Amsterdam"
+h1_en: "Weinlokal Stern: German wine bar in Amsterdam"
 ---

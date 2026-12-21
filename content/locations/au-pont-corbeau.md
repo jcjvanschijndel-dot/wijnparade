@@ -27,8 +27,10 @@ description_en: >-
   "hot corbeau" (smoked, cumin-spiced sausage with sauerkraut), pork knuckle
   with mustard vinaigrette, and a creamy Alsatian cherry tart. Honest,
   recognisable cooking by Coralie, made with produce from local farmers.
-seo_title: "Au Pont Corbeau Strasbourg – winstub met Michelin Bib Gourmand"
-seo_title_en: "Au Pont Corbeau Strasbourg – winstub with a Michelin Bib Gourmand"
-meta_description: "Au Pont Corbeau in Strasbourg: een van de laatste echte winstubs, met Michelin Bib Gourmand en Elzaswijnen voor schappelijke prijzen."
-meta_description_en: "Au Pont Corbeau in Strasbourg: one of the last real winstubs, with a Michelin Bib Gourmand and Alsace wines at reasonable prices."
+seo_title: "Au Pont Corbeau Straatsburg – winstub met Bib Gourmand"
+seo_title_en: "Au Pont Corbeau Strasbourg – Bib Gourmand winstub"
+meta_description: "Een van de laatste échte winstubs van Straatsburg, met Bib Gourmand. Elzas-, Rhône- en Languedocwijnen voor schappelijke prijzen."
+meta_description_en: "One of Strasbourg's last true winstubs, with a Bib Gourmand. Alsace, Rhône and Languedoc wines at fair prices, with regional dishes."
+h1: "Au Pont Corbeau: winstub in Straatsburg"
+h1_en: "Au Pont Corbeau: winstub in Strasbourg"
 ---

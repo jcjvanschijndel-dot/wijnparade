@@ -30,4 +30,10 @@ description_en: >-
   and most wines are available by the glass. No extensive snack menu: cheese and
   charcuterie boards are the limit. Whatever you like, you can take home too:
   the bottles are for sale.
+seo_title: "GlouGlou Amsterdam – eerste naturelwijnbar van Nederland"
+seo_title_en: "GlouGlou Amsterdam – the first natural wine bar in NL"
+meta_description: "Sinds 2015 in De Pijp en de eerste naturelwijnbar van Nederland. Geen cocktails, geen dj: gewoon goede wijn en een terras. Lees onze tips."
+meta_description_en: "In De Pijp since 2015 and the first natural wine bar in the Netherlands. No cocktails, no DJ: just good wine and a terrace."
+h1: "GlouGlou: de eerste naturelwijnbar van Nederland"
+h1_en: "GlouGlou: the Netherlands' first natural wine bar"
 ---

@@ -24,4 +24,10 @@ description_en: >-
   Cafe Barolo is on the Keizersgracht in the centre of Eindhoven, next to La
   Casera. A nice wine bar in Brabant for drinks, an evening of tasting or a
   special bottle with friends.
+seo_title: "Cafe Barolo Eindhoven – wijnbar met uitgebreide wijnkaart"
+seo_title_en: "Cafe Barolo Eindhoven – wine bar with an extensive list"
+meta_description: "Wijnbar aan de Keizersgracht in Eindhoven met een uitgebreide kaart vol topwijnen uit Frankrijk, Spanje en Italië en een ruime hapjeskaart."
+meta_description_en: "Wine bar on Eindhoven's Keizersgracht with an extensive list of top wines from France, Spain and Italy, plus plenty of bites."
+h1: "Cafe Barolo: wijnbar in het centrum van Eindhoven"
+h1_en: "Cafe Barolo: wine bar in central Eindhoven"
 ---
