@@ -1101,12 +1101,35 @@ function mdToHtml(md) {
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => `<a href="${u.replace(/"/g, '%22')}"${/^https?:/.test(u) && !u.includes('wijn-parade.nl') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  // Bouwt een (geneste) <ul>/<ol> op uit lijstregels met hun insprong. Regels op
+  // dezelfde insprong worden zustervermeldingen; direct diepere insprong na een
+  // regel wordt een geneste lijst binnen diens <li>.
+  function buildList(items) {
+    const baseIndent = items[0].indent;
+    const ordered = /^\d/.test(items[0].marker);
+    let html = '', i = 0;
+    while (i < items.length && items[i].indent === baseIndent) {
+      let li = inline(items[i].content);
+      i++;
+      if (i < items.length && items[i].indent > baseIndent) {
+        const start = i;
+        while (i < items.length && items[i].indent > baseIndent) i++;
+        li += buildList(items.slice(start, i));
+      }
+      html += `<li>${li}</li>`;
+    }
+    return `<${ordered ? 'ol' : 'ul'}>${html}</${ordered ? 'ol' : 'ul'}>`;
+  }
   return String(md || '').replace(/\r/g, '').split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).map(b => {
-    const lines = b.split('\n').map(l => l.trim());
+    const rawLines = b.split('\n').map(l => l.replace(/\s+$/, ''));
+    const lines = rawLines.map(l => l.trim());
     let m;
     if ((m = b.match(/^(#{2,3})\s+(.*)$/)) && lines.length === 1) return `<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`;
-    if (lines.every(l => /^[-*]\s+/.test(l))) return `<ul>${lines.map(l => `<li>${inline(l.replace(/^[-*]\s+/, ''))}</li>`).join('')}</ul>`;
-    if (lines.every(l => /^\d+[.)]\s+/.test(l))) return `<ol>${lines.map(l => `<li>${inline(l.replace(/^\d+[.)]\s+/, ''))}</li>`).join('')}</ol>`;
+    const listItems = rawLines.map(l => {
+      const lm = l.match(/^(\s*)([-*]|\d+[.)])\s+(.*)$/);
+      return lm ? { indent: lm[1].length, marker: lm[2], content: lm[3] } : null;
+    });
+    if (listItems.every(Boolean)) return buildList(listItems);
     if (lines.every(l => l.startsWith('>'))) return `<blockquote>${inline(lines.map(l => l.replace(/^>\s?/, '')).join(' '))}</blockquote>`;
     if (/^!\[[^\]]*\]\([^)]+\)$/.test(b)) return `<figure>${inline(b)}</figure>`;
     return `<p>${inline(lines.join(' '))}</p>`;
