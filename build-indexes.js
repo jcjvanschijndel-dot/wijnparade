@@ -2664,6 +2664,9 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     .ws-links{display:flex;flex-wrap:wrap;gap:.5rem}
     .ws-links a{display:inline-block;padding:.35rem .75rem;border:1px solid var(--gray-200);border-radius:999px;color:var(--navy);text-decoration:none;font-size:.9rem}
     .ws-links a:hover{border-color:var(--navy)}
+    .ws-faq-item{margin-bottom:1.25rem}
+    .ws-faq-item h3{font-size:1rem;color:var(--navy);margin:0 0 0.35rem}
+    .ws-faq-item p{margin:0 0 0.6rem;font-size:0.9rem;line-height:1.6;color:var(--gray-900)}
   `;
   const pairingPage = ({ title, description, canonical, h1, body, crumbs, alt = null }) => `<!DOCTYPE html>
 <html lang="nl">
@@ -2778,20 +2781,31 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     }).join('\n    ');
     const others = dishes.filter(o => o._id !== d._id);
     const canonical = `${SITE_URL}/wijn-bij/${slugOf(d._id)}`;
+    const customFaq = parseFaqMd(d.faq);
+    const faqHtml = customFaq.length ? `<section class="ws-section"><h2>Veelgestelde vragen</h2>
+      ${customFaq.map(item => `<div class="ws-faq-item"><h3>${escHtml(item.q)}</h3>${mdToHtml(item.a)}</div>`).join('')}
+    </section>` : '';
     const faq = {
       '@context': 'https://schema.org', '@type': 'FAQPage',
       mainEntity: [{ '@type': 'Question', name: `Welke wijn past bij ${d.dish}?`,
-        acceptedAnswer: { '@type': 'Answer', text: `${leadText} passen het best bij ${d.dish}. Ook goed: ${list.filter(w => !lead.includes(w.name)).map(w => w.name).slice(0, 4).join(', ') || 'zie de lijst op deze pagina'}.` } }]
+        acceptedAnswer: { '@type': 'Answer', text: `${leadText} passen het best bij ${d.dish}. Ook goed: ${list.filter(w => !lead.includes(w.name)).map(w => w.name).slice(0, 4).join(', ') || 'zie de lijst op deze pagina'}.` } },
+        ...customFaq.map(item => ({ '@type': 'Question', name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: stripTagsForSchema(mdToHtml(item.a)) } }))]
     };
+    const seoTitleBase = d.seo_title ? String(d.seo_title).trim() : `Welke wijn bij ${d.dish}? Wijntips`;
+    const title = /de_wijnparade/i.test(seoTitleBase) ? seoTitleBase : `${seoTitleBase} | de_wijnparade`;
+    const description = d.meta_description ? String(d.meta_description).trim()
+      : `Welke wijn drink je bij ${d.dish}? Onze topkeuzes: ${leadText}. Plus goede alternatieven, met sterren per combinatie.`.substring(0, 160);
     const html = pairingPage({
       alt: enDishPath(d) && { nlPath: `/wijn-bij/${slugOf(d._id)}`, enPath: enDishPath(d) },
-      title: `Welke wijn bij ${d.dish}? Wijntips | de_wijnparade`,
-      description: `Welke wijn drink je bij ${d.dish}? Onze topkeuzes: ${leadText}. Plus goede alternatieven, met sterren per combinatie.`.substring(0, 160),
+      title,
+      description,
       canonical,
       crumbs: crumbs(d.dish),
       h1: `<h1 class="ws-h1">Welke wijn bij ${escHtml(d.dish)}?</h1>`,
       body: `<p class="ws-intro">${escHtml(intro)}</p>
     ${sections}
+    ${faqHtml}
     ${dishLocs(d)}
     <section class="ws-section"><h2>Meer wijn-spijscombinaties</h2><div class="ws-links">
       ${others.map(o => `<a href="/wijn-bij/${slugOf(o._id)}">Wijn bij ${escHtml(o.dish)}</a>`).join('\n      ')}
@@ -2927,16 +2941,27 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
       const locSection = locs.length ? `<section class="ws-section"><h2>Wine hotspots to eat ${escHtml(dish)} with the right wine</h2><ul class="ws-list">
         ${locs.map(l => `<li><a href="${l.description_en ? `/en/locations/${l._id}` : `/locations/${l._id}`}">${escHtml(l.title || l.name)}</a>${cityFromAddress(l.address) ? ` <span style="color:var(--gray-600);font-size:.85em">${escHtml(cityFromAddress(l.address))}</span>` : ''}</li>`).join('\n        ')}
       </ul></section>` : '';
+      const customFaqEn = parseFaqMd(d.faq_en);
+      const faqHtmlEn = customFaqEn.length ? `<section class="ws-section"><h2>Frequently asked questions</h2>
+      ${customFaqEn.map(item => `<div class="ws-faq-item"><h3>${escHtml(item.q)}</h3>${mdToHtml(item.a)}</div>`).join('')}
+    </section>` : '';
       const faq = { '@context': 'https://schema.org', '@type': 'FAQPage',
         mainEntity: [{ '@type': 'Question', name: `What wine goes with ${dish}?`,
-          acceptedAnswer: { '@type': 'Answer', text: `${andList(lead)} go best with ${dish}.${list.length > lead.length ? ` Also good: ${list.filter(w => !lead.includes(w.en)).map(w => w.en).slice(0, 4).join(', ')}.` : ''}` } }] };
+          acceptedAnswer: { '@type': 'Answer', text: `${andList(lead)} go best with ${dish}.${list.length > lead.length ? ` Also good: ${list.filter(w => !lead.includes(w.en)).map(w => w.en).slice(0, 4).join(', ')}.` : ''}` } },
+          ...customFaqEn.map(item => ({ '@type': 'Question', name: item.q,
+            acceptedAnswer: { '@type': 'Answer', text: stripTagsForSchema(mdToHtml(item.a)) } }))] };
+      const seoTitleBaseEn = d.seo_title_en ? String(d.seo_title_en).trim() : `What wine goes with ${dish}? Wine pairing tips`;
+      const titleEn = /de_wijnparade/i.test(seoTitleBaseEn) ? seoTitleBaseEn : `${seoTitleBaseEn} | de_wijnparade`;
+      const descriptionEn = d.meta_description_en ? String(d.meta_description_en).trim()
+        : `Which wine to drink with ${dish}? Our top picks: ${andList(lead)}. Plus good alternatives, with stars for each pairing.`.substring(0, 160);
       pageEnWrite(enDishPath(d), pageEn({
-        title: `What wine goes with ${dish}? Wine pairing tips | de_wijnparade`,
-        description: `Which wine to drink with ${dish}? Our top picks: ${andList(lead)}. Plus good alternatives, with stars for each pairing.`.substring(0, 160),
+        title: titleEn,
+        description: descriptionEn,
         enPath: enDishPath(d), nlPath: `/wijn-bij/${slugOf(d._id)}`, crumbs: crumbsEn(ucFirst(dish)),
         h1: `What wine goes with ${dish}?`,
         body: `<p class="ws-intro">${escHtml(intro)}</p>
     ${sections}
+    ${faqHtmlEn}
     ${locSection}
     <section class="ws-section"><h2>More food and wine pairings</h2><div class="ws-links">
       ${enDishes.filter(o => o !== d).map(o => `<a href="${enDishPath(o)}">Wine with ${escHtml(String(o.dish_en).trim())}</a>`).join('\n      ')}

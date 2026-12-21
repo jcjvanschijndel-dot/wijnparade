@@ -29,10 +29,47 @@ wines:
     stars: "3"
   - name: Cabernet Sauvignon
     stars: "2"
+  - name: Port (ruby of LBV)
+    name_en: "Ruby or LBV port"
+    stars: "3"
+  - name: Tawny port
+    stars: "2"
+  - name: Recioto della Valpolicella
+    stars: "2"
+  - name: Brachetto d'Acqui
+    stars: "2"
 locations:
   - duvin
   - la-passione
   - wijngoed-fromberg
   - chateau-guiraud
   - mas-geli
+seo_title: "Welke wijn bij chocolade? Van pure tot melk- en witte chocolade"
+seo_title_en: "What wine with chocolate? Dark, milk and white chocolate"
+meta_description: "Welke wijn drink je bij chocolade? Banyuls of port bij pure chocolade, tawny of madeira bij noten en karamel, en muscat of brachetto bij melkchocolade."
+meta_description_en: "What wine goes with chocolate? Banyuls or port with dark chocolate, tawny or Madeira with nuts and caramel, and Muscat or Brachetto with milk chocolate."
+faq: |-
+  ### Welke wijn bij pure chocolade?
+  Een zoete, rode, versterkte wijn, zoals Banyuls of een ruby of LBV port. Ook een Recioto della Valpolicella past goed.
+
+  ### Welke wijn bij melkchocolade?
+  Een lichtere zoete wijn, zoals muscat of een licht mousserende Brachetto d'Acqui.
+
+  ### Welke wijn bij chocolade met noten of karamel?
+  Een tawny port of madeira (bual of malmsey), met tonen van noten en karamel.
+
+  ### Kan rode wijn bij chocolade?
+  Alleen bij hele pure chocolade met weinig suiker. Een droge rode wijn wordt bij zoete chocolade zuur en bitter.
+faq_en: |-
+  ### What wine with dark chocolate?
+  A sweet, red, fortified wine such as Banyuls or a ruby or LBV port. A Recioto della Valpolicella also works well.
+
+  ### What wine with milk chocolate?
+  A lighter sweet wine, such as Muscat or a lightly sparkling Brachetto d'Acqui.
+
+  ### What wine with chocolate with nuts or caramel?
+  A tawny port or Madeira (Bual or Malmsey), with notes of nuts and caramel.
+
+  ### Can you drink red wine with chocolate?
+  Only with very dark chocolate with little sugar. A dry red tastes sour and bitter with sweet chocolate.
 ---

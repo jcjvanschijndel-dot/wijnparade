@@ -188,6 +188,12 @@ collections:
           - {label: "Wijn Engels (alleen als de naam anders is, bv. White Burgundy)", name: "name_en", widget: "string", required: false}
           - {label: "Sterren", name: "stars", widget: "select", options: ["1", "2", "3"]}
       - {label: "Wijnhotspots om dit gerecht te eten (optioneel)", name: "locations", widget: "relation", collection: "locations", value_field: "{{slug}}", search_fields: ["name"], display_fields: ["name"], multiple: true, required: false}
+      - {label: "SEO-titel (optioneel, overschrijft de automatische titel)", name: "seo_title", widget: "string", required: false}
+      - {label: "SEO-titel Engels (optioneel)", name: "seo_title_en", widget: "string", required: false}
+      - {label: "Meta description (optioneel, overschrijft de automatische description)", name: "meta_description", widget: "string", required: false}
+      - {label: "Meta description Engels (optioneel)", name: "meta_description_en", widget: "string", required: false}
+      - {label: "Veelgestelde vragen (optioneel, markdown: ### Vraag gevolgd door het antwoord)", name: "faq", widget: "markdown", required: false}
+      - {label: "Veelgestelde vragen Engels (optioneel)", name: "faq_en", widget: "markdown", required: false}
 
   # Wijnen met gerechten
   - name: "wines_pairing"

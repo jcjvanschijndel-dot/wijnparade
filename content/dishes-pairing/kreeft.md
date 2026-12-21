@@ -28,4 +28,33 @@ wines:
     stars: "2"
   - name: Condrieu
     stars: "2"
+  - name: Chablis
+    stars: "2"
+  - name: Riesling
+    stars: "2"
+  - name: Cassis wit
+    name_en: "White Cassis"
+    stars: "1"
+seo_title: "Welke wijn bij kreeft? Witte Bourgogne, champagne en meer"
+seo_title_en: "What wine with lobster? White Burgundy, Champagne and more"
+meta_description: "Welke wijn drink je bij kreeft? Witte Bourgogne bij kreeft met botersaus, champagne of chablis bij koude kreeft, en riesling bij kreeft met Aziatische kruiden."
+meta_description_en: "What wine goes with lobster? White Burgundy with butter sauce, Champagne or Chablis with cold lobster, and Riesling with Asian-spiced lobster."
+faq: |-
+  ### Welke wijn bij kreeft met botersaus of thermidor?
+  Een witte Bourgogne met wat hout, zoals Meursault, of een volle chardonnay.
+
+  ### Welke wijn bij koude kreeft of kreeftsalade?
+  Champagne, het liefst een blanc de blancs, of een chablis.
+
+  ### Welke wijn bij kreeft met Aziatische kruiden?
+  Een droge of halfdroge riesling, of een aromatische Condrieu.
+faq_en: |-
+  ### What wine with lobster in butter sauce or thermidor?
+  A white Burgundy with some oak, such as Meursault, or a full Chardonnay.
+
+  ### What wine with cold lobster or lobster salad?
+  Champagne, ideally a Blanc de Blancs, or a Chablis.
+
+  ### What wine with Asian-spiced lobster?
+  A dry or off-dry Riesling, or an aromatic Condrieu.
 ---
