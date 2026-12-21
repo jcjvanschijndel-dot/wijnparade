@@ -13,7 +13,7 @@ description: >-
   Vermeer — sommige flessen zijn eenmalig, en als ze op zijn, zijn ze op.
 
 
-  Per hapje twee wijnsuggesties — één onder €10, één hoger geprijsd — zodat je wijn en spijs kunt combineren op jouw niveau. Kleine, verfijnde bites van de keuken van Vermeer: Hollandse garnalen op brioche, varkensterrine, seizoensgebonden creaties. High Wine-arrangement ook mogelijk. Calm, intiem, loungey interieur met zachte verlichting.
+  Per hapje twee wijnsuggesties — één voordelige en één duurdere — zodat je wijn en spijs kunt combineren op jouw niveau. Kleine, verfijnde bites van de keuken van Vermeer: Hollandse garnalen op brioche, varkensterrine, seizoensgebonden creaties. High Wine-arrangement ook mogelijk. Calm, intiem, loungey interieur met zachte verlichting.
 image: /uploads/vermeer.webp
 website: https://www.restaurantvermeer.nl/en/#wijnkamer
 description_en: >-
@@ -23,7 +23,7 @@ description_en: >-
   without the formality of a full dinner. Sommelier Dannis Apeldoorn curates a
   changing selection of wines by the glass from Vermeer's cellar; some bottles
   are one-offs, and when they're gone, they're gone. Each bite comes with two
-  wine suggestions, one under €10 and one more expensive, so you can pair wine
+  wine suggestions, one affordable and one more expensive, so you can pair wine
   and food at your own level. Small, refined bites from Vermeer's kitchen: Dutch
   shrimps on brioche, pork terrine, seasonal creations. A High Wine arrangement
   is also possible. A calm, intimate, loungey interior with soft lighting.

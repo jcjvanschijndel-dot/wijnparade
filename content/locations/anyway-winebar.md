@@ -10,7 +10,7 @@ description: >-
   zeer uitgebreid. Daarnaast ook een aantal wijnen uit Frankrijk en Italië, die
   zou ik zelf alleen overslaan. En natuurlijk keuze uit meerdere soorten Iberico
   ham. Niet een mega uitgebreide kaart, maar je kan wel elke wijn per glas en en
-  fles bestellen. Wat dacht je van Vega Sicilia Unico uit 1996 van €200,-?!
+  fles bestellen. Wat dacht je van een Vega Sicilia Unico uit 1996 voor een opvallend scherpe prijs?!
 
 
   De lokatie bij de haven is niet de meest gezellige, maar als je in de buurt bent is dit wel een top adres. Binnen klein en knus, ideaal als het weer wat minder is!
@@ -20,7 +20,7 @@ description_en: >-
   The options by the glass are very extensive. There are also some wines from
   France and Italy, but personally I'd skip those. And of course a choice of
   several kinds of Ibérico ham. Not a huge list, but you can order every wine by
-  the glass and by the bottle. How about a 1996 Vega Sicilia Unico for €200?!
+  the glass and by the bottle. How about a 1996 Vega Sicilia Unico at a remarkably keen price?!
 
 
   The location by the harbour isn't the most charming, but if you're in the area this is definitely a top address. Small and cosy inside, perfect for when the weather isn't on your side!

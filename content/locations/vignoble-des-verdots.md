@@ -1,5 +1,5 @@
 ---
-name: "Vignoble des Verdots "
+name: Vignoble des Verdots
 type: wijnhuis
 address: 425 Imp. des Verdots, 24560 Conne-de-Labarde, Frankrijk
 lat: 44.7764478

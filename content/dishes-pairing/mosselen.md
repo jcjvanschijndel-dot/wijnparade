@@ -23,7 +23,37 @@ wines:
     stars: "3"
   - name: Chablis
     stars: "2"
+  - name: Albariño
+    stars: "3"
+  - name: Riesling
+    stars: "2"
+  - name: Grüner Veltliner
+    stars: "2"
+  - name: Picpoul de Pinet
+    stars: "2"
 locations:
   - louise-petit-restaurant
   - bar-vitrine
+seo_title: "Welke wijn bij mosselen? Muscadet, albariño en meer"
+seo_title_en: "What wine with mussels? Muscadet, Albariño and more"
+meta_description: "Welke wijn drink je bij mosselen? Muscadet, sauvignon blanc en albariño bij mosselen in witte wijn, en een droge riesling bij mosselen met curry of knoflook."
+meta_description_en: "What wine goes with mussels? Muscadet, Sauvignon Blanc and Albariño with mussels in white wine, and a dry Riesling with curried or garlic mussels."
+faq: |-
+  ### Welke wijn bij mosselen in witte wijn?
+  Bij voorkeur dezelfde wijn als in de pan: een frisse, droge witte wijn, zoals muscadet, albariño of sauvignon blanc.
+
+  ### Welke wijn bij mosselen met curry of Thaise kruiden?
+  Een wijn met meer aroma, zoals een droge riesling of grüner veltliner.
+
+  ### Welke wijn bij mosselen in roomsaus?
+  Een iets vollere witte wijn, zoals chablis.
+faq_en: |-
+  ### What wine with mussels in white wine?
+  Ideally the same wine as in the pan: a fresh, dry white such as Muscadet, Albariño or Sauvignon Blanc.
+
+  ### What wine with mussels in curry or Thai spices?
+  A more aromatic wine, such as a dry Riesling or Grüner Veltliner.
+
+  ### What wine with mussels in cream sauce?
+  A slightly fuller white, such as Chablis.
 ---

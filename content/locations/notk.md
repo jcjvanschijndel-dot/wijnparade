@@ -1,5 +1,5 @@
 ---
-name: "NOTK "
+name: NOTK
 type: restaurant
 address: Delistraat 20, 3072 ZK Rotterdam
 lat: 51.901335

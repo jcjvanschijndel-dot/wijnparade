@@ -17,9 +17,34 @@ intro_en: >-
 wines:
   - name: Rosé Champagne
     stars: "3"
-  - name: Chianti Classico
+  - name: Chianti
     stars: "2"
   - name: Rosé (droog)
     name_en: "Rosé (dry)"
     stars: "2"
+  - name: Barbera
+    stars: "3"
+  - name: Beaujolais
+    stars: "2"
+  - name: Bourgogne rood
+    name_en: "Red Burgundy"
+    stars: "2"
+  - name: Barbaresco
+    stars: "1"
+seo_title: "Welke wijn bij carpaccio? Rosé champagne, barbera of chianti"
+seo_title_en: "What wine with beef carpaccio? Rosé Champagne, Barbera, Chianti"
+meta_description: "Welke wijn drink je bij carpaccio van rund? Een frisse rode wijn zoals barbera of chianti, rosé champagne of een droge rosé. Plus tips bij carpaccio met truffel."
+meta_description_en: "What wine goes with beef carpaccio? A fresh red such as Barbera or Chianti, rosé Champagne or a dry rosé. Plus tips for carpaccio with truffle."
+faq: |-
+  ### Rode of witte wijn bij carpaccio?
+  Liever een frisse, lichte rode wijn met weinig tannine, zoals barbera, chianti of Beaujolais. Rosé champagne of een droge rosé zijn goede alternatieven.
+
+  ### Welke wijn bij carpaccio met truffel?
+  Een rode wijn met aardse tonen, zoals een rode Bourgogne of een Barbaresco.
+faq_en: |-
+  ### Red or white wine with carpaccio?
+  Preferably a fresh, light red with little tannin, such as Barbera, Chianti or Beaujolais. Rosé Champagne or a dry rosé are good alternatives.
+
+  ### What wine with truffle carpaccio?
+  A red with earthy notes, such as a red Burgundy or a Barbaresco.
 ---

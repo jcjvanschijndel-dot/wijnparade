@@ -17,7 +17,7 @@ intro_en: >-
 wines:
   - name: Primitivo
     stars: "3"
-  - name: Syrah / Shiraz
+  - name: Syrah
     stars: "2"
   - name: Beaujolais
     stars: "2"

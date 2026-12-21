@@ -1,5 +1,5 @@
 ---
-name: "Uain bar&store "
+name: Uain bar&store
 type: wijnbar
 address: Carrer Germans Masferrer, 24, 17130 L'Escala, Girona, Spanje
 lat: 42.1243732

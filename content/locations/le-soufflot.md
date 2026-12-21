@@ -14,7 +14,7 @@ description: >-
   zelf tot internationale wijnliefhebbers. 
 
 
-  Verwacht gerechten als snoekbaars in vin jaune beurre blanc met Savoyaardse roe, boerenkip "à la crème" met champignons, en een hazelnoot Paris-Brest met geroosterd gistijs. De wijnkaart is naar verluidt de meest betaalbare van heel Frankrijk — villages, premiers crus en grands crus worden aangeboden tegen productieprijzen plus een kleine marge van zo'n €10 tot €15.
+  Verwacht gerechten als snoekbaars in vin jaune beurre blanc met Savoyaardse roe, boerenkip "à la crème" met champignons, en een hazelnoot Paris-Brest met geroosterd gistijs. De wijnkaart is naar verluidt de meest betaalbare van heel Frankrijk — villages, premiers crus en grands crus worden aangeboden tegen productieprijzen plus een kleine marge.
 image: /uploads/les-soufflot.webp
 website: https://www.restaurant-meursault.fr/
 description_en: >-
@@ -31,5 +31,5 @@ description_en: >-
   roe, farm chicken "à la crème" with mushrooms, and a hazelnut Paris-Brest with
   roasted yeast ice cream. The wine list is reputed to be the most affordable in
   all of France: villages, premiers crus and grands crus are offered at cost
-  price plus a small margin of around €10 to €15.
+  price plus a small margin.
 ---

@@ -20,7 +20,7 @@ description: >-
   Ontdekkingstour (2 uur) — een inleiding tot wijnmaken en de effecten ervan op de wijn, met een rondleiding door wijnmakerij en wijngaard en een proeverij van 4 wijnen. 
 
 
-  Halve dag met lunch (€69 pp) — begeleide wijngaardtour, proeverij van 5 wijnen en een wijn-spijslunch van 4 gangen, bereid met gerechten speciaal ontwikkeld door een Michelin-ster chef.
+  Halve dag met lunch — begeleide wijngaardtour, proeverij van 5 wijnen en een wijn-spijslunch van 4 gangen, bereid met gerechten speciaal ontwikkeld door een Michelin-ster chef.
 
 
   Meerdaagse verblijven — formules van 1 uur tot 5 dagen, inclusief meerdaagse wandeltours door de wijngaarden en omliggende dorpen. Caro verwelkomde gasten zelfs persoonlijk op het treinstation. 
@@ -37,8 +37,7 @@ description_en: >-
   Dordogne. Château Feely offers an exceptionally wide range of experiences.
   Short tour (1 hour): a vineyard walk and a tasting of 3 wines. Discovery tour
   (2 hours): an introduction to winemaking and its effects on the wine, with a
-  tour of the winery and vineyard and a tasting of 4 wines. Half day with lunch
-  (€69 pp): a guided vineyard tour, a tasting of 5 wines and a 4-course food and
+  tour of the winery and vineyard and a tasting of 4 wines. Half day with lunch: a guided vineyard tour, a tasting of 5 wines and a 4-course food and
   wine lunch, with dishes specially developed by a Michelin-starred chef.
   Multi-day stays: formats from 1 hour to 5 days, including multi-day walking
   tours through the vineyards and surrounding villages. Caro has even welcomed

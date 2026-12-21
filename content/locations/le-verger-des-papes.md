@@ -1,5 +1,5 @@
 ---
-name: "Le Verger des Papes "
+name: Le Verger des Papes
 type: restaurant
 address: Château des Papes, Rue du Château, 84230 Châteauneuf-du-Pape, Frankrijk
 lat: 44.052917

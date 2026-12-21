@@ -1,5 +1,5 @@
 ---
-name: "Poderi Luigi Einaudi Azienda Agricola "
+name: Poderi Luigi Einaudi Azienda Agricola
 type: wijnhuis
 address: Borgata Gombe, 31/32, 12063 Dogliani CN, Italië
 lat: 44.5217337

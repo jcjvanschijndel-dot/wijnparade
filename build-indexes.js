@@ -411,6 +411,10 @@ const sitemapUrls = [
     `${SITE_URL}/`, `${SITE_URL}/wijnkaart`, `${SITE_URL}/value-score`,
     `${SITE_URL}/wijnreizen`, `${SITE_URL}/shop`, `${SITE_URL}/studiehulp/`, `${SITE_URL}/wijnquiz/`,
 ];
+// lastmod per URL, gevuld terwijl de pagina's gemaakt worden; ontbreekt een URL
+// hierin, dan laat de sitemap <lastmod> weg (zie gitDate/gitDateDir hieronder).
+const lastmodByUrl = {};
+const setLastmodUrl = (url, date) => { if (date) lastmodByUrl[url] = date; return date; };
 
 for (const file of locationFiles) {
     const id = file.replace('.md', '');
@@ -455,7 +459,7 @@ const GIT_DATES = (() => {
   const dates = {};
   try {
     const out = require('child_process').execSync(
-      'git -c core.quotePath=false log --format=%x00%cs --name-only -- content',
+      'git -c core.quotePath=false log --format=%x00%cs --name-only -- content index.html wijnkaart.html wijnreizen.html value-score.html shop.html studiehulp/index.html',
       { cwd: __dirname, encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
     let date = null;
     for (const line of out.split('\n')) {
@@ -465,19 +469,42 @@ const GIT_DATES = (() => {
   } catch (e) {}
   return dates;
 })();
-const gitDate = (...files) => files.map(f => GIT_DATES[f.normalize('NFC')]).filter(Boolean).sort().pop() || today;
+const GIT_DATES_EMPTY = Object.keys(GIT_DATES).length === 0;
+if (GIT_DATES_EMPTY) console.warn('  ⚠️  geen git-datums gevonden (GIT_DATES is leeg); lastmod valt overal terug op vandaag');
+// Nieuwste datum van de gegeven bronbestanden, of null als geen enkele een
+// git-datum heeft (behalve wanneer git helemaal niet werkte: dan vandaag).
+const gitDate = (...files) => {
+  const found = files.map(f => GIT_DATES[f.normalize('NFC')]).filter(Boolean).sort().pop();
+  return found || (GIT_DATES_EMPTY ? today : null);
+};
+// Nieuwste datum van alle bronbestanden onder een map, voor overzichtspagina's
+// die van een hele contentmap gemaakt worden.
+const gitDateDir = prefix => {
+  if (GIT_DATES_EMPTY) return today;
+  let best = null;
+  for (const k in GIT_DATES) if (k.startsWith(prefix) && (!best || GIT_DATES[k] > best)) best = GIT_DATES[k];
+  return best;
+};
+setLastmodUrl(`${SITE_URL}/`, gitDate('index.html'));
+setLastmodUrl(`${SITE_URL}/wijnkaart`, gitDate('wijnkaart.html'));
+setLastmodUrl(`${SITE_URL}/value-score`, gitDate('value-score.html'));
+setLastmodUrl(`${SITE_URL}/wijnreizen`, gitDate('wijnreizen.html'));
+setLastmodUrl(`${SITE_URL}/shop`, gitDate('shop.html'));
+setLastmodUrl(`${SITE_URL}/studiehulp/`, gitDate('studiehulp/index.html'));
+setLastmodUrl(`${SITE_URL}/wijnquiz/`, gitDate('studiehulp/index.html'));
 const locImages = {};   // pagina-URL -> afbeelding, voor de afbeeldingen in de sitemap
 for (const file of locationFiles) {
   const loc = parseFrontmatter(fs.readFileSync(path.join(locationsDir, file), 'utf8'));
   if (loc && loc.name && loc.image) locImages[`${SITE_URL}/locations/${file.replace('.md', '')}`] = SITE_URL + loc.image;
+  if (loc && loc.name) setLastmodUrl(`${SITE_URL}/locations/${file.replace('.md', '')}`, gitDate(`content/locations/${file}`));
 }
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${sitemapUrls.map(url => {
   const isLoc = url.includes('/locations/');
-  const lastmod = isLoc ? gitDate(`content/locations/${decodeURIComponent(url.split('/locations/')[1])}.md`) : today;
+  const lastmod = lastmodByUrl[url];
   const img = locImages[url] ? `<image:image><image:loc>${encodeURI(locImages[url])}</image:loc></image:image>` : '';
-  return `  <url><loc>${url}</loc><lastmod>${lastmod}</lastmod><changefreq>weekly</changefreq><priority>${url === SITE_URL + '/' ? '1.0' : isLoc ? '0.8' : '0.7'}</priority>${img}</url>`;
+  return `  <url><loc>${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}<changefreq>weekly</changefreq><priority>${url === SITE_URL + '/' ? '1.0' : isLoc ? '0.8' : '0.7'}</priority>${img}</url>`;
 }).join('\n')}
 </urlset>`;
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), sitemap);
@@ -812,8 +839,11 @@ const TYPE_PAGES = {
                 nlTitle: n => `Restaurants in ${n} met een goede wijnkaart`, nlH1: n => `Restaurants in ${n}`,
                 enTitle: n => `Restaurants in ${n} with a great wine list`, enH1: n => `Restaurants in ${n}` },
   wijnwinkel: { nl: 'wijnwinkels', en: 'wine-shops',
-                nlTitle: n => `Wijnwinkels in ${n}: waar koop je goede wijn`, nlH1: n => `Wijnwinkels in ${n}`,
-                enTitle: n => `Wine shops in ${n}: where to buy good wine`, enH1: n => `Wine shops in ${n}` },
+                nlTitle: n => `Wijnwinkels en wijnhandels in ${n}: waar koop je goede wijn`, nlH1: n => `Wijnwinkels en wijnhandels in ${n}`,
+                enTitle: n => `Wine shops in ${n}: where to buy good wine`, enH1: n => `Wine shops in ${n}`,
+                // Mensen zoeken ook op "wijnhandel"; alleen de NL-teksten van deze typepagina
+                // krijgen dat woord erbij (meta description en de eerste zin onder de H1).
+                nlPluralFull: 'wijnwinkels en wijnhandels' },
 };
 const TYPE_PLURAL_LC = { nl: { wijnhuis: 'wijnhuizen', wijnbar: 'wijnbars', restaurant: 'restaurants', wijnwinkel: 'wijnwinkels' },
                          en: { wijnhuis: 'wineries', wijnbar: 'wine bars', restaurant: 'restaurants', wijnwinkel: 'wine shops' } };
@@ -832,7 +862,9 @@ const typePageDroppedTypes = locs => {
 };
 // Intro en meta description van een typepagina
 function typePageTexts(lang, type, name, items) {
-  const en = lang === 'en', pl = TYPE_PLURAL_LC[lang][type], n = items.length;
+  const en = lang === 'en';
+  const pl = (!en && TYPE_PAGES[type].nlPluralFull) ? TYPE_PAGES[type].nlPluralFull : TYPE_PLURAL_LC[lang][type];
+  const n = items.length;
   const names = items.map(l => {
     const city = cityFromAddress(l.address);
     return (l.title || l.name) + (city && !name.toLowerCase().includes(city.toLowerCase()) ? ` (${city})` : '');
@@ -1382,8 +1414,10 @@ fs.writeFileSync(path.join(regionsContentDir, '_index.json'), JSON.stringify(reg
 const sitemapPath = path.join(__dirname, 'sitemap.xml');
 if (fs.existsSync(sitemapPath)) {
   let sitemap = fs.readFileSync(sitemapPath, 'utf8');
-  const regionUrls = regionsIndex.map(r => `  <url>\n    <loc>${SITE_URL_REGIONS}${r.url}</loc>\n    <lastmod>${regionLastmod[r.id] || today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`).join('\n');
-  const typeUrls = typePageUrls.map(u => `  <url><loc>${SITE_URL_REGIONS}${u.path}</loc><lastmod>${u.lastmod}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`).join('\n');
+  const regionUrls = regionsIndex.map(r => { setLastmodUrl(SITE_URL_REGIONS + r.url, regionLastmod[r.id]);
+    return `  <url>\n    <loc>${SITE_URL_REGIONS}${r.url}</loc>\n    ${regionLastmod[r.id] ? `<lastmod>${regionLastmod[r.id]}</lastmod>\n    ` : ''}<changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`; }).join('\n');
+  const typeUrls = typePageUrls.map(u => { setLastmodUrl(SITE_URL_REGIONS + u.path, u.lastmod);
+    return `  <url><loc>${SITE_URL_REGIONS}${u.path}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<changefreq>monthly</changefreq><priority>0.7</priority></url>`; }).join('\n');
   sitemap = sitemap.replace('</urlset>', regionUrls + '\n' + typeUrls + '\n</urlset>');
   console.log(`  🗂️  typepagina's: ${typePageUrls.length} (wijnbars/restaurants/wijnhuizen/wijnwinkels per gids)`);
   fs.writeFileSync(sitemapPath, sitemap);
@@ -1641,7 +1675,8 @@ const COUNTRY_BY_ID = new Map();
   if (fs.existsSync(smPath)) {
     let sm = fs.readFileSync(smPath, 'utf8');
     if (!sm.includes(`${SITE_URL}/locaties<`)) {
-      sm = sm.replace('</urlset>', `  <url><loc>${SITE_URL}/locaties</loc><lastmod>${new Date().toISOString().split('T')[0]}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n</urlset>`);
+      { const d = setLastmodUrl(`${SITE_URL}/locaties`, gitDateDir('content/locations/'));
+        sm = sm.replace('</urlset>', `  <url><loc>${SITE_URL}/locaties</loc>${d ? `<lastmod>${d}</lastmod>` : ''}<changefreq>weekly</changefreq><priority>0.9</priority></url>\n</urlset>`); }
       fs.writeFileSync(smPath, sm);
     }
   }
@@ -1965,8 +2000,8 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     const sitemapPath2 = path.join(__dirname, 'sitemap.xml');
     if (fs.existsSync(sitemapPath2) && productUrls.length > 0) {
       let sitemap = fs.readFileSync(sitemapPath2, 'utf8');
-      const today = new Date().toISOString().split('T')[0];
-      const newUrls = productUrls.map(url => `  <url><loc>${url}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>`).join('\n');
+      // Productgegevens komen uit een Google Sheet, geen lokaal bronbestand: geen lastmod.
+      const newUrls = productUrls.map(url => `  <url><loc>${url}</loc><priority>0.9</priority></url>`).join('\n');
       sitemap = sitemap.replace('</urlset>', newUrls + '\n</urlset>');
       fs.writeFileSync(sitemapPath2, sitemap);
     }
@@ -2157,6 +2192,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, html);
     enUrls.push(r.enPath);
+    setLastmodUrl(SITE_URL + r.enPath, regionLastmod[r.id]);
 
     for (const t of types) {
       const items = locs.filter(l => l.type === t);
@@ -2176,6 +2212,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       fs.mkdirSync(path.dirname(tf), { recursive: true });
       fs.writeFileSync(tf, typeHtml);
       enUrls.push(p);
+      setLastmodUrl(SITE_URL + p, gitDate(`content/regions/${r.id}.md`, ...items.map(l => `content/locations/${l._id}.md`)));
       enTypePairs.push([nlTypePath(t), p]);
     }
   }
@@ -2224,6 +2261,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       beforeCard: more });
     fs.writeFileSync(path.join(__dirname, 'en', 'locations', `${l._id}.html`), html);
     enUrls.push(enPath);
+    setLastmodUrl(SITE_URL + enPath, lastmodByUrl[`${SITE_URL}/locations/${l._id}`]);
   }
 
   // --- Landen in het Engels ---
@@ -2284,6 +2322,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     ], 'wijnreizen.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'wine-travel.html'), html);
     enUrls.push('/en/wine-travel');
+    setLastmodUrl(`${SITE_URL}/en/wine-travel`, lastmodByUrl[`${SITE_URL}/wijnreizen`]);
   }
 
   // --- /en/wine-map: de kaart (zelfde pagina als /wijnkaart) ---
@@ -2311,6 +2350,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     ], 'wijnkaart.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'wine-map.html'), html);
     enUrls.push('/en/wine-map');
+    setLastmodUrl(`${SITE_URL}/en/wine-map`, lastmodByUrl[`${SITE_URL}/wijnkaart`]);
   }
 
   // --- /en/: homepage (zelfde pagina als /, zonder wijn-spijs en shop) ---
@@ -2318,6 +2358,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     const src = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
     const html = swap(src, [
       ['<html lang="nl">', '<html lang="en">'],
+      [/\s*<meta name="business-profile-verification" content="[^"]*">/, ''], // alleen op wijn-parade.nl/
       [/<meta name="description" content="[^"]*">/, '<meta name="description" content="Wine tips and the best wine hotspots in Europe: a wine map, travel guides by wine region and value scores from de_wijnparade.">'],
       ['<title>Wijntips en de beste wijn hotspots in Europa | de_wijnparade</title>', '<title>Wine tips and the best wine hotspots in Europe | de_wijnparade</title>\n    ' + enHead('/', '/en/')],
       ['"url":"https://wijn-parade.nl","description":"Wijntips en de beste wijn hotspots in Europa"', '"url":"https://wijn-parade.nl/en/","description":"Wine tips and the best wine hotspots in Europe","inLanguage":"en"'],
@@ -2344,6 +2385,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     ], 'index.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'index.html'), html);
     enUrls.unshift('/en/');
+    setLastmodUrl(`${SITE_URL}/en/`, lastmodByUrl[`${SITE_URL}/`]);
   }
 
   // /en/all-locations
@@ -2364,6 +2406,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       enPath: '/en/all-locations', nlPath: '/locaties', body,
       crumbs: [HOME_EN, { name: 'All locations' }] }));
     enUrls.splice(1, 0, '/en/all-locations');
+    setLastmodUrl(`${SITE_URL}/en/all-locations`, gitDateDir('content/locations/'));
   }
 
   // --- Artikelen: /artikelen/<slug> en (als er Engelse tekst is) /en/articles/<slug> ---
@@ -2408,6 +2451,8 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     const NL_ART = { name: 'Artikelen', path: '/artikelen' }, EN_ART = { name: 'Articles', path: '/en/articles' };
     for (const a of articles) {
       const nlP = nlArticlePath(a), enP = enArticlePath(a);
+      const artLastmod = gitDate(`content/articles/${a._id}.md`);
+      setLastmodUrl(SITE_URL + nlP, artLastmod);
       fs.writeFileSync(path.join(__dirname, nlP.slice(1) + '.html'), renderArticlePage({
         title: a.title, seoTitle: String(a.seo_title || '').trim(), description: a.description || '', metaDesc: String(a.meta_description || '').replace(/\s+/g, ' ').trim(), date: a.date, image: a.image, bodyHtml: injectStayBlocks(injectMidArticleAd(mdToHtml(a.body)), 'nl'),
         pageUrl: SITE_URL + nlP, logoHref: '/', relatedHtml: articleRelated(a, 'nl'),
@@ -2419,6 +2464,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
           headExtra: altLinks(nlP, enP), headerExtra: langMenu('en', nlP, enP),
           afterHeader: breadcrumb([HOME_EN, EN_ART, { name: a.title_en }], 'en') }));
         enUrls.push(enP);
+        setLastmodUrl(SITE_URL + enP, artLastmod);
         enTypePairs.push([nlP, enP]);   // hreflang + taalkeuze op de NL-pagina
       }
     }
@@ -2434,16 +2480,21 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       ...(lang === 'en' ? { headExtra: altLinks('/artikelen', '/en/articles'), headerExtra: langMenu('en', '/artikelen', '/en/articles') } : {}),
       afterHeader: breadcrumb(lang === 'en' ? [HOME_EN, { name: 'Articles' }] : [{ name: 'Home', path: '/' }, { name: 'Artikelen' }], lang) });
     fs.writeFileSync(path.join(__dirname, 'artikelen.html'), overview('nl', articles));
+    setLastmodUrl(`${SITE_URL}/artikelen`, gitDateDir('content/articles/'));
     const enList = articles.filter(hasEn);
     if (enList.length) {
       fs.writeFileSync(path.join(__dirname, 'en', 'articles.html'), overview('en', enList));
       enUrls.push('/en/articles');
+      setLastmodUrl(`${SITE_URL}/en/articles`, gitDateDir('content/articles/'));
       enTypePairs.push(['/artikelen', '/en/articles']);
     }
     // Sitemap (NL); de Engelse URL's gaan via enUrls
     const smA = path.join(__dirname, 'sitemap.xml');
     if (fs.existsSync(smA)) {
-      const add = ['/artikelen', ...articles.map(nlArticlePath)].map(u => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`).join('\n');
+      const add = ['/artikelen', ...articles.map(nlArticlePath)].map(u => {
+        const d = lastmodByUrl[SITE_URL + u];
+        return `  <url><loc>${SITE_URL}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}<changefreq>monthly</changefreq><priority>0.7</priority></url>`;
+      }).join('\n');
       fs.writeFileSync(smA, fs.readFileSync(smA, 'utf8').replace('</urlset>', add + '\n</urlset>'));
     }
     // Onderaan gidsen, typepagina's en locatiepagina's: de artikelen waarin die adressen voorkomen
@@ -2609,7 +2660,10 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   const smPathEn = path.join(__dirname, 'sitemap.xml');
   if (fs.existsSync(smPathEn) && enUrls.length) {
     const sm = fs.readFileSync(smPathEn, 'utf8');
-    const add = enUrls.map(u => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join('\n');
+    const add = enUrls.map(u => {
+      const d = lastmodByUrl[SITE_URL + u];
+      return `  <url><loc>${SITE_URL}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}<changefreq>monthly</changefreq><priority>0.6</priority></url>`;
+    }).join('\n');
     fs.writeFileSync(smPathEn, sm.replace('</urlset>', add + '\n</urlset>'));
   }
   console.log(`  🇬🇧 Engelse versie: ${enRegions.length} regio('s), ${enLocs.length} locaties`);
@@ -2664,6 +2718,9 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     .ws-links{display:flex;flex-wrap:wrap;gap:.5rem}
     .ws-links a{display:inline-block;padding:.35rem .75rem;border:1px solid var(--gray-200);border-radius:999px;color:var(--navy);text-decoration:none;font-size:.9rem}
     .ws-links a:hover{border-color:var(--navy)}
+    .ws-faq-item{margin-bottom:1.25rem}
+    .ws-faq-item h3{font-size:1rem;color:var(--navy);margin:0 0 0.35rem}
+    .ws-faq-item p{margin:0 0 0.6rem;font-size:0.9rem;line-height:1.6;color:var(--gray-900)}
   `;
   const pairingPage = ({ title, description, canonical, h1, body, crumbs, alt = null }) => `<!DOCTYPE html>
 <html lang="nl">
@@ -2778,20 +2835,31 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     }).join('\n    ');
     const others = dishes.filter(o => o._id !== d._id);
     const canonical = `${SITE_URL}/wijn-bij/${slugOf(d._id)}`;
+    const customFaq = parseFaqMd(d.faq);
+    const faqHtml = customFaq.length ? `<section class="ws-section"><h2>Veelgestelde vragen</h2>
+      ${customFaq.map(item => `<div class="ws-faq-item"><h3>${escHtml(item.q)}</h3>${mdToHtml(item.a)}</div>`).join('')}
+    </section>` : '';
     const faq = {
       '@context': 'https://schema.org', '@type': 'FAQPage',
       mainEntity: [{ '@type': 'Question', name: `Welke wijn past bij ${d.dish}?`,
-        acceptedAnswer: { '@type': 'Answer', text: `${leadText} passen het best bij ${d.dish}. Ook goed: ${list.filter(w => !lead.includes(w.name)).map(w => w.name).slice(0, 4).join(', ') || 'zie de lijst op deze pagina'}.` } }]
+        acceptedAnswer: { '@type': 'Answer', text: `${leadText} passen het best bij ${d.dish}. Ook goed: ${list.filter(w => !lead.includes(w.name)).map(w => w.name).slice(0, 4).join(', ') || 'zie de lijst op deze pagina'}.` } },
+        ...customFaq.map(item => ({ '@type': 'Question', name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: stripTagsForSchema(mdToHtml(item.a)) } }))]
     };
+    const seoTitleBase = d.seo_title ? String(d.seo_title).trim() : `Welke wijn bij ${d.dish}? Wijntips`;
+    const title = /de_wijnparade/i.test(seoTitleBase) ? seoTitleBase : `${seoTitleBase} | de_wijnparade`;
+    const description = d.meta_description ? String(d.meta_description).trim()
+      : `Welke wijn drink je bij ${d.dish}? Onze topkeuzes: ${leadText}. Plus goede alternatieven, met sterren per combinatie.`.substring(0, 160);
     const html = pairingPage({
       alt: enDishPath(d) && { nlPath: `/wijn-bij/${slugOf(d._id)}`, enPath: enDishPath(d) },
-      title: `Welke wijn bij ${d.dish}? Wijntips | de_wijnparade`,
-      description: `Welke wijn drink je bij ${d.dish}? Onze topkeuzes: ${leadText}. Plus goede alternatieven, met sterren per combinatie.`.substring(0, 160),
+      title,
+      description,
       canonical,
       crumbs: crumbs(d.dish),
       h1: `<h1 class="ws-h1">Welke wijn bij ${escHtml(d.dish)}?</h1>`,
       body: `<p class="ws-intro">${escHtml(intro)}</p>
     ${sections}
+    ${faqHtml}
     ${dishLocs(d)}
     <section class="ws-section"><h2>Meer wijn-spijscombinaties</h2><div class="ws-links">
       ${others.map(o => `<a href="/wijn-bij/${slugOf(o._id)}">Wijn bij ${escHtml(o.dish)}</a>`).join('\n      ')}
@@ -2800,6 +2868,9 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     });
     fs.writeFileSync(path.join(dishDir, `${slugOf(d._id)}.html`), html);
     pairingUrls.push(canonical);
+    const dishLastmod = gitDate(`content/dishes-pairing/${d._id}.md`);
+    setLastmodUrl(canonical, dishLastmod);
+    if (enDishPath(d)) setLastmodUrl(SITE_URL + enDishPath(d), dishLastmod);
   }
 
   // --- /eten-bij/<wijn> ---
@@ -2840,6 +2911,10 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
     });
     fs.writeFileSync(path.join(wineDir, `${slugOf(w._id)}.html`), html);
     pairingUrls.push(canonical);
+    const reverseDishIds = dishes.filter(d => d.wines.some(x => norm(wineName(x)) === norm(w.wine))).map(d => d._id);
+    const wineLastmod = gitDate(`content/wines-pairing/${w._id}.md`, ...reverseDishIds.map(id => `content/dishes-pairing/${id}.md`));
+    setLastmodUrl(canonical, wineLastmod);
+    if (enWinePath(w)) setLastmodUrl(SITE_URL + enWinePath(w), wineLastmod);
   }
 
   // --- /wijn-spijs overzicht ---
@@ -2861,6 +2936,10 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   });
   fs.writeFileSync(path.join(__dirname, 'wijn-spijs.html'), overview);
   pairingUrls.unshift(overviewUrl);
+  setLastmodUrl(overviewUrl, (() => {
+    const a = gitDateDir('content/dishes-pairing/'), b = gitDateDir('content/wines-pairing/');
+    return [a, b].filter(Boolean).sort().pop() || null;
+  })());
 
 
   // ============================================================
@@ -2927,16 +3006,27 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
       const locSection = locs.length ? `<section class="ws-section"><h2>Wine hotspots to eat ${escHtml(dish)} with the right wine</h2><ul class="ws-list">
         ${locs.map(l => `<li><a href="${l.description_en ? `/en/locations/${l._id}` : `/locations/${l._id}`}">${escHtml(l.title || l.name)}</a>${cityFromAddress(l.address) ? ` <span style="color:var(--gray-600);font-size:.85em">${escHtml(cityFromAddress(l.address))}</span>` : ''}</li>`).join('\n        ')}
       </ul></section>` : '';
+      const customFaqEn = parseFaqMd(d.faq_en);
+      const faqHtmlEn = customFaqEn.length ? `<section class="ws-section"><h2>Frequently asked questions</h2>
+      ${customFaqEn.map(item => `<div class="ws-faq-item"><h3>${escHtml(item.q)}</h3>${mdToHtml(item.a)}</div>`).join('')}
+    </section>` : '';
       const faq = { '@context': 'https://schema.org', '@type': 'FAQPage',
         mainEntity: [{ '@type': 'Question', name: `What wine goes with ${dish}?`,
-          acceptedAnswer: { '@type': 'Answer', text: `${andList(lead)} go best with ${dish}.${list.length > lead.length ? ` Also good: ${list.filter(w => !lead.includes(w.en)).map(w => w.en).slice(0, 4).join(', ')}.` : ''}` } }] };
+          acceptedAnswer: { '@type': 'Answer', text: `${andList(lead)} go best with ${dish}.${list.length > lead.length ? ` Also good: ${list.filter(w => !lead.includes(w.en)).map(w => w.en).slice(0, 4).join(', ')}.` : ''}` } },
+          ...customFaqEn.map(item => ({ '@type': 'Question', name: item.q,
+            acceptedAnswer: { '@type': 'Answer', text: stripTagsForSchema(mdToHtml(item.a)) } }))] };
+      const seoTitleBaseEn = d.seo_title_en ? String(d.seo_title_en).trim() : `What wine goes with ${dish}? Wine pairing tips`;
+      const titleEn = /de_wijnparade/i.test(seoTitleBaseEn) ? seoTitleBaseEn : `${seoTitleBaseEn} | de_wijnparade`;
+      const descriptionEn = d.meta_description_en ? String(d.meta_description_en).trim()
+        : `Which wine to drink with ${dish}? Our top picks: ${andList(lead)}. Plus good alternatives, with stars for each pairing.`.substring(0, 160);
       pageEnWrite(enDishPath(d), pageEn({
-        title: `What wine goes with ${dish}? Wine pairing tips | de_wijnparade`,
-        description: `Which wine to drink with ${dish}? Our top picks: ${andList(lead)}. Plus good alternatives, with stars for each pairing.`.substring(0, 160),
+        title: titleEn,
+        description: descriptionEn,
         enPath: enDishPath(d), nlPath: `/wijn-bij/${slugOf(d._id)}`, crumbs: crumbsEn(ucFirst(dish)),
         h1: `What wine goes with ${dish}?`,
         body: `<p class="ws-intro">${escHtml(intro)}</p>
     ${sections}
+    ${faqHtmlEn}
     ${locSection}
     <section class="ws-section"><h2>More food and wine pairings</h2><div class="ws-links">
       ${enDishes.filter(o => o !== d).map(o => `<a href="${enDishPath(o)}">Wine with ${escHtml(String(o.dish_en).trim())}</a>`).join('\n      ')}
@@ -2995,6 +3085,7 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
       fs.writeFileSync(file, html);
       enUrlsWs.push(`${SITE_URL}${enPath}`);
     }
+    setLastmodUrl(`${SITE_URL}/en/wine-pairing`, lastmodByUrl[overviewUrl]);
     pairingUrls.push(...enUrlsWs);
     if (missing.size) console.warn(`  ⚠️  wijn-spijs EN: geen Engelse naam voor ${[...missing].join(', ')}`);
     console.log(`  🍷 wijn-spijs EN: ${enUrlsWs.length} Engelse pagina's`);
@@ -3004,7 +3095,7 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   if (fs.existsSync(smPathWs)) {
     let sm = fs.readFileSync(smPathWs, 'utf8');
     const add = pairingUrls.filter(u => !sm.includes(`<loc>${u}</loc>`))
-      .map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`).join('\n');
+      .map(u => { const d = lastmodByUrl[u]; return `  <url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}<changefreq>monthly</changefreq><priority>0.7</priority></url>`; }).join('\n');
     if (add) fs.writeFileSync(smPathWs, sm.replace('</urlset>', add + '\n</urlset>'));
   }
   console.log(`  🍷 wijn-spijs: ${pairingUrls.length} pagina's gegenereerd (overzicht, gerechten en wijnen)`);

@@ -1,5 +1,5 @@
 ---
-name: " Trattoria il Leccio"
+name: Trattoria il Leccio
 type: restaurant
 address: Costa Castellare, 53024 Sant'Angelo In Colle SI, Italië
 lat: 42.9942301

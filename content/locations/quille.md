@@ -1,5 +1,5 @@
 ---
-name: "Quille "
+name: Quille
 type: wijnbar
 address: 7 Rue Bivouac Napoléon, 06400 Cannes, Frankrijk
 lat: 43.5520776

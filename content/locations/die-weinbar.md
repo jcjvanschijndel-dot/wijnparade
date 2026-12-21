@@ -6,8 +6,7 @@ lat: 52.1287415
 lng: 5.205953399999999
 description: >-
   Leuk concept als je van wijnen uit Duitsland, Osstenrijk en Süd-Tirol houdt.
-  Wijnbar én wijnwinkel (of andersom eigenlijk) waarbij je een vast bedrag van
-  €18,50 extra betaalt als je de wijn in de bar drinkt. Dat vind ik vrij
+  Wijnbar én wijnwinkel (of andersom eigenlijk) waarbij je een vast bedrag extra betaalt als je de wijn in de bar drinkt. Dat vind ik vrij
   redelijk!
 
 
@@ -17,8 +16,7 @@ image: /uploads/weinbar.webp
 website: https://dieweinbar.nl/
 description_en: >-
   A great concept if you love wines from Germany, Austria and South Tyrol. A
-  wine bar and wine shop (or rather the other way round), where you pay a fixed
-  €18.50 extra if you drink the wine in the bar. I think that's pretty
+  wine bar and wine shop (or rather the other way round), where you pay a fixed extra amount if you drink the wine in the bar. I think that's pretty
   reasonable!
 
 

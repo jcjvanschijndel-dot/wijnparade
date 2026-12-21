@@ -1,5 +1,5 @@
 ---
-name: "Enoteca la Fortezza di Montalcino "
+name: Enoteca la Fortezza di Montalcino
 type: wijnbar
 address: Piazzale Fortezza, 53024 Montalcino SI, Italië
 lat: 43.0563768

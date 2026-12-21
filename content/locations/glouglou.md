@@ -1,5 +1,5 @@
 ---
-name: "Glouglou "
+name: Glouglou
 type: wijnbar
 address: 27 Rue du Pila St Gély, 34000 Montpellier, Frankrijk
 lat: 43.6138657

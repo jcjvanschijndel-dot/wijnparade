@@ -1,5 +1,5 @@
 ---
-name: "Weinhaus Meyer Näkel "
+name: Weinhaus Meyer Näkel
 type: wijnhuis
 address: Bundesstraße 1G, 53507 Dernau, Duitsland
 lat: 50.5261358

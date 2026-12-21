@@ -1,5 +1,5 @@
 ---
-name: "Château Troplong-Mondot "
+name: Château Troplong-Mondot
 type: wijnhuis
 address: Château Troplong-Mondot, 33330 Saint-Émilion, Frankrijk
 lat: 44.888576

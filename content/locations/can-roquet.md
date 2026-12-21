@@ -14,7 +14,7 @@ description: >-
   in — zeker niet in het hoogseizoen.
 
 
-  De keuken: internationale invloeden gecombineerd met traditionele Catalaanse gerechten, aangevuld met dagverse specials van de markt. Favorieten onder bezoekers zijn de vijgencarpaccio met Ibericoham, de everzwijnstoofpot, de rode garnalen uit Palamós en de kabeljauw confit. De wijnkaart is uitgebreid en de marges zijn opvallend eerlijk voor Spaanse begrippen — waar in Nederland wijnen twee à drie keer over de kop gaan, rekenen ze hier maximaal €15 marge.
+  De keuken: internationale invloeden gecombineerd met traditionele Catalaanse gerechten, aangevuld met dagverse specials van de markt. Favorieten onder bezoekers zijn de vijgencarpaccio met Ibericoham, de everzwijnstoofpot, de rode garnalen uit Palamós en de kabeljauw confit. De wijnkaart is uitgebreid en de marges zijn opvallend eerlijk voor Spaanse begrippen — waar in Nederland wijnen twee à drie keer over de kop gaan, rekenen ze hier maar een kleine vaste marge.
 image: /uploads/can-roquet.webp
 website: https://www.canroquet.com/es/reservas
 description_en: >-
@@ -29,6 +29,5 @@ description_en: >-
   Visitor favourites include the fig carpaccio with Ibérico ham, the wild boar
   stew, the red prawns from Palamós and the cod confit. The wine list is
   extensive and the margins are strikingly fair by Spanish standards: where
-  wines in the Netherlands are marked up two to three times, they charge a
-  margin of at most €15 here.
+  wines in the Netherlands are marked up two to three times, they charge only a small fixed margin here.
 ---

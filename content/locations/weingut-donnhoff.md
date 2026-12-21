@@ -1,5 +1,5 @@
 ---
-name: "Weingut Dönnhoff "
+name: Weingut Dönnhoff
 type: wijnhuis
 address: Bahnhofstraße 11, 55585 Oberhausen an der Nahe, Duitsland
 lat: 49.7918275
