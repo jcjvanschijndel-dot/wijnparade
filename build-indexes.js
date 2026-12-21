@@ -742,6 +742,8 @@ if (fs.existsSync(regionsContentPath)) {
       picks: [1, 2, 3, 4, 5].map(n => parsed[`aanrader_${n}`]).filter(Boolean),
       faq: parsed.faq || '',
       wijnbarsArtikel: parsed.wijnbars_artikel || '',
+      wijnbarsLink: parsed.wijnbars_link || '',
+      wijnbarsLinkEn: parsed.wijnbars_link_en || '',
       bgImage: parsed.bg_image || '',
       centerLat: parseFloat(parsed.centerLat) || 0,
       centerLng: parseFloat(parsed.centerLng) || 0,
@@ -1237,10 +1239,17 @@ const articlesMetaById = new Map();
   }
 }
 // Linkregel boven een wijnbars-typepagina die naar haar eigen artikel verwijst, bv.
-// "Uitgebreide gids per wijk: De wijnbars van Amsterdam →". Het label ("per wijk"/"per
-// buurt") en de korte titel worden afgeleid van het artikel zelf (het stuk vóór de
-// eerste dubbele punt, en het laatste stuk na de laatste komma van de rest).
-function wijnbarsArticleLink(art, lang) {
+// "Uitgebreide gids per wijk: De wijnbars van Amsterdam →". Heeft de regio een vaste
+// tekst (wijnbars_link/wijnbars_link_en, vorm "<label>: <korte titel>"), dan geldt die.
+// Anders worden het label ("per wijk"/"per buurt") en de korte titel afgeleid van het
+// artikel zelf (het stuk vóór de eerste dubbele punt, en het laatste stuk na de laatste
+// komma van de rest).
+function wijnbarsArticleLink(art, lang, fixedLink) {
+  if (fixedLink) {
+    const idx = fixedLink.indexOf(': ');
+    if (idx === -1) return { prefix: '', short: fixedLink.trim() };
+    return { prefix: fixedLink.slice(0, idx).trim(), short: fixedLink.slice(idx + 2).trim() };
+  }
   const title = lang === 'en' ? art.titleEn : art.title;
   if (!title) return null;
   const [before, ...rest] = title.split(':');
@@ -1289,7 +1298,7 @@ for (const region of REGIONS) {
     const items = locs.filter(l => l.type === t);
     const tx = typePageTexts('nl', t, region.name, items);
     const p = typePath(t);
-    const wbLink = t === 'wijnbar' && artMeta ? wijnbarsArticleLink(artMeta, 'nl') : null;
+    const wbLink = t === 'wijnbar' && artMeta ? wijnbarsArticleLink(artMeta, 'nl', region.wijnbarsLink) : null;
     const typeHtml = renderRegionPage({ bgImage: region.bgImage,
       name: region.name, description: tx.intro, h1: TYPE_PAGES[t].nlH1(region.name), title: TYPE_PAGES[t].nlTitle(region.name),
       metaDesc: tx.meta, pageUrl: SITE_URL_REGIONS + p,
@@ -2110,7 +2119,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       const items = locs.filter(l => l.type === t);
       const tx = typePageTexts('en', t, r.nameEn, items);
       const p = enTypePath(t);
-      const wbLinkEn = t === 'wijnbar' && artMetaEn && artMetaEn.hasEn ? wijnbarsArticleLink(artMetaEn, 'en') : null;
+      const wbLinkEn = t === 'wijnbar' && artMetaEn && artMetaEn.hasEn ? wijnbarsArticleLink(artMetaEn, 'en', r.wijnbarsLinkEn) : null;
       const typeHtml = renderRegionPage({ bgImage: r.bgImage,
         lang: 'en', name: r.nameEn, description: tx.intro, h1: TYPE_PAGES[t].enH1(r.nameEn), title: TYPE_PAGES[t].enTitle(r.nameEn),
         metaDesc: tx.meta, pageUrl: SITE_URL + p, logoHref: '/en/wine-travel',
