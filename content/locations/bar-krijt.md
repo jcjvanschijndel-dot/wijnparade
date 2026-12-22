@@ -31,4 +31,9 @@ description_en: >-
   cooking.
 image: /uploads/bar-krijt.webp
 website: https://bar-krijt.be/
+awards:
+  - name: "Gault&Millau"
+    detail: "14 punten + 2 koksmutsen"
+    detail_en: "14 points + 2 toques"
+    year: "2026"
 ---

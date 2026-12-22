@@ -33,4 +33,13 @@ description_en: >-
   Maastricht.
 image: /uploads/onglet.webp
 website: https://onglet.nl/
+awards:
+  - name: "Gault&Millau"
+    detail: "13 punten"
+    detail_en: "13 points"
+    year: "2026"
+  - name: "Michelin"
+    detail: "Vermelding in de gids"
+    detail_en: "Listed in the guide"
+    year: "2026"
 ---
