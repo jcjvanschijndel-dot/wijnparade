@@ -26,4 +26,9 @@ description_en: >-
   contemporary, affordable fine dining during a visit to Antwerp.
 image: /uploads/repasse.webp
 website: https://www.repasse.be/
+awards:
+  - name: "Gault&Millau"
+    detail: "12,5 punten"
+    detail_en: "12.5 points"
+    year: "2026"
 ---

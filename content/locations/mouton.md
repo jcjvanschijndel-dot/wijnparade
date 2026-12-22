@@ -30,4 +30,9 @@ description_en: >-
   district. An address for a French dinner during a visit to Antwerp.
 image: /uploads/mouton.webp
 website: https://restaurantmouton.be/
+awards:
+  - name: "Gault&Millau"
+    detail: "12 punten"
+    detail_en: "12 points"
+    year: "2026"
 ---
