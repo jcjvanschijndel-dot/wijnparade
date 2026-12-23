@@ -926,7 +926,7 @@ function regionPicks(raw, lang, allLocs, locHref) {
     return loc ? { loc, text: m[2].trim() } : null;
   }).filter(Boolean);
   if (!picks.length) return '';
-  const heading = lang === 'en' ? 'Our top picks' : 'Onze aanraders';
+  const heading = lang === 'en' ? 'Wijnparade favourites' : 'Wijnparade favorieten';
   const readMoreLabel = lang === 'en' ? 'Read more →' : 'Lees meer →';
   return `<div class="region-section region-picks">
     <h2 class="region-section-title">${heading}</h2>

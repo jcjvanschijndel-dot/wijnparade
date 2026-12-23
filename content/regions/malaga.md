@@ -42,8 +42,10 @@ h1_en: "Wine in Málaga and Marbella: wine bars, bodegas and wineries"
 intro: |-
   Málaga is vooral bekend om zoete wijn van moscatel en pedro ximénez, die je nog altijd uit het vat drinkt in de oude bodegas van het centrum. In de wijnbars van de stad en in de bergen eromheen vind je ook droge wijn van kleine producenten.
 
-  - **De klassiekers in Málaga:** [Antigua Casa de Guardia](/locations/antigua-casa-de-guardia) aan de Alameda Principal is sinds 1840 de oudste wijnbar van de stad. De wijn komt daar direct uit 24 eikenhouten vaten. [El Pimpi](/locations/el-pimpi) zit in een 18e-eeuws herenhuis tegenover het Romeinse theater. Bij [La Tranca](/locations/la-tranca) drink je huisgemaakte vermouth.
-  - **Wijnbars voor nieuwe ontdekkingen:**
+  **De klassiekers in Málaga:** [Antigua Casa de Guardia](/locations/antigua-casa-de-guardia) aan de Alameda Principal is sinds 1840 de oudste wijnbar van de stad. De wijn komt daar direct uit 24 eikenhouten vaten. [El Pimpi](/locations/el-pimpi) zit in een 18e-eeuws herenhuis tegenover het Romeinse theater. Bij [La Tranca](/locations/la-tranca) drink je huisgemaakte vermouth.
+
+  **Wijnbars voor nieuwe ontdekkingen:**
+
     - [Los Patios de Beatas](/locations/los-patios-de-beatas) heeft meer dan 600 wijnen, waarvan meer dan 50 per glas.
     - Bij [Vertical](/locations/vertical) laat sommelier Julio Barluenga je wijnen van kleine producenten proeven.
     - [Descorche](/locations/descorche) heeft veel wijn uit Málaga en naturel.
@@ -51,13 +53,16 @@ intro: |-
     - [Anyway Winebar](/locations/anyway-winebar) bij de haven schenkt vooral Spaanse wijn.
     - Om te eten ga je naar [Araboka](/locations/araboka) bij de kathedraal of naar [Batik](/locations/batik), met uitzicht op de Alcazaba.
     - Flessen koop je bij [Crespillo Innova](/locations/crespillo-innova), een wijnwinkel en slagerij in één.
-  - **Wijnhuizen rond Málaga:**
+  **Wijnhuizen rond Málaga:**
+
     - [Bodegas Quitapenas](/locations/bodegas-quitapenas) bestaat sinds 1880 en ligt vlak bij de luchthaven.
     - In de Axarquía liggen [Bodegas Bentomiz](/locations/bodegas-bentomiz), op 500 tot 800 meter hoogte met uitzicht op zee, [Fabio Coullet](/locations/bodega-fabio-coullet), met droge wijn van de bijna vergeten romé, en [Bodegas Jorge Ordóñez](/locations/bodega-ordonez), gespecialiseerd in moscatel.
     - Bij Ronda ligt [Bodega Doña Felisa](/locations/bodega-dona-felisa) op zo'n 900 meter hoogte.
     - Bij Manilva redt [Nilva](/locations/nilva-enoturismo) de oude moscatelstokken.
-  - **Rond Málaga:** in Antequera brengt [Arte de Cozina](/locations/arte-de-cozina) oude Málagarecepten terug. In Fuengirola begon [Charolais](/locations/restaurante-bodega-charolais) in 1994 als wijnbar.
-  - **Marbella:**
+  **Rond Málaga:** in Antequera brengt [Arte de Cozina](/locations/arte-de-cozina) oude Málagarecepten terug. In Fuengirola begon [Charolais](/locations/restaurante-bodega-charolais) in 1994 als wijnbar.
+
+  **Marbella:**
+
     - [Adivino](/locations/adivino) is wijnbar, wijnwinkel en galerie in één, met begeleide proeverijen.
     - [G-Wine](/locations/g-wine-bar-and-grill) in San Pedro schenkt meer dan 25 wijnen per glas.
     - Bij [Lobito de Mar](/locations/lobito-de-mar) en [Los Sardinales](/locations/sardinales) eet je vis.
@@ -67,8 +72,10 @@ intro: |-
 intro_en: |-
   Málaga is best known for sweet wine from Moscatel and Pedro Ximénez, which you still drink straight from the barrel in the old bodegas of the city centre. But in the city's wine bars and in the mountains around it you'll also find dry wines from small producers.
 
-  - **The classics in Málaga:** [Antigua Casa de Guardia](/en/locations/antigua-casa-de-guardia) on the Alameda Principal has been the city's oldest wine bar since 1840. The wine is poured straight from 24 oak barrels. [El Pimpi](/en/locations/el-pimpi) is in an 18th-century mansion opposite the Roman theatre. At [La Tranca](/en/locations/la-tranca) you drink house-made vermouth.
-  - **Wine bars for new discoveries:**
+  **The classics in Málaga:** [Antigua Casa de Guardia](/en/locations/antigua-casa-de-guardia) on the Alameda Principal has been the city's oldest wine bar since 1840. The wine is poured straight from 24 oak barrels. [El Pimpi](/en/locations/el-pimpi) is in an 18th-century mansion opposite the Roman theatre. At [La Tranca](/en/locations/la-tranca) you drink house-made vermouth.
+
+  **Wine bars for new discoveries:**
+
     - [Los Patios de Beatas](/en/locations/los-patios-de-beatas) has more than 600 wines, more than 50 of them by the glass.
     - At [Vertical](/en/locations/vertical), sommelier Julio Barluenga lets you taste wines from small producers.
     - [Descorche](/en/locations/descorche) has plenty of Málaga and natural wine.
@@ -76,13 +83,16 @@ intro_en: |-
     - [Anyway Winebar](/en/locations/anyway-winebar) by the port pours mostly Spanish wine.
     - To eat, go to [Araboka](/en/locations/araboka) by the cathedral or to [Batik](/en/locations/batik), which looks out over the Alcazaba.
     - Buy bottles at [Crespillo Innova](/en/locations/crespillo-innova), a wine shop and butcher in one.
-  - **Wineries around Málaga:**
+  **Wineries around Málaga:**
+
     - [Bodegas Quitapenas](/en/locations/bodegas-quitapenas) has been going since 1880 and is close to the airport.
     - In the Axarquía you'll find [Bodegas Bentomiz](/en/locations/bodegas-bentomiz), at 500 to 800 metres with a view of the sea, [Fabio Coullet](/en/locations/bodega-fabio-coullet), with dry wine from the almost forgotten Romé grape, and [Bodegas Jorge Ordóñez](/en/locations/bodega-ordonez), which specialises in Moscatel.
     - Near Ronda, [Bodega Doña Felisa](/en/locations/bodega-dona-felisa) sits at around 900 metres.
     - Near Manilva, [Nilva](/en/locations/nilva-enoturismo) is rescuing old Moscatel vines.
-  - **Around Málaga:** in Antequera, [Arte de Cozina](/en/locations/arte-de-cozina) brings old Málaga recipes back. In Fuengirola, [Charolais](/en/locations/restaurante-bodega-charolais) started out in 1994 as a wine bar.
-  - **Marbella:**
+  **Around Málaga:** in Antequera, [Arte de Cozina](/en/locations/arte-de-cozina) brings old Málaga recipes back. In Fuengirola, [Charolais](/en/locations/restaurante-bodega-charolais) started out in 1994 as a wine bar.
+
+  **Marbella:**
+
     - [Adivino](/en/locations/adivino) is a wine bar, wine shop and gallery in one, with guided tastings.
     - [G-Wine](/en/locations/g-wine-bar-and-grill) in San Pedro pours more than 25 wines by the glass.
     - At [Lobito de Mar](/en/locations/lobito-de-mar) and [Los Sardinales](/en/locations/sardinales) you eat fish.

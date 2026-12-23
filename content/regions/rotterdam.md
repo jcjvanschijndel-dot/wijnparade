@@ -35,21 +35,29 @@ h1_en: "Wine in Rotterdam: wine bars, restaurants and wine shops"
 intro: |-
   Rotterdam heeft een snelgroeiende wijnscene, verspreid over de hele stad. In het centrum vind je de klassiekers met grote kaarten, op Katendrecht en in het Oude Noorden vooral natuurwijn.
 
-  - **Centrum:** [Wijnbar Het Eigendom](/locations/wijnbar-het-eigendom), sinds 2011 aan de Witte de Withstraat met 35 wijnen per glas, en [Vineum](/locations/vineum), met meer dan 1.750 wijnen en dure flessen per glas dankzij de Coravin. [Wijnkoperij Platenburg](/locations/wijnkoperij-platenburg) is bijna 130 jaar oud en heeft meer dan 1.000 wijnen.
-  - **Katendrecht en Kop van Zuid:** [NOTK](/locations/notk) is restaurant, wijnbar en wijnwinkel tegelijk, [De Matroos en het Meisje](/locations/de-matroos-en-het-meisje) schenkt altijd halve glazen en [Tres](/locations/tres) heeft een Michelinster. Bij [Eetcafé 't Meisje](/locations/eetcafe-t-meisje) loop je zonder reservering binnen.
-  - **Oude Noorden:** [Le Nord](/locations/le-nord) is wijnwinkel en proeflokaal, en bij [Café Kiem](/locations/cafe-kiem) en [Klaargemaakt](/locations/klaargemaakt) drink je natuurwijn bij seizoensgerechten.
-  - **Blijdorp en Kralingen:** bij [Walsjérôt](/locations/wijnbar-walsjerot) tap je zelf uit meer dan 70 wijnen, en [Juni](/locations/juni-rotterdam) is de eerste wijn- en kaasbar van de stad.
-  - **Delfshaven:** [’t Ouwe Bruggetje](/locations/t-ouwe-bruggetje), sinds 1989 aan het water, met wijnen uit eigen import en een wijnwinkel ernaast.
+  **Centrum:** [Wijnbar Het Eigendom](/locations/wijnbar-het-eigendom), sinds 2011 aan de Witte de Withstraat met 35 wijnen per glas, en [Vineum](/locations/vineum), met meer dan 1.750 wijnen en dure flessen per glas dankzij de Coravin. [Wijnkoperij Platenburg](/locations/wijnkoperij-platenburg) is bijna 130 jaar oud en heeft meer dan 1.000 wijnen.
+
+  **Katendrecht en Kop van Zuid:** [NOTK](/locations/notk) is restaurant, wijnbar en wijnwinkel tegelijk, [De Matroos en het Meisje](/locations/de-matroos-en-het-meisje) schenkt altijd halve glazen en [Tres](/locations/tres) heeft een Michelinster. Bij [Eetcafé 't Meisje](/locations/eetcafe-t-meisje) loop je zonder reservering binnen.
+
+  **Oude Noorden:** [Le Nord](/locations/le-nord) is wijnwinkel en proeflokaal, en bij [Café Kiem](/locations/cafe-kiem) en [Klaargemaakt](/locations/klaargemaakt) drink je natuurwijn bij seizoensgerechten.
+
+  **Blijdorp en Kralingen:** bij [Walsjérôt](/locations/wijnbar-walsjerot) tap je zelf uit meer dan 70 wijnen, en [Juni](/locations/juni-rotterdam) is de eerste wijn- en kaasbar van de stad.
+
+  **Delfshaven:** [’t Ouwe Bruggetje](/locations/t-ouwe-bruggetje), sinds 1989 aan het water, met wijnen uit eigen import en een wijnwinkel ernaast.
 
   Alleen op zoek naar een wijnbar? Lees [Wijnbars in Rotterdam, per buurt](/artikelen/wijn-rotterdam).
 intro_en: |-
   Rotterdam has a fast-growing wine scene, spread across the whole city. In the centre you find the classics with big lists, on Katendrecht and in the Oude Noorden mostly natural wine.
 
-  - **City centre:** [Wijnbar Het Eigendom](/en/locations/wijnbar-het-eigendom), on the Witte de Withstraat since 2011 with 35 wines by the glass, and [Vineum](/en/locations/vineum), with more than 1,750 wines and expensive bottles by the glass thanks to the Coravin. [Wijnkoperij Platenburg](/en/locations/wijnkoperij-platenburg) is almost 130 years old and stocks more than 1,000 wines.
-  - **Katendrecht and Kop van Zuid:** [NOTK](/en/locations/notk) is restaurant, wine bar and wine shop in one, [De Matroos en het Meisje](/en/locations/de-matroos-en-het-meisje) always pours half glasses and [Tres](/en/locations/tres) has a Michelin star. At [Eetcafé 't Meisje](/en/locations/eetcafe-t-meisje) you can walk in without booking.
-  - **Oude Noorden:** [Le Nord](/en/locations/le-nord) is a wine shop and tasting room, and at [Café Kiem](/en/locations/cafe-kiem) and [Klaargemaakt](/en/locations/klaargemaakt) you drink natural wine with seasonal food.
-  - **Blijdorp and Kralingen:** at [Walsjérôt](/en/locations/wijnbar-walsjerot) you pour your own from more than 70 wines, and [Juni](/en/locations/juni-rotterdam) is the city's first wine and cheese bar.
-  - **Delfshaven:** [’t Ouwe Bruggetje](/en/locations/t-ouwe-bruggetje), on the water since 1989, with wines from its own imports and a wine shop next door.
+  **City centre:** [Wijnbar Het Eigendom](/en/locations/wijnbar-het-eigendom), on the Witte de Withstraat since 2011 with 35 wines by the glass, and [Vineum](/en/locations/vineum), with more than 1,750 wines and expensive bottles by the glass thanks to the Coravin. [Wijnkoperij Platenburg](/en/locations/wijnkoperij-platenburg) is almost 130 years old and stocks more than 1,000 wines.
+
+  **Katendrecht and Kop van Zuid:** [NOTK](/en/locations/notk) is restaurant, wine bar and wine shop in one, [De Matroos en het Meisje](/en/locations/de-matroos-en-het-meisje) always pours half glasses and [Tres](/en/locations/tres) has a Michelin star. At [Eetcafé 't Meisje](/en/locations/eetcafe-t-meisje) you can walk in without booking.
+
+  **Oude Noorden:** [Le Nord](/en/locations/le-nord) is a wine shop and tasting room, and at [Café Kiem](/en/locations/cafe-kiem) and [Klaargemaakt](/en/locations/klaargemaakt) you drink natural wine with seasonal food.
+
+  **Blijdorp and Kralingen:** at [Walsjérôt](/en/locations/wijnbar-walsjerot) you pour your own from more than 70 wines, and [Juni](/en/locations/juni-rotterdam) is the city's first wine and cheese bar.
+
+  **Delfshaven:** [’t Ouwe Bruggetje](/en/locations/t-ouwe-bruggetje), on the water since 1989, with wines from its own imports and a wine shop next door.
 
   Only looking for a wine bar? Read [Wine bars in Rotterdam, by neighbourhood](/en/articles/wine-bars-rotterdam).
 aanrader_1: "restobar-vista | Restaurant op de begane grond van De Rotterdam, tweede zaak van Ingrid en Henrie van der Heijden naast het Michelinster-restaurant Vista in Willemstad, met zicht op de Nieuwe Maas."

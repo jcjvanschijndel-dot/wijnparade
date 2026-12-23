@@ -38,40 +38,52 @@ h1_en: "Mallorca wineries: a wine route from Palma to the Tramuntana"
 intro: |-
   Mallorca heeft een eigen wijntraditie, met lokale druiven als callet, mantonegro en prensal. De meeste bodega's liggen in de vallei rond Binissalem en op de hellingen van de Tramuntana, op twintig minuten tot een half uur van Palma. Zo rijd je een route langs de wijnhuizen:
 
-  - **Palma en omgeving:**
+  **Palma en omgeving:**
+
     - Op zo'n twintig minuten van de stad maakt [Son Mayol](/locations/son-mayol) rode wijn van cabernet sauvignon, merlot en petit verdot. Wijnmaker is Patrick Léon, die twintig jaar hoofdwijnmaker was bij Château Mouton-Rothschild.
     - In de stad kies je bij [Clandestí Taller](/locations/clandesti-taller) je fles zelf uit de kelder, met veel champagne, sherry en natuurwijn.
     - In Santa Catalina kookt Irene Martínez bij [Nus](/locations/nus), met veel Mallorcaanse wijn op de kaart.
-  - **Santa Maria del Camí:**
+  **Santa Maria del Camí:**
+
     - Bij [Macià Batle](/locations/celler-macia-batle) kom je met de trein. Vanuit Palma ben je er in twintig minuten, en vanaf het station loop je drie minuten.
     - Je proeft op een terras met uitzicht op de Tramuntana.
-  - **Binissalem:**
+  **Binissalem:**
+
     - [José L. Ferrer](/locations/bodegues-jose-l-ferrer) maakt sinds 1931 wijn, al vier generaties lang.
     - In het gehucht [Biniagual](/locations/biniagual), van veertien huizen en een kapel, is de vinoteca het hele jaar open. Je kunt er zonder reservering binnenlopen.
-  - **Aan de voet van de Tramuntana:**
+  **Aan de voet van de Tramuntana:**
+
     - Bij Moscari ligt [Can Gelat](/locations/bodega-can-gelat), een biologisch landgoed van een Nederlandse familie, met villa's om te overnachten.
-  - **Algaida:**
+  **Algaida:**
+
     - [Oliver Moragues](/locations/bodegas-oliver-moragues) ligt op 265 meter hoogte, op de Possessió Binicomprat, en werkt biodynamisch.
-  - **De westkust:**
+  **De westkust:**
+
     - In het kunstenaarsdorp Deià eet je bij [Miró](/locations/miro), het restaurant van Belmond La Residencia, met originele werken van Joan Miró aan de muur.
 intro_en: |-
   Mallorca has its own wine tradition, with local grapes such as callet, mantonegro and prensal. Most bodegas lie in the valley around Binissalem and on the slopes of the Tramuntana, twenty minutes to half an hour from Palma. This is how to drive a route past the wineries:
 
-  - **Palma and around:**
+  **Palma and around:**
+
     - About twenty minutes from the city, [Son Mayol](/en/locations/son-mayol) makes red wine from cabernet sauvignon, merlot and petit verdot. The winemaker is Patrick Léon, who was head winemaker at Château Mouton-Rothschild for twenty years.
     - In the city, at [Clandestí Taller](/en/locations/clandesti-taller), you pick your own bottle from the cellar, with plenty of champagne, sherry and natural wine.
     - In Santa Catalina, Irene Martínez cooks at [Nus](/en/locations/nus), with lots of Mallorcan wine on the list.
-  - **Santa Maria del Camí:**
+  **Santa Maria del Camí:**
+
     - You can reach [Macià Batle](/en/locations/celler-macia-batle) by train. It is twenty minutes from Palma, then a three-minute walk from the station.
     - You taste on a terrace looking out over the Tramuntana.
-  - **Binissalem:**
+  **Binissalem:**
+
     - [José L. Ferrer](/en/locations/bodegues-jose-l-ferrer) has made wine since 1931, for four generations.
     - In the hamlet of [Biniagual](/en/locations/biniagual), with fourteen houses and a chapel, the vinoteca is open all year. You can walk in without booking.
-  - **At the foot of the Tramuntana:**
+  **At the foot of the Tramuntana:**
+
     - Near Moscari is [Can Gelat](/en/locations/bodega-can-gelat), an organic estate owned by a Dutch family, with villas to stay in.
-  - **Algaida:**
+  **Algaida:**
+
     - [Oliver Moragues](/en/locations/bodegas-oliver-moragues) sits at 265 metres on the Possessió Binicomprat and farms biodynamically.
-  - **The west coast:**
+  **The west coast:**
+
     - In the artists' village of Deià, eat at [Miró](/en/locations/miro), the restaurant of Belmond La Residencia, with original works by Joan Miró on the walls.
 aanrader_1: "miro | Restaurant van Belmond La Residencia, het iconische vijfsterrenhotel in Deià op Mallorca, genoemd naar de collectie originele werken van Joan Miró in het hotel; de wijnkaart kreeg een Star Wine List White Star."
 aanrader_1_en: "miro | Restaurant of Belmond La Residencia, the iconic five-star hotel in Deià, Mallorca, named after the hotel's collection of original Joan Miró works; its wine list received a Star Wine List White Star."

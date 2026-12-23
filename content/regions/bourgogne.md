@@ -42,26 +42,31 @@ h1_en: "Wine in Burgundy: wineries, wine bars and restaurants"
 intro: |-
   De Bourgogne loopt van Chablis in het noorden via de Côte d'Or tot de Mâconnais in het zuiden. Alles draait hier om pinot noir en chardonnay. Beaune is de beste uitvalsbasis. Binnen een half uur rijden ben je in de bekende wijndorpen.
 
-  - **Beaune:**
+  **Beaune:**
+
     - Wijnbars zijn er genoeg: [L'Arche des Vins](/locations/larche-des-vins), [La Dilettante](/locations/la-dilettante), [Le Bout du Monde](/locations/la-bout-du-monde), [Le Comptoir des Tontons](/locations/le-comptoir-des-tontons), [Bistrot du Coin](/locations/bistrot-du-coin) en [La Maison du Colombier](/locations/la-maison-du-colombier), waar je ook kunt overnachten.
     - Bij [Loiseau des Vignes](/locations/loiseau-des-vignes) kies je uit 32 wijnen per glas.
     - Proeven kan bij [Maison Denis Perret](/locations/maison-denis-perret), met de wijnen van vijf grote négociants, in de kelders van [Patriarche](/locations/patriarche-pere-et-fils), met vijf kilometer gangen, en bij [La Cave d'Elisée](/locations/la-cave-delisee), met een sommelier.
-  - **Côte de Beaune:**
+  **Côte de Beaune:**
+
     - In Meursault schenkt het [Caveau de l'Hôtel Les Charmes](/locations/caveau-de-lhotel-les-charmes) bijna 500 wijnen, en eet je bij [Le Soufflot](/locations/le-soufflot).
     - In Chassagne-Montrachet zit wijnbar [Colette](/locations/colette).
     - In Pommard liggen [Château de Pommard](/locations/chateau-de-pommard), met twintig hectare binnen één muur, en de proefkelder van [Armand Heitz](/locations/le-cellier-armand-heitz).
     - In de dorpen eromheen: [Chandon de Briailles](/locations/chandon-de-briailles) werkt biodynamisch, [Domaine Rapet](/locations/domaine-rapet-pere-fils) maakt al meer dan 250 jaar wijn en [Le Clos du Moulin aux Moines](/locations/le-clos-du-moulin-aux-moines) werd in 962 aangelegd door monniken van Cluny.
     - Bij [Prosper Maufoux](/locations/prosper-maufoux) overnacht je in het Château de Saint-Aubin.
-  - **Côte de Nuits:**
+  **Côte de Nuits:**
+
     - In Vosne-Romanée zit [La Cuverie](/locations/la-cuverie-de-vosne) van Louis-Michel Liger-Belair.
     - In Gevrey-Chambertin ontvangt [Domaine Trapet](/locations/domaine-trapet) maximaal vier gasten per keer, en zit [Domaine Quivy](/locations/domaine-quivy) in een achttiende-eeuws stadspaleis.
     - In Nuits-Saint-Georges geldt [Louis Bouillot](/locations/louis-bouillot) als pionier van de crémant, en zit [Jean-Claude Boisset](/locations/maison-jean-claude-boisset) in een voormalig klooster.
     - Vlak bij Dijon ligt [Château de Marsannay](/locations/chateau-de-marsannay), met gewelfde kelders.
-  - **Chablis:**
+  **Chablis:**
+
     - De wijnmakers drinken zelf bij [Chablis Wine Not](/locations/chablis-wine-not), in een oude apotheek.
     - [Domaine Duplessis](/locations/domaine-duplessis) heeft grand cru Les Clos.
     - [Domaine Louis Moreau](/locations/domaine-louis-moreau) zit sinds 1814 in Chablis, en [Domaine Gautheron](/locations/domaine-gautheron) is al zeven generaties in de familie.
-  - **Côte Chalonnaise en Mâconnais:**
+  **Côte Chalonnaise en Mâconnais:**
+
     - In Mercurey liggen [Antonin Rodet](/locations/antonin-rodet), sinds 1875, en [Château de Chamirey](/locations/chateau-de-chamirey).
     - In Davayé maakt [Domaine Gaillard](/locations/domaine-gaillard) Pouilly-Fuissé.
 
@@ -69,26 +74,31 @@ intro: |-
 intro_en: |-
   Burgundy runs from Chablis in the north, through the Côte d'Or, to the Mâconnais in the south. Everything here revolves around pinot noir and chardonnay. Beaune is the best base. Within half an hour's drive you are in the famous wine villages.
 
-  - **Beaune:**
+  **Beaune:**
+
     - There are plenty of wine bars: [L'Arche des Vins](/en/locations/larche-des-vins), [La Dilettante](/en/locations/la-dilettante), [Le Bout du Monde](/en/locations/la-bout-du-monde), [Le Comptoir des Tontons](/en/locations/le-comptoir-des-tontons), [Bistrot du Coin](/en/locations/bistrot-du-coin) and [La Maison du Colombier](/en/locations/la-maison-du-colombier), where you can also stay the night.
     - At [Loiseau des Vignes](/en/locations/loiseau-des-vignes) you choose from 32 wines by the glass.
     - For tastings, go to [Maison Denis Perret](/en/locations/maison-denis-perret), with the wines of five big négociants, to the cellars of [Patriarche](/en/locations/patriarche-pere-et-fils), with five kilometres of passages, or to [La Cave d'Elisée](/en/locations/la-cave-delisee), with a sommelier.
-  - **Côte de Beaune:**
+  **Côte de Beaune:**
+
     - In Meursault, the [Caveau de l'Hôtel Les Charmes](/en/locations/caveau-de-lhotel-les-charmes) pours almost 500 wines, and you eat at [Le Soufflot](/en/locations/le-soufflot).
     - Chassagne-Montrachet has the wine bar [Colette](/en/locations/colette).
     - In Pommard you'll find [Château de Pommard](/en/locations/chateau-de-pommard), with twenty hectares inside a single wall, and the tasting cellar of [Armand Heitz](/en/locations/le-cellier-armand-heitz).
     - In the surrounding villages, [Chandon de Briailles](/en/locations/chandon-de-briailles) farms biodynamically, [Domaine Rapet](/en/locations/domaine-rapet-pere-fils) has made wine for more than 250 years and [Le Clos du Moulin aux Moines](/en/locations/le-clos-du-moulin-aux-moines) was planted in 962 by monks from Cluny.
     - At [Prosper Maufoux](/en/locations/prosper-maufoux) you stay in the Château de Saint-Aubin.
-  - **Côte de Nuits:**
+  **Côte de Nuits:**
+
     - In Vosne-Romanée you'll find [La Cuverie](/en/locations/la-cuverie-de-vosne) by Louis-Michel Liger-Belair.
     - In Gevrey-Chambertin, [Domaine Trapet](/en/locations/domaine-trapet) welcomes no more than four guests at a time, and [Domaine Quivy](/en/locations/domaine-quivy) is in an 18th-century town mansion.
     - In Nuits-Saint-Georges, [Louis Bouillot](/en/locations/louis-bouillot) is seen as a crémant pioneer, and [Jean-Claude Boisset](/en/locations/maison-jean-claude-boisset) is in a former convent.
     - Near Dijon is [Château de Marsannay](/en/locations/chateau-de-marsannay), with vaulted cellars.
-  - **Chablis:**
+  **Chablis:**
+
     - The winemakers themselves drink at [Chablis Wine Not](/en/locations/chablis-wine-not), in an old pharmacy.
     - [Domaine Duplessis](/en/locations/domaine-duplessis) has grand cru Les Clos.
     - [Domaine Louis Moreau](/en/locations/domaine-louis-moreau) has been in Chablis since 1814, and [Domaine Gautheron](/en/locations/domaine-gautheron) has been in the family for seven generations.
-  - **Côte Chalonnaise and Mâconnais:**
+  **Côte Chalonnaise and Mâconnais:**
+
     - Mercurey has [Antonin Rodet](/en/locations/antonin-rodet), since 1875, and [Château de Chamirey](/en/locations/chateau-de-chamirey).
     - In Davayé, [Domaine Gaillard](/en/locations/domaine-gaillard) makes Pouilly-Fuissé.
 

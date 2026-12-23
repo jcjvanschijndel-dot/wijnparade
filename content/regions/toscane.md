@@ -40,27 +40,32 @@ h1_en: "Wineries in Tuscany: Chianti, Montalcino and Bolgheri"
 intro: |-
   Toscane is de streek van Chianti Classico, Brunello di Montalcino en Bolgheri. Florence en Siena zijn goede uitvalsbases. De wijnhuizen van de Chianti liggen ertussenin, op rijafstand van allebei.
 
-  - **Chianti Classico:**
+  **Chianti Classico:**
+
     - Bij Greve en Panzano: [Château de Verrazzano](/locations/chateau-de-verrazzano) ligt op een heuvel. Bij het kleine biologische [Le Cinciole](/locations/le-cinciole) leiden de eigenaren je zelf rond. [Tenuta Casenuove](/locations/tenuta-casenuove) heeft een vernieuwde oude kelder. In de agriturismo van [Corte di Valle](/locations/corte-di-valle) kun je logeren.
     - Rond Radda: de wijngaarden van [Castello di Albola](/locations/castello-di-albola) klimmen tot bijna 700 meter. [Castello di Radda](/locations/castello-di-radda) is volledig biologisch. Bij [Tenuta di Carleone](/locations/tenuta-di-carleone) is de proeverij klein en persoonlijk.
     - Rond Gaiole: in [Castello di Brolio](/locations/casdtello-di-brolio) maakt de familie Ricasoli sinds 1141 wijn. [Castello di Ama](/locations/castello-di-ama) combineert wijn met hedendaagse kunst. [Badia a Coltibuono](/locations/badia-a-coltibuono) is een abdij uit de elfde eeuw.
     - In het zuiden, richting Siena: [Castello di Fonterutoli](/locations/castello-di-fonterutoli), [Borgo San Felice](/locations/borgo-san-felice), [Dievole](/locations/dievole-wine-resort) en het biologische [Carpineta Fontalpino](/locations/carpineta-fontalpino), op een kwartier van Siena.
-  - **Rond Florence:**
+  **Rond Florence:**
+
     - De wijnmakerij van [Antinori](/locations/antinori) in Bargino is bijna onzichtbaar in de heuvel gebouwd.
     - [Malenchini](/locations/malenchini) ligt in een Medici-villa op een kwartier van het centrum.
     - [Tenuta di Capezzana](/locations/tenuta-di-capezzana) is het adres voor Carmignano, en [Castello di Oliveto](/locations/castello-di-oliveto) is een versterkte villa uit 1424.
     - In de stad zelf zit [Enoteca Alessi](/locations/enoteca-alessi), sinds 1952 bij de Duomo.
     - Verder weg liggen [Il Borro](/locations/il-borro) in de Valdarno en wijnbar [Wineria Aperitivino](/locations/wineria-aperitivino) in Cerreto Guidi.
-  - **San Gimignano:**
+  **San Gimignano:**
+
     - Bij [Pietraserena](/locations/pietraserena) proef je Vernaccia met zicht op de torens.
     - Eten doe je bij [Le Vecchie Mura](/locations/le-vecchie-mura), net buiten de stadsmuren.
-  - **Montalcino en Montepulciano:**
+  **Montalcino en Montepulciano:**
+
     - [Biondi Santi](/locations/biondi-santi) geldt als de bakermat van de moderne Brunello.
     - In het fort van Montalcino vergelijk je Brunello's bij [Enoteca la Fortezza](/locations/enoteca-la-fortezza-di-montalcino).
     - Je eet bij [Trattoria il Leccio](/locations/trattoria-il-leccio) in Sant'Angelo in Colle.
     - Ook [Castiglion del Bosco](/locations/castiglion-del-bosco-a-rosewood-hotel) maakt Brunello.
     - Bij Montepulciano maken [Salcheto](/locations/sacheto) en [Icario](/locations/icario) Vino Nobile.
-  - **De kust en het zuiden:**
+  **De kust en het zuiden:**
+
     - In Bolgheri ligt [Tenuta Meraviglia & Le Colonne](/locations/tenuta-meraviglia), met een kelder in een oude steengroeve.
     - Ten noorden daarvan staat de vuurrode wijnmakerij van [Caiarossa](/locations/caiarossa).
     - Bij Poggi del Sasso ligt [Colle Massaro](/locations/colle-massaro), met een kelder uit het Toscana Wine Architecture-circuit.
@@ -69,27 +74,32 @@ intro: |-
 intro_en: |-
   Tuscany is the land of Chianti Classico, Brunello di Montalcino and Bolgheri. Florence and Siena are good bases. The Chianti wineries lie between them, within driving distance of both.
 
-  - **Chianti Classico:**
+  **Chianti Classico:**
+
     - Around Greve and Panzano: [Château de Verrazzano](/en/locations/chateau-de-verrazzano) sits on a hilltop. At the small organic estate [Le Cinciole](/en/locations/le-cinciole), the owners show you round themselves. [Tenuta Casenuove](/en/locations/tenuta-casenuove) has a renovated old cellar. You can stay at the agriturismo of [Corte di Valle](/en/locations/corte-di-valle).
     - Around Radda: the vineyards of [Castello di Albola](/en/locations/castello-di-albola) climb to almost 700 metres. [Castello di Radda](/en/locations/castello-di-radda) is fully organic. At [Tenuta di Carleone](/en/locations/tenuta-di-carleone) the tasting is small and personal.
     - Around Gaiole: at [Castello di Brolio](/en/locations/casdtello-di-brolio) the Ricasoli family has made wine since 1141. [Castello di Ama](/en/locations/castello-di-ama) combines wine with contemporary art. [Badia a Coltibuono](/en/locations/badia-a-coltibuono) is an 11th-century abbey.
     - In the south, towards Siena: [Castello di Fonterutoli](/en/locations/castello-di-fonterutoli), [Borgo San Felice](/en/locations/borgo-san-felice), [Dievole](/en/locations/dievole-wine-resort) and the organic [Carpineta Fontalpino](/en/locations/carpineta-fontalpino), a quarter of an hour from Siena.
-  - **Around Florence:**
+  **Around Florence:**
+
     - The [Antinori](/en/locations/antinori) winery in Bargino is built almost invisibly into the hillside.
     - [Malenchini](/en/locations/malenchini) is in a Medici villa a quarter of an hour from the centre.
     - [Tenuta di Capezzana](/en/locations/tenuta-di-capezzana) is the address for Carmignano, and [Castello di Oliveto](/en/locations/castello-di-oliveto) is a fortified villa from 1424.
     - In the city itself is [Enoteca Alessi](/en/locations/enoteca-alessi), by the Duomo since 1952.
     - Further out are [Il Borro](/en/locations/il-borro) in the Valdarno and the wine bar [Wineria Aperitivino](/en/locations/wineria-aperitivino) in Cerreto Guidi.
-  - **San Gimignano:**
+  **San Gimignano:**
+
     - At [Pietraserena](/en/locations/pietraserena) you taste Vernaccia with a view of the towers.
     - Eat at [Le Vecchie Mura](/en/locations/le-vecchie-mura), just outside the town walls.
-  - **Montalcino and Montepulciano:**
+  **Montalcino and Montepulciano:**
+
     - [Biondi Santi](/en/locations/biondi-santi) is seen as the birthplace of modern Brunello.
     - In the fortress of Montalcino you compare Brunellos at [Enoteca la Fortezza](/en/locations/enoteca-la-fortezza-di-montalcino).
     - Eat at [Trattoria il Leccio](/en/locations/trattoria-il-leccio) in Sant'Angelo in Colle.
     - [Castiglion del Bosco](/en/locations/castiglion-del-bosco-a-rosewood-hotel) makes Brunello too.
     - Near Montepulciano, [Salcheto](/en/locations/sacheto) and [Icario](/en/locations/icario) make Vino Nobile.
-  - **The coast and the south:**
+  **The coast and the south:**
+
     - In Bolgheri is [Tenuta Meraviglia & Le Colonne](/en/locations/tenuta-meraviglia), with a cellar in an old quarry.
     - North of there is the fiery red winery of [Caiarossa](/en/locations/caiarossa).
     - Near Poggi del Sasso is [Colle Massaro](/en/locations/colle-massaro), with a cellar on the Toscana Wine Architecture circuit.

@@ -40,21 +40,29 @@ h1_en: "Wine in Paris: wine bars, wine shops and restaurants"
 intro: |-
   Parijs is een van de beste steden ter wereld om wijn te drinken, en sinds de jaren 2000 ook de stad van de natuurwijn. In bijna elke wijk zit een kleine bar à vins.
 
-  - **Louvre en Palais-Royal:** [Garde Robe](/locations/garde-robe) is sinds 2006 een van de eerste natuurwijnbars van Parijs. [Willi's Wine Bar](/locations/le-willis-wine-bar) draait om Franse wijn, vooral uit de Rhône. [Legrand Filles et Fils](/locations/legrand-filles-et-fils) is een wijnwinkel met een aparte zaal voor Bordeaux. [Les Caves du Louvre](/locations/les-caves-du-louvre) liggen in het achttiende-eeuwse stadspaleis van Trudon, sommelier van Lodewijk XV. Tegenover de oude beurs zit brasserie [Le Vaudeville](/locations/le-vaudeville), sinds 1918.
-  - **Marais, Belleville en Oost:** [Le Barav](/locations/le-barav) is al meer dan vijftien jaar een buurtadres in de Haut-Marais, met 250 wijnen. Bij [Septime](/locations/septime) staan veel biodynamische en natuurwijnen op de kaart, en om de hoek zit Septime La Cave. In Belleville heeft [Liquiderie](/locations/liquiderie-bar) meer dan 400 natuurwijnen en een hele wand vol taps.
-  - **Pigalle en Montmartre:** [Les Piqueurs](/locations/les-piqueurs) kiest per Franse appellation één wijnmaker. [Duvin](/locations/duvin) heeft een ruime kaart met Franse bistroklassiekers. [La Cave Pigalle](/locations/la-cave-pigalle) is de wijnwinkel van 228 Litres, met meer dan 2.000 wijnen. [Café Ventura](/locations/cafe-ventura) heeft een terras aan de Rue des Martyrs.
-  - **Saint-Germain:** bij het Odéon zitten drie [Avant Comptoirs](/locations/lavant-comptoir-de-la-terre-et-mer) naast elkaar. Je staat aan de bar met een glas en kleine hapjes.
-  - **Grote wijnwinkels:** [Caves Augé](/locations/caves-auge) aan de Boulevard Haussmann heeft 3.000 tot 4.000 wijnen. [Lavinia](/locations/lavinia) is met meer dan 6.500 wijnen de grootste wijnwinkel van Parijs.
+  **Louvre en Palais-Royal:** [Garde Robe](/locations/garde-robe) is sinds 2006 een van de eerste natuurwijnbars van Parijs. [Willi's Wine Bar](/locations/le-willis-wine-bar) draait om Franse wijn, vooral uit de Rhône. [Legrand Filles et Fils](/locations/legrand-filles-et-fils) is een wijnwinkel met een aparte zaal voor Bordeaux. [Les Caves du Louvre](/locations/les-caves-du-louvre) liggen in het achttiende-eeuwse stadspaleis van Trudon, sommelier van Lodewijk XV. Tegenover de oude beurs zit brasserie [Le Vaudeville](/locations/le-vaudeville), sinds 1918.
+
+  **Marais, Belleville en Oost:** [Le Barav](/locations/le-barav) is al meer dan vijftien jaar een buurtadres in de Haut-Marais, met 250 wijnen. Bij [Septime](/locations/septime) staan veel biodynamische en natuurwijnen op de kaart, en om de hoek zit Septime La Cave. In Belleville heeft [Liquiderie](/locations/liquiderie-bar) meer dan 400 natuurwijnen en een hele wand vol taps.
+
+  **Pigalle en Montmartre:** [Les Piqueurs](/locations/les-piqueurs) kiest per Franse appellation één wijnmaker. [Duvin](/locations/duvin) heeft een ruime kaart met Franse bistroklassiekers. [La Cave Pigalle](/locations/la-cave-pigalle) is de wijnwinkel van 228 Litres, met meer dan 2.000 wijnen. [Café Ventura](/locations/cafe-ventura) heeft een terras aan de Rue des Martyrs.
+
+  **Saint-Germain:** bij het Odéon zitten drie [Avant Comptoirs](/locations/lavant-comptoir-de-la-terre-et-mer) naast elkaar. Je staat aan de bar met een glas en kleine hapjes.
+
+  **Grote wijnwinkels:** [Caves Augé](/locations/caves-auge) aan de Boulevard Haussmann heeft 3.000 tot 4.000 wijnen. [Lavinia](/locations/lavinia) is met meer dan 6.500 wijnen de grootste wijnwinkel van Parijs.
 
   Alleen op zoek naar een wijnbar? Lees [Wijnbars in Parijs: van natuurwijn in Belleville tot grote wijnwinkels](/artikelen/wijnbars-parijs).
 intro_en: |-
   Paris is one of the best cities in the world to drink wine, and since the 2000s it has also been the city of natural wine. Almost every neighbourhood has a small bar à vins.
 
-  - **Louvre and Palais-Royal:** [Garde Robe](/en/locations/garde-robe) has been one of the first natural wine bars in Paris since 2006. [Willi's Wine Bar](/en/locations/le-willis-wine-bar) is all about French wine, especially from the Rhône. [Legrand Filles et Fils](/en/locations/legrand-filles-et-fils) is a wine shop with a separate room for Bordeaux. [Les Caves du Louvre](/en/locations/les-caves-du-louvre) are in the 18th-century town house of Trudon, sommelier to Louis XV. Opposite the old stock exchange is the brasserie [Le Vaudeville](/en/locations/le-vaudeville), open since 1918.
-  - **Marais, Belleville and the east:** [Le Barav](/en/locations/le-barav) has been a neighbourhood favourite in the Haut-Marais for more than fifteen years, with 250 wines. [Septime](/en/locations/septime) has plenty of biodynamic and natural wines on its list, and Septime La Cave is around the corner. In Belleville, [Liquiderie](/en/locations/liquiderie-bar) has more than 400 natural wines and a whole wall of taps.
-  - **Pigalle and Montmartre:** [Les Piqueurs](/en/locations/les-piqueurs) picks one winemaker per French appellation. [Duvin](/en/locations/duvin) has a broad list with French bistro classics. [La Cave Pigalle](/en/locations/la-cave-pigalle) is the wine shop of 228 Litres, with more than 2,000 wines. [Café Ventura](/en/locations/cafe-ventura) has a terrace on the Rue des Martyrs.
-  - **Saint-Germain:** by the Odéon there are three [Avant Comptoirs](/en/locations/lavant-comptoir-de-la-terre-et-mer) side by side. You stand at the bar with a glass and small bites.
-  - **Big wine shops:** [Caves Augé](/en/locations/caves-auge) on the Boulevard Haussmann has 3,000 to 4,000 wines. With more than 6,500 wines, [Lavinia](/en/locations/lavinia) is the biggest wine shop in Paris.
+  **Louvre and Palais-Royal:** [Garde Robe](/en/locations/garde-robe) has been one of the first natural wine bars in Paris since 2006. [Willi's Wine Bar](/en/locations/le-willis-wine-bar) is all about French wine, especially from the Rhône. [Legrand Filles et Fils](/en/locations/legrand-filles-et-fils) is a wine shop with a separate room for Bordeaux. [Les Caves du Louvre](/en/locations/les-caves-du-louvre) are in the 18th-century town house of Trudon, sommelier to Louis XV. Opposite the old stock exchange is the brasserie [Le Vaudeville](/en/locations/le-vaudeville), open since 1918.
+
+  **Marais, Belleville and the east:** [Le Barav](/en/locations/le-barav) has been a neighbourhood favourite in the Haut-Marais for more than fifteen years, with 250 wines. [Septime](/en/locations/septime) has plenty of biodynamic and natural wines on its list, and Septime La Cave is around the corner. In Belleville, [Liquiderie](/en/locations/liquiderie-bar) has more than 400 natural wines and a whole wall of taps.
+
+  **Pigalle and Montmartre:** [Les Piqueurs](/en/locations/les-piqueurs) picks one winemaker per French appellation. [Duvin](/en/locations/duvin) has a broad list with French bistro classics. [La Cave Pigalle](/en/locations/la-cave-pigalle) is the wine shop of 228 Litres, with more than 2,000 wines. [Café Ventura](/en/locations/cafe-ventura) has a terrace on the Rue des Martyrs.
+
+  **Saint-Germain:** by the Odéon there are three [Avant Comptoirs](/en/locations/lavant-comptoir-de-la-terre-et-mer) side by side. You stand at the bar with a glass and small bites.
+
+  **Big wine shops:** [Caves Augé](/en/locations/caves-auge) on the Boulevard Haussmann has 3,000 to 4,000 wines. With more than 6,500 wines, [Lavinia](/en/locations/lavinia) is the biggest wine shop in Paris.
 
   Only looking for a wine bar? Read [Wine bars in Paris: from natural wine in Belleville to big wine shops](/en/articles/wine-bars-paris).
 aanrader_1: "cafe-ventura | Klassiek buurtcafé-restaurant aan de Rue des Martyrs in Parijs met een overzichtelijke kaart Franse wijnen per 12, 24 of 50 cl."

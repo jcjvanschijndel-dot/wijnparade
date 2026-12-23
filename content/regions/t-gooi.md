@@ -38,21 +38,29 @@ h1_en: "Wine in Het Gooi: wine bars, wine shops and restaurants"
 intro: |-
   't Gooi heeft voor zo'n kleine streek veel goede wijnadressen. Bussum en Laren hebben elk een paar wijnwinkels met een groot assortiment, en in Blaricum en Baarn zitten wijnbars waar je veel per glas proeft.
 
-  - **Bussum:** [The Winebar](/locations/the-winebar) aan de Kerkstraat (vraag naar het notitieboekje met topwijnen) en [de Buren](/locations/de-buren) in de Kapelstraat, met een vaste toeslag per fles. Voor een fles voor thuis: de [Bussumsche Wijnkooperij](/locations/bussumsche-wijnkooperij), met oudere jaargangen, en [Wijnhandel Eduard Mol](/locations/wijnhandel-eduard-mol), waar altijd iets open staat.
-  - **Laren:** [De Larense Wijnkoperij](/locations/de-larense-wijnkoperij), met meer dan 600 wijnen in een monumentale boerderij, en [Visatelier](/locations/visatelier-laren), visspeciaalzaak, restaurant en wijnbar onder één dak.
-  - **Blaricum:** [Ottovino](/locations/ottovino) schenkt meer dan dertig wijnen per glas, en ook [Wexxs](/locations/wexxs) zit in een boerderij. Uit eten ga je bij [Bistrôt Chapeau](/locations/bistrot-chapeau) of [Rust Wat](/locations/rust-wat-by-sidney-schutte).
-  - **Baarn, Hilversum en Huizen:** [Vineria Nebbiolo](/locations/vineria-nebbiolo) heeft 450 Italiaanse wijnen, [Gastrovino Mijn Hemel](/locations/gastrovino-mijn-hemel) is wijnwinkel en wijncafé, en [Wijngaard Zonnestraal](/locations/wijngaard-zonnestraal) is de enige wijngaard in 't Gooi. In Huizen zit [Siersma Wijnadvies](/locations/siersma-wijnadvies).
-  - **Rond 't Gooi:** [Wijnbar Vijf](/locations/wijnbar-vijf) aan de sluis in Muiden, [Somm](/locations/somm-bistro-a-vin) in Weesp met meer dan 250 wijnen, en twee restaurants met een Michelinster: [De Nederlanden](/locations/de-nederlanden) en ['t Amsterdammertje](/locations/t-amsterdammertje).
+  **Bussum:** [The Winebar](/locations/the-winebar) aan de Kerkstraat (vraag naar het notitieboekje met topwijnen) en [de Buren](/locations/de-buren) in de Kapelstraat, met een vaste toeslag per fles. Voor een fles voor thuis: de [Bussumsche Wijnkooperij](/locations/bussumsche-wijnkooperij), met oudere jaargangen, en [Wijnhandel Eduard Mol](/locations/wijnhandel-eduard-mol), waar altijd iets open staat.
+
+  **Laren:** [De Larense Wijnkoperij](/locations/de-larense-wijnkoperij), met meer dan 600 wijnen in een monumentale boerderij, en [Visatelier](/locations/visatelier-laren), visspeciaalzaak, restaurant en wijnbar onder één dak.
+
+  **Blaricum:** [Ottovino](/locations/ottovino) schenkt meer dan dertig wijnen per glas, en ook [Wexxs](/locations/wexxs) zit in een boerderij. Uit eten ga je bij [Bistrôt Chapeau](/locations/bistrot-chapeau) of [Rust Wat](/locations/rust-wat-by-sidney-schutte).
+
+  **Baarn, Hilversum en Huizen:** [Vineria Nebbiolo](/locations/vineria-nebbiolo) heeft 450 Italiaanse wijnen, [Gastrovino Mijn Hemel](/locations/gastrovino-mijn-hemel) is wijnwinkel en wijncafé, en [Wijngaard Zonnestraal](/locations/wijngaard-zonnestraal) is de enige wijngaard in 't Gooi. In Huizen zit [Siersma Wijnadvies](/locations/siersma-wijnadvies).
+
+  **Rond 't Gooi:** [Wijnbar Vijf](/locations/wijnbar-vijf) aan de sluis in Muiden, [Somm](/locations/somm-bistro-a-vin) in Weesp met meer dan 250 wijnen, en twee restaurants met een Michelinster: [De Nederlanden](/locations/de-nederlanden) en ['t Amsterdammertje](/locations/t-amsterdammertje).
 
   Meer per plaats? Lees [Wijn in 't Gooi: wijnbars en wijnwinkels in Bussum, Laren en Blaricum](/artikelen/wijn-t-gooi).
 intro_en: |-
   For such a small area, Het Gooi has a lot of good wine addresses. Bussum and Laren each have a few wine shops with a big range, and in Blaricum and Baarn there are wine bars where you can taste plenty by the glass.
 
-  - **Bussum:** [The Winebar](/en/locations/the-winebar) on the Kerkstraat (ask for the notebook with top wines) and [de Buren](/en/locations/de-buren) on the Kapelstraat, with a fixed mark-up per bottle. For a bottle to take home: the [Bussumsche Wijnkooperij](/en/locations/bussumsche-wijnkooperij), with older vintages, and [Wijnhandel Eduard Mol](/en/locations/wijnhandel-eduard-mol), where there is always something open.
-  - **Laren:** [De Larense Wijnkoperij](/en/locations/de-larense-wijnkoperij), with more than 600 wines in a listed farmhouse, and [Visatelier](/en/locations/visatelier-laren), fishmonger, restaurant and wine bar under one roof.
-  - **Blaricum:** [Ottovino](/en/locations/ottovino) pours more than thirty wines by the glass, and [Wexxs](/en/locations/wexxs) is also in a farmhouse. To eat out, go to [Bistrôt Chapeau](/en/locations/bistrot-chapeau) or [Rust Wat](/en/locations/rust-wat-by-sidney-schutte).
-  - **Baarn, Hilversum and Huizen:** [Vineria Nebbiolo](/en/locations/vineria-nebbiolo) has 450 Italian wines, [Gastrovino Mijn Hemel](/en/locations/gastrovino-mijn-hemel) is a wine shop and wine café, and [Wijngaard Zonnestraal](/en/locations/wijngaard-zonnestraal) is the only vineyard in Het Gooi. In Huizen you'll find [Siersma Wijnadvies](/en/locations/siersma-wijnadvies).
-  - **Around Het Gooi:** [Wijnbar Vijf](/en/locations/wijnbar-vijf) by the lock in Muiden, [Somm](/en/locations/somm-bistro-a-vin) in Weesp with more than 250 wines, and two Michelin-starred restaurants: [De Nederlanden](/en/locations/de-nederlanden) and ['t Amsterdammertje](/en/locations/t-amsterdammertje).
+  **Bussum:** [The Winebar](/en/locations/the-winebar) on the Kerkstraat (ask for the notebook with top wines) and [de Buren](/en/locations/de-buren) on the Kapelstraat, with a fixed mark-up per bottle. For a bottle to take home: the [Bussumsche Wijnkooperij](/en/locations/bussumsche-wijnkooperij), with older vintages, and [Wijnhandel Eduard Mol](/en/locations/wijnhandel-eduard-mol), where there is always something open.
+
+  **Laren:** [De Larense Wijnkoperij](/en/locations/de-larense-wijnkoperij), with more than 600 wines in a listed farmhouse, and [Visatelier](/en/locations/visatelier-laren), fishmonger, restaurant and wine bar under one roof.
+
+  **Blaricum:** [Ottovino](/en/locations/ottovino) pours more than thirty wines by the glass, and [Wexxs](/en/locations/wexxs) is also in a farmhouse. To eat out, go to [Bistrôt Chapeau](/en/locations/bistrot-chapeau) or [Rust Wat](/en/locations/rust-wat-by-sidney-schutte).
+
+  **Baarn, Hilversum and Huizen:** [Vineria Nebbiolo](/en/locations/vineria-nebbiolo) has 450 Italian wines, [Gastrovino Mijn Hemel](/en/locations/gastrovino-mijn-hemel) is a wine shop and wine café, and [Wijngaard Zonnestraal](/en/locations/wijngaard-zonnestraal) is the only vineyard in Het Gooi. In Huizen you'll find [Siersma Wijnadvies](/en/locations/siersma-wijnadvies).
+
+  **Around Het Gooi:** [Wijnbar Vijf](/en/locations/wijnbar-vijf) by the lock in Muiden, [Somm](/en/locations/somm-bistro-a-vin) in Weesp with more than 250 wines, and two Michelin-starred restaurants: [De Nederlanden](/en/locations/de-nederlanden) and ['t Amsterdammertje](/en/locations/t-amsterdammertje).
 
   More by town? Read [Wine in Het Gooi: wine bars and wine shops in Bussum, Laren and Blaricum](/en/articles/wine-het-gooi).
 aanrader_1: "bussumsche-wijnkooperij | Groot assortiment in Bussum, met oudere jaargangen en topwijnen."

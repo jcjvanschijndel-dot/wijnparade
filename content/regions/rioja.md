@@ -40,13 +40,16 @@ h1_en: "Rioja wine trip: bodegas in Haro, Laguardia and Logroño"
 intro: |-
   La Rioja ligt langs de Ebro en is bekend om de reserva's en gran reserva's van tempranillo. In Logroño ga je 's avonds langs de tapasbars in de Calle Laurel. Het ommuurde Laguardia is een mooie uitvalsbasis in de Rioja Alavesa.
 
-  - **Logroño:**
+  **Logroño:**
+
     - [Marqués de Murrieta](/locations/bodega-marques-de-murrieta) heeft 300 hectare wijngaard, volledig binnen het eigen domein. De stijl is traditioneel, met lange rijping op eikenhout.
     - Bij wijnwinkel [Baco](/locations/baco) proef je met een Wine Flight drie wijnen voordat je kiest wat je koopt.
-  - **Haro en Briones:**
+  **Haro en Briones:**
+
     - [Muga](/locations/muga) is een van de weinige wijnhuizen met een eigen kuiperij. Daar maken ze zelf alle vaten en kuipen.
     - Bij [Miguel Merino](/locations/bodega-miguel-merino) in Briones leidt de familie je zelf rond. Het wijnhuis grenst aan de dorpsmuur.
-  - **Laguardia en Elciego (Rioja Alavesa):**
+  **Laguardia en Elciego (Rioja Alavesa):**
+
     - [Casa Primicia](/locations/bodegas-casa-primicia) is het enige wijnhuis binnen de muren van Laguardia. De kelders werden 900 jaar geleden uitgegraven.
     - Het gebouw van [Ysios](/locations/bodegas-ysios) is ontworpen door Santiago Calatrava en heeft een golvend aluminium dak.
     - [Viña Real](/locations/vina-real) bewaart de vaten in twee tunnels van 125 meter lang, uitgehouwen in de berg.
@@ -54,13 +57,16 @@ intro: |-
 intro_en: |-
   La Rioja lies along the Ebro and is known for its reservas and gran reservas of tempranillo. In Logroño you spend the evening going from one tapas bar to the next on the Calle Laurel. The walled town of Laguardia is a lovely base in the Rioja Alavesa.
 
-  - **Logroño:**
+  **Logroño:**
+
     - [Marqués de Murrieta](/en/locations/bodega-marques-de-murrieta) has 300 hectares of vineyards, all within its own estate. The style is traditional, with long ageing in oak.
     - At the wine shop [Baco](/en/locations/baco), a Wine Flight lets you taste three wines before you decide what to buy.
-  - **Haro and Briones:**
+  **Haro and Briones:**
+
     - [Muga](/en/locations/muga) is one of the few wineries with its own cooperage, where they make all their own barrels and vats.
     - At [Miguel Merino](/en/locations/bodega-miguel-merino) in Briones the family shows you round themselves. The winery backs onto the village wall.
-  - **Laguardia and Elciego (Rioja Alavesa):**
+  **Laguardia and Elciego (Rioja Alavesa):**
+
     - [Casa Primicia](/en/locations/bodegas-casa-primicia) is the only winery inside the walls of Laguardia. Its cellars were dug 900 years ago.
     - The [Ysios](/en/locations/bodegas-ysios) building was designed by Santiago Calatrava and has a wave-shaped aluminium roof.
     - [Viña Real](/en/locations/vina-real) keeps its barrels in two 125-metre tunnels carved into the mountain.
