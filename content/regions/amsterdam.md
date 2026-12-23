@@ -40,23 +40,33 @@ h1_en: "Wine in Amsterdam: wine bars, restaurants and wine shops"
 intro: |-
   Amsterdam heeft tientallen goede wijnbars, wijnwinkels en restaurants met een sterke wijnkaart, en elke buurt heeft een eigen karakter.
 
-  - **De Pijp:** natuurwijn bij [GlouGlou](/locations/glouglou-1), sinds 2015 de eerste naturelwijnbar van Nederland, en koken op open vuur met zo'n 500 wijnen bij [De Badcuyp](/locations/de-badcuyp).
-  - **Grachten en centrum:** grote kelders, van zo'n 400 wijnen bij [Sinck](/locations/sinck) tot de Duitse kaart van [Weinlokal Stern](/locations/weinlokal-stern) en alleen champagne bij [Bar du Champagne](/locations/bar-du-champagne). Flessen koop je bij [Cave Rokin](/locations/cave-rokin), sinds 1987 in de kelder van een 17e-eeuws pand, of bij het [Nederlands Wijn Antiquariaat](/locations/nederlands-wijn-antiquariaat).
-  - **Jordaan:** wijnrestaurants als [Café de Klepel](/locations/cafe-de-klepel) en [Café Parlotte](/locations/cafe-parlotte), en [Café de Twee Prinsen](/locations/cafe-de-twee-prinsen) met veel oranje wijn.
-  - **Oud-West:** de Franse wijnbar [Bar François](/locations/bar-francois) en het hoekcafé [Café Binnenvisser](/locations/cafe-binnenvisser).
-  - **Oost:** natuurwijn bij [Bottleshop](/locations/bottleshop) en [Buurtcafé de Tros](/locations/de-tros), meer dan 700 wijnen bij [4850](/locations/4850), Bib Gourmand bij [Rijsel](/locations/rijsel) en een Michelinster bij [Restaurant De Kas](/locations/restaurant-de-kas).
-  - **Noord:** de stadswijnmakerij [Chateau Amsterdam](/locations/chateau-amsterdam) en [Wijnbar Vindict](/locations/wijnbar-vindict), met ruim 800 flessen die je ook mee naar huis neemt.
+  **De Pijp:** natuurwijn bij [GlouGlou](/locations/glouglou-1), sinds 2015 de eerste naturelwijnbar van Nederland, en koken op open vuur met zo'n 500 wijnen bij [De Badcuyp](/locations/de-badcuyp).
+
+  **Grachten en centrum:** grote kelders, van zo'n 400 wijnen bij [Sinck](/locations/sinck) tot de Duitse kaart van [Weinlokal Stern](/locations/weinlokal-stern) en alleen champagne bij [Bar du Champagne](/locations/bar-du-champagne). Flessen koop je bij [Cave Rokin](/locations/cave-rokin), sinds 1987 in de kelder van een 17e-eeuws pand, of bij het [Nederlands Wijn Antiquariaat](/locations/nederlands-wijn-antiquariaat).
+
+  **Jordaan:** wijnrestaurants als [Café de Klepel](/locations/cafe-de-klepel) en [Café Parlotte](/locations/cafe-parlotte), en [Café de Twee Prinsen](/locations/cafe-de-twee-prinsen) met veel oranje wijn.
+
+  **Oud-West:** de Franse wijnbar [Bar François](/locations/bar-francois) en het hoekcafé [Café Binnenvisser](/locations/cafe-binnenvisser).
+
+  **Oost:** natuurwijn bij [Bottleshop](/locations/bottleshop) en [Buurtcafé de Tros](/locations/de-tros), meer dan 700 wijnen bij [4850](/locations/4850), Bib Gourmand bij [Rijsel](/locations/rijsel) en een Michelinster bij [Restaurant De Kas](/locations/restaurant-de-kas).
+
+  **Noord:** de stadswijnmakerij [Chateau Amsterdam](/locations/chateau-amsterdam) en [Wijnbar Vindict](/locations/wijnbar-vindict), met ruim 800 flessen die je ook mee naar huis neemt.
 
   Alleen op zoek naar een wijnbar? Lees [De wijnbars van Amsterdam, per wijk](/artikelen/wijnbars-amsterdam).
 intro_en: |-
   Amsterdam has dozens of good wine bars, wine shops and restaurants with a strong wine list, and every neighbourhood has its own character.
 
-  - **De Pijp:** natural wine at [GlouGlou](/en/locations/glouglou-1), the first natural wine bar in the Netherlands since 2015, and open-fire cooking with around 500 wines at [De Badcuyp](/en/locations/de-badcuyp).
-  - **Canals and centre:** big cellars, from around 400 wines at [Sinck](/en/locations/sinck) to the German list of [Weinlokal Stern](/en/locations/weinlokal-stern) and Champagne only at [Bar du Champagne](/en/locations/bar-du-champagne). Buy bottles at [Cave Rokin](/en/locations/cave-rokin), in the cellar of a 17th-century building since 1987, or at the [Nederlands Wijn Antiquariaat](/en/locations/nederlands-wijn-antiquariaat).
-  - **Jordaan:** wine restaurants such as [Café de Klepel](/en/locations/cafe-de-klepel) and [Café Parlotte](/en/locations/cafe-parlotte), and [Café de Twee Prinsen](/en/locations/cafe-de-twee-prinsen) with plenty of orange wine.
-  - **Oud-West:** the French wine bar [Bar François](/en/locations/bar-francois) and the corner café [Café Binnenvisser](/en/locations/cafe-binnenvisser).
-  - **Oost:** natural wine at [Bottleshop](/en/locations/bottleshop) and [Buurtcafé de Tros](/en/locations/de-tros), more than 700 wines at [4850](/en/locations/4850), a Bib Gourmand at [Rijsel](/en/locations/rijsel) and a Michelin star at [Restaurant De Kas](/en/locations/restaurant-de-kas).
-  - **Noord:** the urban winery [Chateau Amsterdam](/en/locations/chateau-amsterdam) and [Wijnbar Vindict](/en/locations/wijnbar-vindict), with more than 800 bottles you can also take home.
+  **De Pijp:** natural wine at [GlouGlou](/en/locations/glouglou-1), the first natural wine bar in the Netherlands since 2015, and open-fire cooking with around 500 wines at [De Badcuyp](/en/locations/de-badcuyp).
+
+  **Canals and centre:** big cellars, from around 400 wines at [Sinck](/en/locations/sinck) to the German list of [Weinlokal Stern](/en/locations/weinlokal-stern) and Champagne only at [Bar du Champagne](/en/locations/bar-du-champagne). Buy bottles at [Cave Rokin](/en/locations/cave-rokin), in the cellar of a 17th-century building since 1987, or at the [Nederlands Wijn Antiquariaat](/en/locations/nederlands-wijn-antiquariaat).
+
+  **Jordaan:** wine restaurants such as [Café de Klepel](/en/locations/cafe-de-klepel) and [Café Parlotte](/en/locations/cafe-parlotte), and [Café de Twee Prinsen](/en/locations/cafe-de-twee-prinsen) with plenty of orange wine.
+
+  **Oud-West:** the French wine bar [Bar François](/en/locations/bar-francois) and the corner café [Café Binnenvisser](/en/locations/cafe-binnenvisser).
+
+  **Oost:** natural wine at [Bottleshop](/en/locations/bottleshop) and [Buurtcafé de Tros](/en/locations/de-tros), more than 700 wines at [4850](/en/locations/4850), a Bib Gourmand at [Rijsel](/en/locations/rijsel) and a Michelin star at [Restaurant De Kas](/en/locations/restaurant-de-kas).
+
+  **Noord:** the urban winery [Chateau Amsterdam](/en/locations/chateau-amsterdam) and [Wijnbar Vindict](/en/locations/wijnbar-vindict), with more than 800 bottles you can also take home.
 
   Only looking for a wine bar? Read [The wine bars of Amsterdam, by neighbourhood](/en/articles/wine-bars-amsterdam).
 aanrader_1: "oocker | Gezellige wijnbar aan het Frederiksplein, met veel originele wijnen per glas."

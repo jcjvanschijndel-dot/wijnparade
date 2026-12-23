@@ -44,19 +44,25 @@ h1_en: "Wine in Antwerp: wine bars and wine restaurants"
 intro: |-
   Antwerpen is goed te voet te doen. De wijnadressen liggen vooral in drie buurten: de binnenstad rond de Meir, het Zuid en het Eilandje bij de haven.
 
-  - **De binnenstad:** [Het Archief](/locations/het-archief) in het oude Provinciaal Archief uit 1851 heeft altijd meer dan 25 wijnen per glas open. [Luddites](/locations/luddites-books-wine) is een boekwinkel met een wijnbar erboven. Bij [Amber Bottle Shop](/locations/amber-bottle-shop) kies je uit meer dan 400 natuurwijnen. [Belgian Wines](/locations/belgian-wines) schenkt alleen Belgische wijn. Om te eten ga je naar [Invincible](/locations/invincible), met veel wijn per glas aan een lange toog.
-  - **Het Zuid:** natuurwijn bij [Spiridon](/locations/spiridon), van de makers van Fiskebar. Bij [Ta-nnin](/locations/ta-nnin) staan zo'n 25 wijnen per glas open, ook uit Midden- en Oost-Europa.
-  - **Het Eilandje:** [Marcel](/locations/restaurant-marcel) zit in een voormalige zeemanskerk naast het MAS en heeft zo'n 800 wijnen. [Pazzo](/locations/pazzo) heeft een wijnbar met meer dan 170 wijnen. [Bistrot L'îlot](/locations/bistrot-lilot) kiest vooral voor Franse wijn. Bovenin het MAS ligt [Zilte](/locations/zilte), met drie Michelinsterren.
-  - **Buiten het centrum:** [The Butcher's Son](/locations/the-butchers-son) heeft een Michelinster en zo'n 400 wijnen, in de stadsbrouwerij van De Koninck. In Edegem zit [Stable](/locations/stable), in de oude stallen van een kasteel.
+  **De binnenstad:** [Het Archief](/locations/het-archief) in het oude Provinciaal Archief uit 1851 heeft altijd meer dan 25 wijnen per glas open. [Luddites](/locations/luddites-books-wine) is een boekwinkel met een wijnbar erboven. Bij [Amber Bottle Shop](/locations/amber-bottle-shop) kies je uit meer dan 400 natuurwijnen. [Belgian Wines](/locations/belgian-wines) schenkt alleen Belgische wijn. Om te eten ga je naar [Invincible](/locations/invincible), met veel wijn per glas aan een lange toog.
+
+  **Het Zuid:** natuurwijn bij [Spiridon](/locations/spiridon), van de makers van Fiskebar. Bij [Ta-nnin](/locations/ta-nnin) staan zo'n 25 wijnen per glas open, ook uit Midden- en Oost-Europa.
+
+  **Het Eilandje:** [Marcel](/locations/restaurant-marcel) zit in een voormalige zeemanskerk naast het MAS en heeft zo'n 800 wijnen. [Pazzo](/locations/pazzo) heeft een wijnbar met meer dan 170 wijnen. [Bistrot L'îlot](/locations/bistrot-lilot) kiest vooral voor Franse wijn. Bovenin het MAS ligt [Zilte](/locations/zilte), met drie Michelinsterren.
+
+  **Buiten het centrum:** [The Butcher's Son](/locations/the-butchers-son) heeft een Michelinster en zo'n 400 wijnen, in de stadsbrouwerij van De Koninck. In Edegem zit [Stable](/locations/stable), in de oude stallen van een kasteel.
 
   Meer per wijk? Lees [Wijn in Antwerpen: wijnbars en wijnrestaurants per wijk](/artikelen/wijn-antwerpen).
 intro_en: |-
   Antwerp is easy to explore on foot. Its wine addresses are mainly in three areas: the city centre around the Meir, the Zuid and the Eilandje by the harbour.
 
-  - **City centre:** [Het Archief](/en/locations/het-archief), in the old Provincial Archive from 1851, always has more than 25 wines open by the glass. [Luddites](/en/locations/luddites-books-wine) is a bookshop with a wine bar upstairs. At [Amber Bottle Shop](/en/locations/amber-bottle-shop) you choose from more than 400 natural wines. [Belgian Wines](/en/locations/belgian-wines) pours Belgian wine only. To eat, go to [Invincible](/en/locations/invincible), with lots of wine by the glass at a long counter.
-  - **The Zuid:** natural wine at [Spiridon](/en/locations/spiridon), from the makers of Fiskebar. At [Ta-nnin](/en/locations/ta-nnin) around 25 wines are open by the glass, including some from Central and Eastern Europe.
-  - **The Eilandje:** [Marcel](/en/locations/restaurant-marcel) is in a former seamen's church next to the MAS and has around 800 wines. [Pazzo](/en/locations/pazzo) has a wine bar with more than 170 wines. [Bistrot L'îlot](/en/locations/bistrot-lilot) focuses mostly on French wine. At the top of the MAS is [Zilte](/en/locations/zilte), with three Michelin stars.
-  - **Outside the centre:** [The Butcher's Son](/en/locations/the-butchers-son) has a Michelin star and around 400 wines, in the De Koninck city brewery. In Edegem you'll find [Stable](/en/locations/stable), in the old stables of a castle.
+  **City centre:** [Het Archief](/en/locations/het-archief), in the old Provincial Archive from 1851, always has more than 25 wines open by the glass. [Luddites](/en/locations/luddites-books-wine) is a bookshop with a wine bar upstairs. At [Amber Bottle Shop](/en/locations/amber-bottle-shop) you choose from more than 400 natural wines. [Belgian Wines](/en/locations/belgian-wines) pours Belgian wine only. To eat, go to [Invincible](/en/locations/invincible), with lots of wine by the glass at a long counter.
+
+  **The Zuid:** natural wine at [Spiridon](/en/locations/spiridon), from the makers of Fiskebar. At [Ta-nnin](/en/locations/ta-nnin) around 25 wines are open by the glass, including some from Central and Eastern Europe.
+
+  **The Eilandje:** [Marcel](/en/locations/restaurant-marcel) is in a former seamen's church next to the MAS and has around 800 wines. [Pazzo](/en/locations/pazzo) has a wine bar with more than 170 wines. [Bistrot L'îlot](/en/locations/bistrot-lilot) focuses mostly on French wine. At the top of the MAS is [Zilte](/en/locations/zilte), with three Michelin stars.
+
+  **Outside the centre:** [The Butcher's Son](/en/locations/the-butchers-son) has a Michelin star and around 400 wines, in the De Koninck city brewery. In Edegem you'll find [Stable](/en/locations/stable), in the old stables of a castle.
 
   More by neighbourhood? Read [Wine in Antwerp: wine bars and wine restaurants by neighbourhood](/en/articles/wine-antwerp).
 aanrader_1: "nage | Restaurant in een voormalig pakhuis in de Antwerpse Seefhoek waar chef Koen Lenaerts eigentijdse, precieze Franse gerechten maakt, met Niki Van Sant als gastvrouw en sommelier."

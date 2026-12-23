@@ -38,7 +38,8 @@ h1_en: "Wine tasting in Provence: wineries from Bandol to the Luberon"
 intro: |-
   De Provence is wereldwijd bekend om de rosé, maar maakt ook de krachtige rode wijnen van Bandol, de frisse witte wijnen van Cassis en wijnen uit de Luberon. Combineer wijnbezoeken met de baaien van de Côte d'Azur en de markten van Aix-en-Provence.
 
-  - **Bandol en Cassis:**
+  **Bandol en Cassis:**
+
     - [Domaine de la Bégude](/locations/domaine-de-la-begude) ligt op 410 meter, het hoogste punt van de Bandol-appellation, als een balkon boven zee.
     - [Domaine Bunan](/locations/domaine-bunan) heeft drie terroirs bij La Cadière-d'Azur.
     - [Terrebrune](/locations/terrebrune) heeft een restaurant op het domein.
@@ -46,29 +47,35 @@ intro: |-
     - In de baai van Renécros schenkt [La Chipote](/locations/la-chipote) de wijn van Château Salettes, met uitzicht op zee.
     - In Cassis loop je zonder afspraak binnen bij [Domaine du Paternel](/locations/domaine-du-paternel).
     - Eten in Cassis doe je bij [Villa Madie](/locations/villa-madie), aan de voet van Cap Canaille, of bij [La Bonne Mère](/locations/la-bonne-mere), met pizza en een glas witte Cassis.
-  - **Saint-Tropez en het Massif des Maures:**
+  **Saint-Tropez en het Massif des Maures:**
+
     - Bij Gassin liggen [Bertaud Belieu](/locations/domaine-bertaud-belieu), waar 80% van de productie rosé is, en [Domaine du Bourrian](/locations/domaine-du-bourrian), uit 1871, met een zaal vol oude eikenhouten foeders.
     - [Château Vaudois](/locations/chateau-vaudois) kijkt uit over de Middellandse Zee.
     - Bij [Domaine de la Sanglière](/locations/domaine-de-la-sangliere) maak je een "safari" door de wijngaarden aan zee.
     - [Château de Cabran](/locations/chateau-de-cabran) is al sinds 1820 van dezelfde familie.
-  - **Midden-Var:**
+  **Midden-Var:**
+
     - [Château de Saint Martin](/locations/chateau-de-saint-martin) is een cru classé met middeleeuwse kelders.
     - [La Commanderie de Peyrassol](/locations/la-commanderie-de-peyrassol) combineert wijn met een beeldenpark.
-  - **Aix-en-Provence:**
+  **Aix-en-Provence:**
+
     - Op tien minuten van het centrum ligt [Château de la Gaude](/locations/chateau-de-la-gaude), een bastide uit de achttiende eeuw met uitzicht op de Sainte-Victoire.
-  - **Luberon:**
+  **Luberon:**
+
     - Bij [Domaine de la Citadelle](/locations/domaine-de-la-citadelle) in Ménerbes is een museum met meer dan 1.200 kurkentrekkers.
     - [Mas des Infirmières](/locations/mas-des-infirmieres) van Ridley Scott toont decors uit zijn films.
     - Bij [Domaine des Peyre](/locations/domaine-des-peyre) is de proefkelder het hele jaar open.
     - [Château de Sannes](/locations/chateau-de-sannes) is een kasteel uit de zeventiende eeuw met biologische wijngaarden.
-  - **Côte d'Azur:**
+  **Côte d'Azur:**
+
     - In Cannes zitten wijnbars [Quille](/locations/quille) en [Gencel](/locations/cave-et-bar-a-vins-gencel), en [UVA](/locations/uva) met meer dan 200 wijnen.
     - Van april tot oktober vaar je naar de monniken van de [Abdij van Lérins](/locations/lerins-abdij) voor een proeverij.
     - In het achterland van Nice ligt [La Cave de Tourrettes](/locations/la-cave-de-tourrettes), en in Antibes eet je onder een vijgenboom bij [Le Figuier de Saint-Esprit](/locations/le-figuier-de-saint-esprit).
 intro_en: |-
   Provence is famous worldwide for its rosé, but it also makes the powerful reds of Bandol, the fresh whites of Cassis and wines from the Luberon. Combine winery visits with the bays of the Côte d'Azur and the markets of Aix-en-Provence.
 
-  - **Bandol and Cassis:**
+  **Bandol and Cassis:**
+
     - [Domaine de la Bégude](/en/locations/domaine-de-la-begude) sits at 410 metres, the highest point of the Bandol appellation, like a balcony above the sea.
     - [Domaine Bunan](/en/locations/domaine-bunan) has three terroirs near La Cadière-d'Azur.
     - [Terrebrune](/en/locations/terrebrune) has a restaurant on the estate.
@@ -76,22 +83,27 @@ intro_en: |-
     - In the bay of Renécros, [La Chipote](/en/locations/la-chipote) pours the wine of Château Salettes, with a sea view.
     - In Cassis you can walk in without an appointment at [Domaine du Paternel](/en/locations/domaine-du-paternel).
     - To eat in Cassis, go to [Villa Madie](/en/locations/villa-madie), at the foot of Cap Canaille, or to [La Bonne Mère](/en/locations/la-bonne-mere) for pizza with a glass of white Cassis.
-  - **Saint-Tropez and the Massif des Maures:**
+  **Saint-Tropez and the Massif des Maures:**
+
     - Near Gassin are [Bertaud Belieu](/en/locations/domaine-bertaud-belieu), where 80% of production is rosé, and [Domaine du Bourrian](/en/locations/domaine-du-bourrian), from 1871, with a hall full of old oak foudres.
     - [Château Vaudois](/en/locations/chateau-vaudois) looks out over the Mediterranean.
     - At [Domaine de la Sanglière](/en/locations/domaine-de-la-sangliere) you go on a "safari" through vineyards by the sea.
     - [Château de Cabran](/en/locations/chateau-de-cabran) has been in the same family since 1820.
-  - **Central Var:**
+  **Central Var:**
+
     - [Château de Saint Martin](/en/locations/chateau-de-saint-martin) is a cru classé with medieval cellars.
     - [La Commanderie de Peyrassol](/en/locations/la-commanderie-de-peyrassol) combines wine with a sculpture park.
-  - **Aix-en-Provence:**
+  **Aix-en-Provence:**
+
     - Ten minutes from the centre is [Château de la Gaude](/en/locations/chateau-de-la-gaude), an 18th-century bastide with views of the Sainte-Victoire.
-  - **Luberon:**
+  **Luberon:**
+
     - At [Domaine de la Citadelle](/en/locations/domaine-de-la-citadelle) in Ménerbes there is a museum of more than 1,200 corkscrews.
     - Ridley Scott's [Mas des Infirmières](/en/locations/mas-des-infirmieres) displays sets from his films.
     - At [Domaine des Peyre](/en/locations/domaine-des-peyre) the tasting cellar is open all year.
     - [Château de Sannes](/en/locations/chateau-de-sannes) is a 17th-century castle with organic vineyards.
-  - **Côte d'Azur:**
+  **Côte d'Azur:**
+
     - Cannes has the wine bars [Quille](/en/locations/quille) and [Gencel](/en/locations/cave-et-bar-a-vins-gencel), and [UVA](/en/locations/uva) with more than 200 wines.
     - From April to October you can take a boat to the monks of [Lérins Abbey](/en/locations/lerins-abdij) for a tasting.
     - In the hills behind Nice is [La Cave de Tourrettes](/en/locations/la-cave-de-tourrettes), and in Antibes you eat under a fig tree at [Le Figuier de Saint-Esprit](/en/locations/le-figuier-de-saint-esprit).

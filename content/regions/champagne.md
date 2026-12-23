@@ -39,61 +39,71 @@ h1_en: "Champagne wine trip: visiting the great houses and growers"
 intro: |-
   De Champagnestreek rond Reims en Épernay is het enige gebied waar echte champagne wordt gemaakt. Je kunt er de grote huizen bezoeken, met hun kelders diep in het krijt, maar ook kleine growers die champagne maken van hun eigen druiven.
 
-  - **Reims:**
-    - **Kelders van de grote huizen.** Onder de stad liggen de krijtgroeven van [Ruinart](/locations/champagne-ruinart) (1729), [Veuve Clicquot](/locations/champagne-veuve-clicquot), [Taittinger](/locations/champagne-taittinger) en [Pommery](/locations/champagne-pommery). Ze staan op de Werelderfgoedlijst. Bij Taittinger loop je onder de resten van een abdij uit de dertiende eeuw.
-    - **Meer huizen.** Ook [Mumm](/locations/champagne-mumm), [Charles de Cazanove](/locations/champagne-charles-de-cazanove), [G.H. Martel](/locations/champagne-gh-martel), [Jacquart](/locations/champagne-jacquart) en [Pol Couronne](/locations/champagne-pol-couronne) ontvangen bezoekers.
-    - **Café Clicquot.** Op het terrein van Veuve Clicquot zit [Café Clicquot](/locations/cafe-clicquot), het enige permanente ter wereld.
-    - **Champagnebars.** Je vindt ze in het centrum: [Le Coq Rouge](/locations/le-coq-rouge), [Le Wine Bar by Le Vintage](/locations/le-wine-bar-by-le-vintage), [La Vertu](/locations/la-vertu), [Le Clos](/locations/le-clos), [Cave du 13OR](/locations/cave-du-13or) en [Les Caves du Forum](/locations/les-caves-du-forum), in kelders uit de zestiende eeuw.
-    - **Eten.** Dat kan bij [La Grande Georgette](/locations/la-grande-georgette), in de oude brandweerkazerne tegenover de kathedraal, of bij [Le Foch](/locations/le-foch).
-  - **Épernay:**
-    - **Avenue de Champagne.** Aan de laan liggen [Moët & Chandon](/locations/champagne-moet-chandon), met de grootste kelders van de streek, en [Mercier](/locations/champagne-mercier), met achttien kilometer gangen en een reuzenvat uit 1889. Ook [De Venoge](/locations/champagne-de-venoge), [Boizel](/locations/champagne-boizel), [Château Comtesse Lafond](/locations/chateau-comtesse-lafond) en [Leclerc Briant](/locations/champagne-leclerc-briant) zitten er.
-    - **Gosset.** [Gosset](/locations/champagne-gosset), met wortels tot 1584, heeft een park en een champagnebar in de wintertuin.
-    - **Champagnebars.** Proeven kan bij [#Brut](/locations/brut), [L'Atypique](/locations/latypique), [Le 520](/locations/520) en [Pierre Mignon](/locations/champagne-pierre-mignon).
-    - **Eten.** Ga naar [La Cave à Champagne](/locations/la-cave-a-champagne), [L'Oben](/locations/loben) of [Sacré Bistro](/locations/sacre-bistro).
-  - **Coteaux Sud d'Épernay:**
-    - Even buiten de stad liggen [Vincent d'Astrée](/locations/champagne-vincent-dastree), [Cuillier](/locations/champagne-cuillier) en [Pernet-Lebrun](/locations/pernet-lebrun).
-    - Bij [Julien Chopin](/locations/julien-chopin) is zelfs een escaperoom in de kelder.
-  - **Montagne de Reims:**
-    - **Aÿ.** In de grand cru zitten [Gatinois](/locations/gatinois), [Richard-Fliniaux](/locations/champagne-richard-fliniaux) en [Henri Giraud](/locations/champagne-henri-giraud), met eiken uit het Argonnewoud. Bij [Pressoria](/locations/pressoria) ontdek je in tien zalen hoe champagne ontstaat. In Bisseuil ligt [Bauchet](/locations/champagne-bauchet).
-    - **Mailly-Champagne.** Hier liggen [Christian Muller](/locations/champagne-christian-muller) en de coöperatie [Mailly Grand Cru](/locations/champagne-mailly-grand-cru).
-    - **Andere dorpen.** [Egly-Ouriet](/locations/champagne-egly-ouriet) zit in Ambonnay, [Gardet](/locations/champagne-gardet) in Chigny-les-Roses, [Michel Fagot](/locations/champagne-michel-fagot) in Rilly-la-Montagne, [Leblanc-Collard](/locations/champagne-leblanc-collard) in Tauxières-Mutry en [Roger Coulon](/locations/roger-coulon) in Vrigny.
-    - **Eten en slapen tussen de wijngaarden.** Dat kan bij [Château de Sacy](/locations/chateau-de-sacy) of bij [Le Bellevue](/locations/le-bellevue) in Champillon.
-  - **Côte des Blancs:**
-    - [Diebolt-Vallois](/locations/diebolt-vallois) in Cramant en [Cyrill Banchet](/locations/cyrill-banchet) in Chouilly maken blanc de blancs.
-    - In Avize zitten [De Saint-Gall](/locations/de-saint-gall) en [Le Recommandé](/locations/le-recommande), met meer dan 400 champagnes van kleine growers.
-  - **Vallée de la Marne:**
-    - In Hautvillers, het dorp van Dom Pérignon, liggen [G. Tribaut](/locations/g-tribaut) en [Le Beau Lieu](/locations/le-beau-lieu).
-    - Verder langs de Marne: [Philippe Martin](/locations/champagne-philippe-martin) in Cumières, [Du Rédempteur](/locations/champagne-du-redempteur) in Venteuil, [Bochet-Lemoine](/locations/champagne-bochet-lemoine) in Cormoyeux, [Le Bateau Lavoir](/locations/le-bateau-lavoir) in Damery, [Charlier et fils](/locations/champagne-charlier-et-fils) in Châtillon-sur-Marne en [Le Gallais](/locations/champagne-le-gallais) in Boursault.
+  **Reims:**
+  **Kelders van de grote huizen.** Onder de stad liggen de krijtgroeven van [Ruinart](/locations/champagne-ruinart) (1729), [Veuve Clicquot](/locations/champagne-veuve-clicquot), [Taittinger](/locations/champagne-taittinger) en [Pommery](/locations/champagne-pommery). Ze staan op de Werelderfgoedlijst. Bij Taittinger loop je onder de resten van een abdij uit de dertiende eeuw.
+  **Meer huizen.** Ook [Mumm](/locations/champagne-mumm), [Charles de Cazanove](/locations/champagne-charles-de-cazanove), [G.H. Martel](/locations/champagne-gh-martel), [Jacquart](/locations/champagne-jacquart) en [Pol Couronne](/locations/champagne-pol-couronne) ontvangen bezoekers.
+  **Café Clicquot.** Op het terrein van Veuve Clicquot zit [Café Clicquot](/locations/cafe-clicquot), het enige permanente ter wereld.
+  **Champagnebars.** Je vindt ze in het centrum: [Le Coq Rouge](/locations/le-coq-rouge), [Le Wine Bar by Le Vintage](/locations/le-wine-bar-by-le-vintage), [La Vertu](/locations/la-vertu), [Le Clos](/locations/le-clos), [Cave du 13OR](/locations/cave-du-13or) en [Les Caves du Forum](/locations/les-caves-du-forum), in kelders uit de zestiende eeuw.
+  **Eten.** Dat kan bij [La Grande Georgette](/locations/la-grande-georgette), in de oude brandweerkazerne tegenover de kathedraal, of bij [Le Foch](/locations/le-foch).
+
+  **Épernay:**
+  **Avenue de Champagne.** Aan de laan liggen [Moët & Chandon](/locations/champagne-moet-chandon), met de grootste kelders van de streek, en [Mercier](/locations/champagne-mercier), met achttien kilometer gangen en een reuzenvat uit 1889. Ook [De Venoge](/locations/champagne-de-venoge), [Boizel](/locations/champagne-boizel), [Château Comtesse Lafond](/locations/chateau-comtesse-lafond) en [Leclerc Briant](/locations/champagne-leclerc-briant) zitten er.
+  **Gosset.** [Gosset](/locations/champagne-gosset), met wortels tot 1584, heeft een park en een champagnebar in de wintertuin.
+  **Champagnebars.** Proeven kan bij [#Brut](/locations/brut), [L'Atypique](/locations/latypique), [Le 520](/locations/520) en [Pierre Mignon](/locations/champagne-pierre-mignon).
+  **Eten.** Ga naar [La Cave à Champagne](/locations/la-cave-a-champagne), [L'Oben](/locations/loben) of [Sacré Bistro](/locations/sacre-bistro).
+
+  **Coteaux Sud d'Épernay:**
+  Even buiten de stad liggen [Vincent d'Astrée](/locations/champagne-vincent-dastree), [Cuillier](/locations/champagne-cuillier) en [Pernet-Lebrun](/locations/pernet-lebrun).
+  Bij [Julien Chopin](/locations/julien-chopin) is zelfs een escaperoom in de kelder.
+
+  **Montagne de Reims:**
+  **Aÿ.** In de grand cru zitten [Gatinois](/locations/gatinois), [Richard-Fliniaux](/locations/champagne-richard-fliniaux) en [Henri Giraud](/locations/champagne-henri-giraud), met eiken uit het Argonnewoud. Bij [Pressoria](/locations/pressoria) ontdek je in tien zalen hoe champagne ontstaat. In Bisseuil ligt [Bauchet](/locations/champagne-bauchet).
+  **Mailly-Champagne.** Hier liggen [Christian Muller](/locations/champagne-christian-muller) en de coöperatie [Mailly Grand Cru](/locations/champagne-mailly-grand-cru).
+  **Andere dorpen.** [Egly-Ouriet](/locations/champagne-egly-ouriet) zit in Ambonnay, [Gardet](/locations/champagne-gardet) in Chigny-les-Roses, [Michel Fagot](/locations/champagne-michel-fagot) in Rilly-la-Montagne, [Leblanc-Collard](/locations/champagne-leblanc-collard) in Tauxières-Mutry en [Roger Coulon](/locations/roger-coulon) in Vrigny.
+  **Eten en slapen tussen de wijngaarden.** Dat kan bij [Château de Sacy](/locations/chateau-de-sacy) of bij [Le Bellevue](/locations/le-bellevue) in Champillon.
+
+  **Côte des Blancs:**
+  [Diebolt-Vallois](/locations/diebolt-vallois) in Cramant en [Cyrill Banchet](/locations/cyrill-banchet) in Chouilly maken blanc de blancs.
+  In Avize zitten [De Saint-Gall](/locations/de-saint-gall) en [Le Recommandé](/locations/le-recommande), met meer dan 400 champagnes van kleine growers.
+
+  **Vallée de la Marne:**
+  In Hautvillers, het dorp van Dom Pérignon, liggen [G. Tribaut](/locations/g-tribaut) en [Le Beau Lieu](/locations/le-beau-lieu).
+  Verder langs de Marne: [Philippe Martin](/locations/champagne-philippe-martin) in Cumières, [Du Rédempteur](/locations/champagne-du-redempteur) in Venteuil, [Bochet-Lemoine](/locations/champagne-bochet-lemoine) in Cormoyeux, [Le Bateau Lavoir](/locations/le-bateau-lavoir) in Damery, [Charlier et fils](/locations/champagne-charlier-et-fils) in Châtillon-sur-Marne en [Le Gallais](/locations/champagne-le-gallais) in Boursault.
 
   Wil je vooral kleine growers en champagnebars? Lees [Champagne bezoeken: kleine wijnhuizen en champagnebars](/artikelen/champagne-bezoeken).
 intro_en: |-
   The Champagne region around Reims and Épernay is the only place where true champagne is made. You can visit the great houses, with their cellars deep in the chalk, but also small growers who make champagne from their own grapes.
 
-  - **Reims:**
-    - **Cellars of the great houses.** Beneath the city lie the chalk pits of [Ruinart](/en/locations/champagne-ruinart) (1729), [Veuve Clicquot](/en/locations/champagne-veuve-clicquot), [Taittinger](/en/locations/champagne-taittinger) and [Pommery](/en/locations/champagne-pommery). They are a UNESCO World Heritage site. At Taittinger you walk beneath the remains of a 13th-century abbey.
-    - **More houses.** [Mumm](/en/locations/champagne-mumm), [Charles de Cazanove](/en/locations/champagne-charles-de-cazanove), [G.H. Martel](/en/locations/champagne-gh-martel), [Jacquart](/en/locations/champagne-jacquart) and [Pol Couronne](/en/locations/champagne-pol-couronne) also welcome visitors.
-    - **Café Clicquot.** On the Veuve Clicquot estate is [Café Clicquot](/en/locations/cafe-clicquot), the only permanent one in the world.
-    - **Champagne bars.** You'll find them in the centre: [Le Coq Rouge](/en/locations/le-coq-rouge), [Le Wine Bar by Le Vintage](/en/locations/le-wine-bar-by-le-vintage), [La Vertu](/en/locations/la-vertu), [Le Clos](/en/locations/le-clos), [Cave du 13OR](/en/locations/cave-du-13or) and [Les Caves du Forum](/en/locations/les-caves-du-forum), in 16th-century cellars.
-    - **Eating.** Go to [La Grande Georgette](/en/locations/la-grande-georgette), in the old fire station opposite the cathedral, or to [Le Foch](/en/locations/le-foch).
-  - **Épernay:**
-    - **Avenue de Champagne.** On the avenue are [Moët & Chandon](/en/locations/champagne-moet-chandon), with the largest cellars in the region, and [Mercier](/en/locations/champagne-mercier), with eighteen kilometres of tunnels and a giant cask from 1889. [De Venoge](/en/locations/champagne-de-venoge), [Boizel](/en/locations/champagne-boizel), [Château Comtesse Lafond](/en/locations/chateau-comtesse-lafond) and [Leclerc Briant](/en/locations/champagne-leclerc-briant) are there too.
-    - **Gosset.** [Gosset](/en/locations/champagne-gosset), with roots going back to 1584, has a park and a champagne bar in its winter garden.
-    - **Champagne bars.** Taste at [#Brut](/en/locations/brut), [L'Atypique](/en/locations/latypique), [Le 520](/en/locations/520) and [Pierre Mignon](/en/locations/champagne-pierre-mignon).
-    - **Eating.** Go to [La Cave à Champagne](/en/locations/la-cave-a-champagne), [L'Oben](/en/locations/loben) or [Sacré Bistro](/en/locations/sacre-bistro).
-  - **Coteaux Sud d'Épernay:**
-    - Just outside town are [Vincent d'Astrée](/en/locations/champagne-vincent-dastree), [Cuillier](/en/locations/champagne-cuillier) and [Pernet-Lebrun](/en/locations/pernet-lebrun).
-    - [Julien Chopin](/en/locations/julien-chopin) even has an escape room in the cellar.
-  - **Montagne de Reims:**
-    - **Aÿ.** In the grand cru are [Gatinois](/en/locations/gatinois), [Richard-Fliniaux](/en/locations/champagne-richard-fliniaux) and [Henri Giraud](/en/locations/champagne-henri-giraud), with oak from the Argonne forest. At [Pressoria](/en/locations/pressoria) ten rooms show how champagne is made. In Bisseuil is [Bauchet](/en/locations/champagne-bauchet).
-    - **Mailly-Champagne.** Here are [Christian Muller](/en/locations/champagne-christian-muller) and the cooperative [Mailly Grand Cru](/en/locations/champagne-mailly-grand-cru).
-    - **Other villages.** [Egly-Ouriet](/en/locations/champagne-egly-ouriet) is in Ambonnay, [Gardet](/en/locations/champagne-gardet) in Chigny-les-Roses, [Michel Fagot](/en/locations/champagne-michel-fagot) in Rilly-la-Montagne, [Leblanc-Collard](/en/locations/champagne-leblanc-collard) in Tauxières-Mutry and [Roger Coulon](/en/locations/roger-coulon) in Vrigny.
-    - **Eat and stay among the vines.** Try [Château de Sacy](/en/locations/chateau-de-sacy) or [Le Bellevue](/en/locations/le-bellevue) in Champillon.
-  - **Côte des Blancs:**
-    - [Diebolt-Vallois](/en/locations/diebolt-vallois) in Cramant and [Cyrill Banchet](/en/locations/cyrill-banchet) in Chouilly make blanc de blancs.
-    - In Avize are [De Saint-Gall](/en/locations/de-saint-gall) and [Le Recommandé](/en/locations/le-recommande), with more than 400 champagnes from small growers.
-  - **Vallée de la Marne:**
-    - In Hautvillers, the village of Dom Pérignon, are [G. Tribaut](/en/locations/g-tribaut) and [Le Beau Lieu](/en/locations/le-beau-lieu).
-    - Further along the Marne: [Philippe Martin](/en/locations/champagne-philippe-martin) in Cumières, [Du Rédempteur](/en/locations/champagne-du-redempteur) in Venteuil, [Bochet-Lemoine](/en/locations/champagne-bochet-lemoine) in Cormoyeux, [Le Bateau Lavoir](/en/locations/le-bateau-lavoir) in Damery, [Charlier et fils](/en/locations/champagne-charlier-et-fils) in Châtillon-sur-Marne and [Le Gallais](/en/locations/champagne-le-gallais) in Boursault.
+  **Reims:**
+  **Cellars of the great houses.** Beneath the city lie the chalk pits of [Ruinart](/en/locations/champagne-ruinart) (1729), [Veuve Clicquot](/en/locations/champagne-veuve-clicquot), [Taittinger](/en/locations/champagne-taittinger) and [Pommery](/en/locations/champagne-pommery). They are a UNESCO World Heritage site. At Taittinger you walk beneath the remains of a 13th-century abbey.
+  **More houses.** [Mumm](/en/locations/champagne-mumm), [Charles de Cazanove](/en/locations/champagne-charles-de-cazanove), [G.H. Martel](/en/locations/champagne-gh-martel), [Jacquart](/en/locations/champagne-jacquart) and [Pol Couronne](/en/locations/champagne-pol-couronne) also welcome visitors.
+  **Café Clicquot.** On the Veuve Clicquot estate is [Café Clicquot](/en/locations/cafe-clicquot), the only permanent one in the world.
+  **Champagne bars.** You'll find them in the centre: [Le Coq Rouge](/en/locations/le-coq-rouge), [Le Wine Bar by Le Vintage](/en/locations/le-wine-bar-by-le-vintage), [La Vertu](/en/locations/la-vertu), [Le Clos](/en/locations/le-clos), [Cave du 13OR](/en/locations/cave-du-13or) and [Les Caves du Forum](/en/locations/les-caves-du-forum), in 16th-century cellars.
+  **Eating.** Go to [La Grande Georgette](/en/locations/la-grande-georgette), in the old fire station opposite the cathedral, or to [Le Foch](/en/locations/le-foch).
+
+  **Épernay:**
+  **Avenue de Champagne.** On the avenue are [Moët & Chandon](/en/locations/champagne-moet-chandon), with the largest cellars in the region, and [Mercier](/en/locations/champagne-mercier), with eighteen kilometres of tunnels and a giant cask from 1889. [De Venoge](/en/locations/champagne-de-venoge), [Boizel](/en/locations/champagne-boizel), [Château Comtesse Lafond](/en/locations/chateau-comtesse-lafond) and [Leclerc Briant](/en/locations/champagne-leclerc-briant) are there too.
+  **Gosset.** [Gosset](/en/locations/champagne-gosset), with roots going back to 1584, has a park and a champagne bar in its winter garden.
+  **Champagne bars.** Taste at [#Brut](/en/locations/brut), [L'Atypique](/en/locations/latypique), [Le 520](/en/locations/520) and [Pierre Mignon](/en/locations/champagne-pierre-mignon).
+  **Eating.** Go to [La Cave à Champagne](/en/locations/la-cave-a-champagne), [L'Oben](/en/locations/loben) or [Sacré Bistro](/en/locations/sacre-bistro).
+
+  **Coteaux Sud d'Épernay:**
+  Just outside town are [Vincent d'Astrée](/en/locations/champagne-vincent-dastree), [Cuillier](/en/locations/champagne-cuillier) and [Pernet-Lebrun](/en/locations/pernet-lebrun).
+  [Julien Chopin](/en/locations/julien-chopin) even has an escape room in the cellar.
+
+  **Montagne de Reims:**
+  **Aÿ.** In the grand cru are [Gatinois](/en/locations/gatinois), [Richard-Fliniaux](/en/locations/champagne-richard-fliniaux) and [Henri Giraud](/en/locations/champagne-henri-giraud), with oak from the Argonne forest. At [Pressoria](/en/locations/pressoria) ten rooms show how champagne is made. In Bisseuil is [Bauchet](/en/locations/champagne-bauchet).
+  **Mailly-Champagne.** Here are [Christian Muller](/en/locations/champagne-christian-muller) and the cooperative [Mailly Grand Cru](/en/locations/champagne-mailly-grand-cru).
+  **Other villages.** [Egly-Ouriet](/en/locations/champagne-egly-ouriet) is in Ambonnay, [Gardet](/en/locations/champagne-gardet) in Chigny-les-Roses, [Michel Fagot](/en/locations/champagne-michel-fagot) in Rilly-la-Montagne, [Leblanc-Collard](/en/locations/champagne-leblanc-collard) in Tauxières-Mutry and [Roger Coulon](/en/locations/roger-coulon) in Vrigny.
+  **Eat and stay among the vines.** Try [Château de Sacy](/en/locations/chateau-de-sacy) or [Le Bellevue](/en/locations/le-bellevue) in Champillon.
+
+  **Côte des Blancs:**
+  [Diebolt-Vallois](/en/locations/diebolt-vallois) in Cramant and [Cyrill Banchet](/en/locations/cyrill-banchet) in Chouilly make blanc de blancs.
+  In Avize are [De Saint-Gall](/en/locations/de-saint-gall) and [Le Recommandé](/en/locations/le-recommande), with more than 400 champagnes from small growers.
+
+  **Vallée de la Marne:**
+  In Hautvillers, the village of Dom Pérignon, are [G. Tribaut](/en/locations/g-tribaut) and [Le Beau Lieu](/en/locations/le-beau-lieu).
+  Further along the Marne: [Philippe Martin](/en/locations/champagne-philippe-martin) in Cumières, [Du Rédempteur](/en/locations/champagne-du-redempteur) in Venteuil, [Bochet-Lemoine](/en/locations/champagne-bochet-lemoine) in Cormoyeux, [Le Bateau Lavoir](/en/locations/le-bateau-lavoir) in Damery, [Charlier et fils](/en/locations/champagne-charlier-et-fils) in Châtillon-sur-Marne and [Le Gallais](/en/locations/champagne-le-gallais) in Boursault.
 
   Mainly interested in small growers and champagne bars? Read [Visiting Champagne: small growers and Champagne bars](/en/articles/visiting-champagne).
 aanrader_1: "la-cave-a-champagne | Restaurant in Epernay met een hoofdzaal waard om op tijd voor te reserveren, aan de rand van de Avenue de Champagne."

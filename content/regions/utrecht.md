@@ -41,21 +41,29 @@ h1_en: "Wine in Utrecht: wine bars, restaurants and wine shops"
 intro: |-
   In Utrecht liggen de meeste wijnadressen op loopafstand van elkaar, rond de Dom, de Neude en de Oudegracht. Veel ervan schenken natuurwijn.
 
-  - **Rond de Neude en de Dom:** [VinVin](/locations/wijnbar-vinvin) heeft sinds 2016 geen gedrukte wijnkaart, [Wijncafé Lefebvre](/locations/wijncafe-lefebvre) schenkt 27 wijnen per glas en [Talud9](/locations/talud9) meer dan 50. [Bar Bet](/locations/bar-bet) aan 't Wed heeft zo'n 250 flessen en een terras aan het water, en [Wijnbar Kurk](/locations/wijnbar-kurk) neemt je glas voor glas mee door de kaart.
-  - **Aan de grachten:** [VINO](/locations/wijnbar-vino) in de Winkel van Sinkel, met meer dan 140 wijnen, [Jacob's](/locations/jacobs-wine-gastrobar-union-house) in Union House en [Proeflokaal de Lindebar](/locations/proeflokaal-de-lindebar) aan de Nieuwegracht.
-  - **Eten met een goed glas:** bij [Café-Restaurant Terroir](/locations/cafe-restaurant-terroir) in het Museumkwartier kies je eerst je wijn uit zo'n 500, daarna je gerecht. Verder [Rosie](/locations/rosie) aan het Lucasbolwerk, [Hemel & Aarde](/locations/hemel-aarde) in het Polman's Huis en het Italiaanse [San Siro](/locations/san-siro), waar bijna alles per glas is.
-  - **Buiten het centrum:** [Restaurant Badhuis](/locations/restaurant-badhuis) in een badhuis uit 1927, [De Watertoren](/locations/restaurant-de-watertoren) in Rotsoord en [Vondels Chefs Bar](/locations/vondels-chefs-bar) in de Dichterswijk.
-  - **Wijnwinkels:** natuurwijn bij [Vleck](/locations/vleck-wijnen) en kleine wijnhuizen bij [Chatobi](/locations/chatobi), allebei in de Nachtegaalstraat in Oost. In de binnenstad [De Vinotheek](/locations/de-vinotheek), [Utregs Wijnhuis](/locations/utregs-wijnhuis) achter de Dom en importeur [Welkom aan Tafel](/locations/welkom-aan-tafel), met een proefkelder onder de winkel.
+  **Rond de Neude en de Dom:** [VinVin](/locations/wijnbar-vinvin) heeft sinds 2016 geen gedrukte wijnkaart, [Wijncafé Lefebvre](/locations/wijncafe-lefebvre) schenkt 27 wijnen per glas en [Talud9](/locations/talud9) meer dan 50. [Bar Bet](/locations/bar-bet) aan 't Wed heeft zo'n 250 flessen en een terras aan het water, en [Wijnbar Kurk](/locations/wijnbar-kurk) neemt je glas voor glas mee door de kaart.
+
+  **Aan de grachten:** [VINO](/locations/wijnbar-vino) in de Winkel van Sinkel, met meer dan 140 wijnen, [Jacob's](/locations/jacobs-wine-gastrobar-union-house) in Union House en [Proeflokaal de Lindebar](/locations/proeflokaal-de-lindebar) aan de Nieuwegracht.
+
+  **Eten met een goed glas:** bij [Café-Restaurant Terroir](/locations/cafe-restaurant-terroir) in het Museumkwartier kies je eerst je wijn uit zo'n 500, daarna je gerecht. Verder [Rosie](/locations/rosie) aan het Lucasbolwerk, [Hemel & Aarde](/locations/hemel-aarde) in het Polman's Huis en het Italiaanse [San Siro](/locations/san-siro), waar bijna alles per glas is.
+
+  **Buiten het centrum:** [Restaurant Badhuis](/locations/restaurant-badhuis) in een badhuis uit 1927, [De Watertoren](/locations/restaurant-de-watertoren) in Rotsoord en [Vondels Chefs Bar](/locations/vondels-chefs-bar) in de Dichterswijk.
+
+  **Wijnwinkels:** natuurwijn bij [Vleck](/locations/vleck-wijnen) en kleine wijnhuizen bij [Chatobi](/locations/chatobi), allebei in de Nachtegaalstraat in Oost. In de binnenstad [De Vinotheek](/locations/de-vinotheek), [Utregs Wijnhuis](/locations/utregs-wijnhuis) achter de Dom en importeur [Welkom aan Tafel](/locations/welkom-aan-tafel), met een proefkelder onder de winkel.
 
   Alleen op zoek naar een wijnbar of wijnwinkel? Lees [Wijnbars en wijnwinkels in Utrecht](/artikelen/wijn-utrecht).
 intro_en: |-
   In Utrecht most wine addresses are within walking distance of each other, around the Dom, the Neude and the Oudegracht. Many of them pour natural wine.
 
-  - **Around the Neude and the Dom:** [VinVin](/en/locations/wijnbar-vinvin) has had no printed wine list since 2016, [Wijncafé Lefebvre](/en/locations/wijncafe-lefebvre) pours 27 wines by the glass and [Talud9](/en/locations/talud9) more than 50. [Bar Bet](/en/locations/bar-bet) on 't Wed has around 250 bottles and a terrace on the water, and [Wijnbar Kurk](/en/locations/wijnbar-kurk) takes you through the list glass by glass.
-  - **On the canals:** [VINO](/en/locations/wijnbar-vino) in the Winkel van Sinkel, with more than 140 wines, [Jacob's](/en/locations/jacobs-wine-gastrobar-union-house) in Union House and [Proeflokaal de Lindebar](/en/locations/proeflokaal-de-lindebar) on the Nieuwegracht.
-  - **Eating with a good glass:** at [Café-Restaurant Terroir](/en/locations/cafe-restaurant-terroir) in the Museum Quarter you choose your wine first from around 500, then your dish. Also [Rosie](/en/locations/rosie) on the Lucasbolwerk, [Hemel & Aarde](/en/locations/hemel-aarde) in the Polman's Huis and the Italian [San Siro](/en/locations/san-siro), where almost everything is by the glass.
-  - **Outside the centre:** [Restaurant Badhuis](/en/locations/restaurant-badhuis) in a bathhouse from 1927, [De Watertoren](/en/locations/restaurant-de-watertoren) in Rotsoord and [Vondels Chefs Bar](/en/locations/vondels-chefs-bar) in the Dichterswijk.
-  - **Wine shops:** natural wine at [Vleck](/en/locations/vleck-wijnen) and small wine estates at [Chatobi](/en/locations/chatobi), both on the Nachtegaalstraat in Oost. In the city centre, [De Vinotheek](/en/locations/de-vinotheek), [Utregs Wijnhuis](/en/locations/utregs-wijnhuis) behind the Dom and importer [Welkom aan Tafel](/en/locations/welkom-aan-tafel), with a tasting cellar under the shop.
+  **Around the Neude and the Dom:** [VinVin](/en/locations/wijnbar-vinvin) has had no printed wine list since 2016, [Wijncafé Lefebvre](/en/locations/wijncafe-lefebvre) pours 27 wines by the glass and [Talud9](/en/locations/talud9) more than 50. [Bar Bet](/en/locations/bar-bet) on 't Wed has around 250 bottles and a terrace on the water, and [Wijnbar Kurk](/en/locations/wijnbar-kurk) takes you through the list glass by glass.
+
+  **On the canals:** [VINO](/en/locations/wijnbar-vino) in the Winkel van Sinkel, with more than 140 wines, [Jacob's](/en/locations/jacobs-wine-gastrobar-union-house) in Union House and [Proeflokaal de Lindebar](/en/locations/proeflokaal-de-lindebar) on the Nieuwegracht.
+
+  **Eating with a good glass:** at [Café-Restaurant Terroir](/en/locations/cafe-restaurant-terroir) in the Museum Quarter you choose your wine first from around 500, then your dish. Also [Rosie](/en/locations/rosie) on the Lucasbolwerk, [Hemel & Aarde](/en/locations/hemel-aarde) in the Polman's Huis and the Italian [San Siro](/en/locations/san-siro), where almost everything is by the glass.
+
+  **Outside the centre:** [Restaurant Badhuis](/en/locations/restaurant-badhuis) in a bathhouse from 1927, [De Watertoren](/en/locations/restaurant-de-watertoren) in Rotsoord and [Vondels Chefs Bar](/en/locations/vondels-chefs-bar) in the Dichterswijk.
+
+  **Wine shops:** natural wine at [Vleck](/en/locations/vleck-wijnen) and small wine estates at [Chatobi](/en/locations/chatobi), both on the Nachtegaalstraat in Oost. In the city centre, [De Vinotheek](/en/locations/de-vinotheek), [Utregs Wijnhuis](/en/locations/utregs-wijnhuis) behind the Dom and importer [Welkom aan Tafel](/en/locations/welkom-aan-tafel), with a tasting cellar under the shop.
 
   Only looking for a wine bar or wine shop? Read [Wine bars and wine shops in Utrecht](/en/articles/wine-bars-utrecht).
 aanrader_1: "bistro-madeleine | Franse bar-bistro aan 't Wed in Utrecht met een bijna dagelijks wisselende kaart en wijnen gekozen door sommelier Apolline Hüni."
