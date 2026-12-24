@@ -2065,6 +2065,51 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     fs.existsSync(path.join(staticLocationsDir, `${l._id}.html`)));
   const enLocPath = l => `/en/locations/${l._id}`;
 
+  // --- Homepage: uitgelichte wijnreisgidsen en recente artikelen ---
+  const homeArticlesDir = path.join(CONTENT_DIR, 'articles');
+  const homeArticles = (fs.existsSync(homeArticlesDir) ? fs.readdirSync(homeArticlesDir).filter(f => f.endsWith('.md')) : [])
+    .map(f => ({ ...(parseFrontmatter(fs.readFileSync(path.join(homeArticlesDir, f), 'utf8')) || {}), _id: f.replace('.md', '') }))
+    .filter(a => a.title && String(a.draft) !== 'true')
+    .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const recentArticlesNl = homeArticles.slice(0, 4);
+  const recentArticlesEn = homeArticles.filter(a => a.title_en && a.description_en).slice(0, 4);
+  const featuredRegionsNl = regionsIndex.slice().sort((a, b) => b.locationCount - a.locationCount).slice(0, 4);
+  const featuredRegionsEn = featuredRegionsNl.map(r => {
+    const er = enRegions.find(e => e.id === r.id);
+    return er ? { ...r, nameEn: er.nameEn, shortDescriptionEn: er.shortDescriptionEn, enPath: er.enPath } : null;
+  }).filter(Boolean);
+  const homeArticleCards = (list, lang) => `<div class="region-locs">${list.map(a => {
+    const en = lang === 'en';
+    const t = en ? a.title_en : a.title, d = en ? (a.description_en || '') : (a.description || '');
+    const slugEn = String(a.slug_en || a._id).trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+    const href = en ? `/en/articles/${slugEn}` : `/artikelen/${a._id}`;
+    return `<div class="region-loc-card">${a.image ? `<img src="${a.image}" alt="${escHtml(t)}" class="region-loc-img" loading="lazy">` : ''}
+          <div class="region-loc-body"><h3 class="region-loc-name"><a href="${href}" style="color:inherit">${escHtml(t)}</a></h3>
+          ${d ? `<div class="region-loc-desc">${escHtml(d)}</div>` : ''}
+          <a href="${href}" class="region-loc-link">${en ? 'Read article →' : 'Lees artikel →'}</a></div></div>`;
+  }).join('')}</div>`;
+  const homeRegionCards = (list, lang) => `<div class="region-locs">${list.map(r => {
+    const en = lang === 'en';
+    const name = en ? r.nameEn : r.name, d = en ? (r.shortDescriptionEn || '') : (r.shortDescription || '');
+    const href = en ? r.enPath : r.url;
+    return `<div class="region-loc-card no-img">
+          <div class="region-loc-body"><h3 class="region-loc-name"><a href="${href}" style="color:inherit">${escHtml(name)}</a></h3>
+          ${d ? `<div class="region-loc-desc">${escHtml(d)}</div>` : ''}
+          <a href="${href}" class="region-loc-link">${en ? 'View guide →' : 'Bekijk gids →'}</a></div></div>`;
+  }).join('')}</div>`;
+  const homeSectionsHtml = lang => {
+    const en = lang === 'en';
+    return `<!-- HOME-SECTIES -->
+            <section class="region-section"><h2 class="region-section-title"><a href="${en ? '/en/wine-travel' : '/wijnreizen'}">${en ? 'Featured wine travel guides' : 'Uitgelichte wijnreisgidsen'}</a></h2>${homeRegionCards(en ? featuredRegionsEn : featuredRegionsNl, lang)}</section>
+            <section class="region-section"><h2 class="region-section-title"><a href="${en ? '/en/articles' : '/artikelen'}">${en ? 'Recent articles' : 'Recente artikelen'}</a></h2>${homeArticleCards(en ? recentArticlesEn : recentArticlesNl, lang)}</section>
+            <!-- /HOME-SECTIES -->`;
+  };
+  {
+    const fp = path.join(__dirname, 'index.html');
+    const page = fs.readFileSync(fp, 'utf8');
+    fs.writeFileSync(fp, page.replace(/<!-- HOME-SECTIES -->[\s\S]*?<!-- \/HOME-SECTIES -->/, homeSectionsHtml('nl')));
+  }
+
   const altLinks = (nlPath, enPath) =>
     `<link rel="alternate" hreflang="nl" href="${SITE_URL}${nlPath}">\n  <link rel="alternate" hreflang="en" href="${SITE_URL}${enPath}">\n  <link rel="alternate" hreflang="x-default" href="${SITE_URL}${nlPath}">`;
 
@@ -2496,6 +2541,9 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       igToEn[0], // homepage heeft geen Instagram-blok onderaan
       enHeaderEnd('/', '/en/'),
       ['<h1 class="page-hero-title">Wijntips en de beste wijn hotspots in Europa</h1>', '<h1 class="page-hero-title">Wine tips and the best wine hotspots in Europe</h1>'],
+      ['de_wijnparade verzamelt de beste wijnhotspots van Europa: wijnhuizen, wijnbars, restaurants en wijnwinkels die het proberen waard zijn. Bekijk de wijnkaart, volg een van de wijnreisgidsen per streek, of lees de artikelen over wijnreizen en wijnstreken.',
+        'de_wijnparade brings together the best wine hotspots in Europe: wineries, wine bars, restaurants and wine shops worth the detour. Browse the wine map, follow one of the travel guides by region, or read the articles about wine trips and wine regions.'],
+      [/<!-- HOME-SECTIES -->[\s\S]*?<!-- \/HOME-SECTIES -->/, homeSectionsHtml('en')],
       [/<a href="\/wijn-spijs" class="nav-card">([\s\S]*?)<span class="link-text">Welke wijn bij welk gerecht\?<\/span>/, '<a href="/en/wine-pairing" class="nav-card">$1<span class="link-text">Which wine with which dish?</span>'],
       [/\s*<a href="\/studiehulp\/" class="nav-card">[\s\S]*?<\/a>/, ''], // studiehulp is alleen Nederlands
       [/\s*<a href="\/wijnquiz\/" class="nav-card">[\s\S]*?<\/a>/, ''], // wijnquiz is alleen Nederlands
