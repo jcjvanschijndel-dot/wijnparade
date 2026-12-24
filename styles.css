@@ -830,10 +830,13 @@ textarea {
 }
 .page-hero-intro {
     color: var(--gray-600);
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     line-height: 1.6;
     margin: -0.5rem 0 1.25rem;
     max-width: 640px;
+}
+.nav-grid + .region-section {
+    margin-top: 1.75rem;
 }
 
 /* Inline SVG-iconen (vervangen de Tabler-icoonfont op de homepage) */
