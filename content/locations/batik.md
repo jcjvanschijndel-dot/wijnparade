@@ -12,7 +12,7 @@ description: >-
   cocktail met zicht op het fort.
 
 
-  De wijnkaart is breed en per glas ruim, met wijnen die passen bij de gemengde keuken. Een deel van de gasten is wisselend over de service en de wijnkeuze. De ligging en het uitzicht scoren wel steeds goed.
+  De wijnkaart is breed en per glas ruim, met wijnen die passen bij de gemengde keuken. De ligging en het uitzicht op de Alcazaba maken Batik een goede plek voor een borrel of diner in het centrum van Málaga.
 description_en: >-
   Batik is on the fourth floor of the Alcazaba Premium Hostel, with a view of
   the Alcazaba. Chef Iván Bravo's kitchen blends Mediterranean cooking with
@@ -21,7 +21,7 @@ description_en: >-
   terrace for a cocktail with a view of the fortress.
 
 
-  The wine list is broad, with plenty available by the glass, and the wines suit the mixed cuisine. Guests are divided about the service and the wine selection. The location and the view, however, consistently score well.
+  The wine list is broad, with plenty available by the glass, and the wines suit the mixed cuisine. The location and the view of the Alcazaba make Batik a good spot for a drink or dinner in the centre of Málaga.
 image: /uploads/batik.webp
 website: https://restaurantebatik.com/
 ---
