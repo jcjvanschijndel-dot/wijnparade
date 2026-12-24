@@ -35,6 +35,9 @@ const breadcrumb = (items, lang = 'nl') => {
   return `<nav class="breadcrumb" aria-label="${lang === 'en' ? 'Breadcrumb' : 'Kruimelpad'}"><div class="container"><ol>${li}</ol></div></nav>
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
 };
+const footerLinksHtml = (lang = 'nl') => lang === 'en'
+  ? `<nav class="footer-links"><a href="/en/about">About</a><a href="/en/contact">Contact</a><a href="/en/privacy">Privacy</a></nav>`
+  : `<nav class="footer-links"><a href="/over">Over ons</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav>`;
 const igFollowCard = (lang = 'nl') => `<section class="ig-card-section"><div class="container">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap&text=Instagram" media="print" onload="this.media='all'">
     <a href="${IG_URL}" target="_blank" rel="noopener" class="ig-promo">
@@ -377,6 +380,7 @@ function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typ
   </div></main>
   ${beforeCard}${igFollowCard(lang)}
   <footer class="footer"><div class="container">
+    ${footerLinksHtml(lang)}
     <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank">@de_wijnparade</a></p>
   </div></footer>
   ${loc.lat && loc.lng ? `
@@ -410,6 +414,7 @@ const typeLabels = {
 const sitemapUrls = [
     `${SITE_URL}/`, `${SITE_URL}/wijnkaart`, `${SITE_URL}/value-score`,
     `${SITE_URL}/wijnreizen`, `${SITE_URL}/shop`, `${SITE_URL}/studiehulp/`, `${SITE_URL}/wijnquiz/`,
+    `${SITE_URL}/over`, `${SITE_URL}/contact`, `${SITE_URL}/privacy`,
 ];
 // lastmod per URL, gevuld terwijl de pagina's gemaakt worden; ontbreekt een URL
 // hierin, dan laat de sitemap <lastmod> weg (zie gitDate/gitDateDir hieronder).
@@ -459,7 +464,7 @@ const GIT_DATES = (() => {
   const dates = {};
   try {
     const out = require('child_process').execSync(
-      'git -c core.quotePath=false log --format=%x00%cs --name-only -- content index.html wijnkaart.html wijnreizen.html value-score.html shop.html studiehulp/index.html',
+      'git -c core.quotePath=false log --format=%x00%cs --name-only -- content index.html wijnkaart.html wijnreizen.html value-score.html shop.html studiehulp/index.html over.html contact.html privacy.html',
       { cwd: __dirname, encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
     let date = null;
     for (const line of out.split('\n')) {
@@ -490,6 +495,9 @@ setLastmodUrl(`${SITE_URL}/wijnkaart`, gitDate('wijnkaart.html'));
 setLastmodUrl(`${SITE_URL}/value-score`, gitDate('value-score.html'));
 setLastmodUrl(`${SITE_URL}/wijnreizen`, gitDate('wijnreizen.html'));
 setLastmodUrl(`${SITE_URL}/shop`, gitDate('shop.html'));
+setLastmodUrl(`${SITE_URL}/over`, gitDate('over.html'));
+setLastmodUrl(`${SITE_URL}/contact`, gitDate('contact.html'));
+setLastmodUrl(`${SITE_URL}/privacy`, gitDate('privacy.html'));
 setLastmodUrl(`${SITE_URL}/studiehulp/`, gitDate('studiehulp/index.html'));
 setLastmodUrl(`${SITE_URL}/wijnquiz/`, gitDate('studiehulp/index.html'));
 const locImages = {};   // pagina-URL -> afbeelding, voor de afbeeldingen in de sitemap
@@ -1119,6 +1127,7 @@ function renderRegionPage({ lang = 'nl', name, description, h1, title, metaDesc,
   ${igFollowCard(lang)}
   <footer class="footer">
     <div class="container">
+      ${footerLinksHtml(lang)}
       <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank">@de_wijnparade</a></p>
     </div>
   </footer>
@@ -1273,6 +1282,7 @@ ${bodyHtml}
   ${igFollowCard(lang)}
   <footer class="footer">
     <div class="container">
+      ${footerLinksHtml(lang)}
       <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank">@de_wijnparade</a></p>
     </div>
   </footer>
@@ -1665,6 +1675,7 @@ const COUNTRY_BY_ID = new Map();
   </div></main>
   ${igFollowCard()}
   <footer class="footer"><div class="container">
+    ${footerLinksHtml()}
     <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank">@de_wijnparade</a></p>
   </div></footer>
 </body>
@@ -1957,6 +1968,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
   ${igFollowCard()}
   <footer class="footer">
     <div class="container">
+      ${footerLinksHtml()}
       <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank">@de_wijnparade</a></p>
     </div>
   </footer>
@@ -2115,6 +2127,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
   ${body}
   ${igFollowCard('en')}
   <footer class="footer"><div class="container">
+    ${footerLinksHtml('en')}
     <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank" rel="noopener">@de_wijnparade</a></p>
   </div></footer>
   ${extraBody}
@@ -2154,6 +2167,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
     [shopBtn('nl') + igFollowBtn('nl'), igFollowBtn('en')],
     ['<span class="ig-promo-top">Volg ons op</span>', '<span class="ig-promo-top">Follow us on</span>'],
   ];
+  const footerLinksToEn = [footerLinksHtml('nl'), footerLinksHtml('en')];
   const regionTitleEn = r => r.isCity ? `${r.nameEn} wine tips` : `${r.nameEn} wine travel guide`;
   const enLocHref = l => l.description_en ? enLocPath(l) : `/locations/${l._id}`;
   const EN_LABEL = { wijnbar: 'Wine bar', wijnwinkel: 'Wine shop', wijnhuis: 'Winery', restaurant: 'Restaurant' };
@@ -2319,6 +2333,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       ['aria-label="Filter op land"', 'aria-label="Filter by country"'],
       [/<!-- REGIO-LINKS -->[\s\S]*?<!-- \/REGIO-LINKS -->/, enRegionListHtml],
       ['<script src="travelguides.js"></script>', '<script src="/travelguides.js"></script>'],
+      footerLinksToEn,
     ], 'wijnreizen.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'wine-travel.html'), html);
     enUrls.push('/en/wine-travel');
@@ -2347,10 +2362,119 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       ['Overnachten</button>', 'Stay</button>'],
       [/<!-- REGIO-LINKS -->[\s\S]*?<!-- \/REGIO-LINKS -->/, enRegionListHtml],
       ['<script src="map.js"></script>', '<script src="/map.js"></script>'],
+      footerLinksToEn,
     ], 'wijnkaart.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'wine-map.html'), html);
     enUrls.push('/en/wine-map');
     setLastmodUrl(`${SITE_URL}/en/wine-map`, lastmodByUrl[`${SITE_URL}/wijnkaart`]);
+  }
+
+  // --- /en/about, /en/contact, /en/privacy ---
+  {
+    const src = fs.readFileSync(path.join(__dirname, 'over.html'), 'utf8');
+    const html = swap(src, [
+      ['<html lang="nl">', '<html lang="en">'],
+      ['Wie zit er achter de_wijnparade? Wijnliefhebber Hans deelt wijnhotspots, aanbiedingen en achtergrondinformatie — zonder moeilijke termen en altijd onafhankelijk.',
+        'Who is behind de_wijnparade? Wine enthusiast Hans shares wine hotspots, deals and background information — no jargon, always independent.'],
+      ['Over de_wijnparade | de_wijnparade', 'About de_wijnparade | de_wijnparade'],
+      ['<link rel="canonical" href="https://wijn-parade.nl/over">', enHead('/over', '/en/about')],
+      ['<meta property="og:url" content="https://wijn-parade.nl/over">', '<meta property="og:url" content="https://wijn-parade.nl/en/about">'],
+      ['href="styles.css"', 'href="/styles.css"'],
+      ['<a href="/" class="header-logo">', '<a href="/en/" class="header-logo">'],
+      ...igToEn,
+      enHeaderEnd('/over', '/en/about'),
+      [/<nav class="breadcrumb"[\s\S]*?<\/script>/, breadcrumb([HOME_EN, { name: 'About' }], 'en')],
+      ['<h1>Over de_wijnparade</h1>', '<h1>About de_wijnparade</h1>'],
+      ['Ik ben Hans, de maker van de_wijnparade. Voor mij is wijn het mooiste product dat er bestaat: waar het vandaan komt, hoe het gemaakt wordt en de enorme variatie aan soorten.',
+        "I'm Hans, the person behind de_wijnparade. To me, wine is the most beautiful product there is: where it comes from, how it's made and the sheer variety of styles."],
+      ['Mijn eigen smaak houdt niet van spotgoedkope supermarktwijn, en mijn portemonnee niet van kneiterdure grand crus — maar alles daartussenin maakt me nieuwsgierig. Met een WSET 2-diploma, een SDEN 3-diploma (2026), veel wijnreizen en vooral heel veel geproefde wijnen, weet ik inmiddels mijn weg aardig te vinden.',
+        "My own taste doesn't go for dirt-cheap supermarket wine, and my wallet doesn't go for eye-wateringly expensive grand crus — but I'm curious about everything in between. With a WSET 2 qualification, an SDEN 3 diploma (2026), many wine trips and, above all, a lot of wines tasted, I've got a decent feel for my way around the wine world by now."],
+      ['Die kennis deel ik graag: interessante aanbiedingen, uitzonderlijke wijnen voor een aantrekkelijke prijs en andere achtergrondinformatie. Zonder moeilijke termen, met duidelijke informatie en altijd onafhankelijk.',
+        'I like sharing that knowledge: interesting deals, exceptional wines at an attractive price, and other background information. Without jargon, with clear information, and always independent.'],
+      ["Ik werk in de digitale wereld en ben gefascineerd door de ontwikkelingen op het gebied van AI. Die gebruik ik onder andere om analyses te maken over wijn en wijnkaarten. Met behulp van AI heb ik ook wijn-parade.nl zelf gebouwd: een overzicht van wijn hotspots in Europa, met SDEN- en WSET-oefentoetsen en wijnquizzen.",
+        "I work in the digital world and am fascinated by developments in AI. Among other things, I use it to run analyses on wine and wine lists. I also built wijn-parade.nl itself with the help of AI: an overview of wine hotspots across Europe, with SDEN and WSET practice tests and wine quizzes."],
+      ['Vragen, tips of een leuk idee? Neem gerust <a href="/contact">contact</a> op.',
+        'Questions, tips or a good idea? Feel free to get in <a href="/en/contact">touch</a>.'],
+      footerLinksToEn,
+    ], 'over.html');
+    fs.writeFileSync(path.join(__dirname, 'en', 'about.html'), html);
+    enUrls.push('/en/about');
+    setLastmodUrl(`${SITE_URL}/en/about`, lastmodByUrl[`${SITE_URL}/over`]);
+  }
+  {
+    const src = fs.readFileSync(path.join(__dirname, 'contact.html'), 'utf8');
+    const html = swap(src, [
+      ['<html lang="nl">', '<html lang="en">'],
+      ['Vraag, tip voor een nieuwe locatie of een idee voor samenwerking? Neem contact op met de_wijnparade.',
+        'Question, tip for a new location, or an idea for working together? Get in touch with de_wijnparade.'],
+      ['<link rel="canonical" href="https://wijn-parade.nl/contact">', enHead('/contact', '/en/contact')],
+      ['<meta property="og:url" content="https://wijn-parade.nl/contact">', '<meta property="og:url" content="https://wijn-parade.nl/en/contact">'],
+      ['href="styles.css"', 'href="/styles.css"'],
+      ['<a href="/" class="header-logo">', '<a href="/en/" class="header-logo">'],
+      ...igToEn,
+      enHeaderEnd('/contact', '/en/contact'),
+      [/<nav class="breadcrumb"[\s\S]*?<\/script>/, breadcrumb([HOME_EN, { name: 'Contact' }], 'en')],
+      ['Heb je een vraag, een tip voor een nieuwe locatie, of wil je samenwerken? Laat het weten via het formulier hieronder.',
+        'Do you have a question, a tip for a new location, or want to work together? Let us know using the form below.'],
+      ['Laat dit veld leeg: ', 'Leave this field blank: '],
+      ['<label for="contactName">Naam *</label>', '<label for="contactName">Name *</label>'],
+      ['placeholder="Je naam"', 'placeholder="Your name"'],
+      ['placeholder="je@email.nl"', 'placeholder="you@email.com"'],
+      ['<label for="contactMessage">Bericht *</label>', '<label for="contactMessage">Message *</label>'],
+      ['placeholder="Waar gaat het over?"', "placeholder=\"What's it about?\""],
+      ['>Versturen</button>', '>Send</button>'],
+      ['<h3>Bericht verstuurd!</h3>', '<h3>Message sent!</h3>'],
+      ['<p>Dank je wel — we nemen zo snel mogelijk contact met je op.</p>', "<p>Thank you — we'll get back to you as soon as possible.</p>"],
+      ['Er ging iets mis. Probeer het opnieuw.', 'Something went wrong. Please try again.'],
+      footerLinksToEn,
+    ], 'contact.html');
+    fs.writeFileSync(path.join(__dirname, 'en', 'contact.html'), html);
+    enUrls.push('/en/contact');
+    setLastmodUrl(`${SITE_URL}/en/contact`, lastmodByUrl[`${SITE_URL}/contact`]);
+  }
+  {
+    const src = fs.readFileSync(path.join(__dirname, 'privacy.html'), 'utf8');
+    const html = swap(src, [
+      ['<html lang="nl">', '<html lang="en">'],
+      ['Welke gegevens verzamelt de_wijnparade, en waarvoor? Lees hier over Google Analytics, advertenties, affiliate-links en formulieren op deze site.',
+        'What data does de_wijnparade collect, and why? Read about Google Analytics, advertising, affiliate links and forms on this site.'],
+      ['<link rel="canonical" href="https://wijn-parade.nl/privacy">', enHead('/privacy', '/en/privacy')],
+      ['<meta property="og:url" content="https://wijn-parade.nl/privacy">', '<meta property="og:url" content="https://wijn-parade.nl/en/privacy">'],
+      ['href="styles.css"', 'href="/styles.css"'],
+      ['<a href="/" class="header-logo">', '<a href="/en/" class="header-logo">'],
+      ...igToEn,
+      enHeaderEnd('/privacy', '/en/privacy'),
+      [/<nav class="breadcrumb"[\s\S]*?<\/script>/, breadcrumb([HOME_EN, { name: 'Privacy' }], 'en')],
+      ['de_wijnparade (wijn-parade.nl) gaat zorgvuldig om met gegevens van bezoekers. Op deze pagina lees je welke gegevens we verzamelen en waarvoor.',
+        'de_wijnparade (wijn-parade.nl) takes care with visitor data. This page explains what data we collect and why.'],
+      ['<h2>Geen account nodig</h2>', '<h2>No account needed</h2>'],
+      ['Je hoeft geen account aan te maken om de site te gebruiken. We verzamelen geen persoonsgegevens, behalve wat je zelf invult in een formulier op deze site.',
+        "You don't need to create an account to use this site. We don't collect personal data, other than what you enter yourself in a form on this site."],
+      ['We gebruiken Google Analytics om te zien hoe de site wordt gebruikt, bijvoorbeeld welke pagina\'s het meest bezocht worden. Google plaatst hiervoor cookies in je browser.',
+        'We use Google Analytics to see how the site is used, for example which pages are visited most. Google places cookies in your browser for this.'],
+      ['<h2>Advertenties (Google AdSense)</h2>', '<h2>Advertising (Google AdSense)</h2>'],
+      ['Op een deel van de pagina\'s tonen we advertenties via Google AdSense. Google kan hiervoor cookies plaatsen om advertenties te personaliseren. Je kunt die personalisatie zelf aanpassen via de advertentie-instellingen van Google (adssettings.google.com).',
+        "On some pages we show ads through Google AdSense. Google may place cookies to personalise these ads. You can adjust this personalisation yourself through Google's ad settings (adssettings.google.com)."],
+      ['<h2>Affiliate-links</h2>', '<h2>Affiliate links</h2>'],
+      ['Bij een aantal locaties staat een link om een proeverij te boeken via Winalist. Boek je daarmee, dan krijgt de_wijnparade een kleine vergoeding — jij betaalt niets extra. Mogelijk komen hier in de toekomst vergelijkbare links bij, bijvoorbeeld naar Booking.com, altijd op dezelfde manier aangegeven onder de knop.',
+        'Some locations include a link to book a tasting through Winalist. If you book through it, de_wijnparade receives a small commission — you pay nothing extra. Similar links may be added in the future, for example to Booking.com, always disclosed in the same way below the button.'],
+      ['<h2>Formulieren</h2>', '<h2>Forms</h2>'],
+      ['Vul je het <a href="/contact">contactformulier</a> of een bestelformulier in de <a href="/shop">shop</a> in, dan worden die gegevens via Netlify Forms verwerkt en bij ons afgeleverd. We gebruiken ze alleen om te reageren op je bericht of bestelling.',
+        'If you fill in the <a href="/en/contact">contact form</a> or an order form in the <a href="/shop">shop</a>, that information is processed through Netlify Forms and delivered to us. We only use it to respond to your message or order.'],
+      ['<h2>Kaarten</h2>', '<h2>Maps</h2>'],
+      ['De wijnkaart en de locatiepagina\'s tonen kaarten op basis van OpenStreetMap. Daarvoor wordt een verzoek gedaan naar de servers van OpenStreetMap.',
+        "The wine map and location pages show maps based on OpenStreetMap. This involves a request to OpenStreetMap's servers."],
+      ['<h2>Jouw rechten</h2>', '<h2>Your rights</h2>'],
+      ['Je hebt het recht om te weten welke gegevens we van je hebben, deze in te zien, te laten corrigeren of te laten verwijderen. Neem hiervoor <a href="/contact">contact</a> op.',
+        'You have the right to know what data we hold about you, to access it, have it corrected or have it deleted. Please <a href="/en/contact">get in touch</a> for this.'],
+      ['<h2>Vragen</h2>', '<h2>Questions</h2>'],
+      ['Heb je een vraag over privacy op deze site? Neem gerust <a href="/contact">contact</a> op.',
+        'Do you have a question about privacy on this site? Feel free to <a href="/en/contact">get in touch</a>.'],
+      footerLinksToEn,
+    ], 'privacy.html');
+    fs.writeFileSync(path.join(__dirname, 'en', 'privacy.html'), html);
+    enUrls.push('/en/privacy');
+    setLastmodUrl(`${SITE_URL}/en/privacy`, lastmodByUrl[`${SITE_URL}/privacy`]);
   }
 
   // --- /en/: homepage (zelfde pagina als /, zonder wijn-spijs en shop) ---
@@ -2382,6 +2506,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       ['<a href="/value-score" class="nav-card">', '<a href="/value-score" class="nav-card" hreflang="nl">'],
       ['>Voeg toe als app</span>', '>Add as app</span>'],
       ['<a href="/install" class="nav-card">', '<a href="/install" class="nav-card" hreflang="nl">'],
+      footerLinksToEn,
     ], 'index.html');
     fs.writeFileSync(path.join(__dirname, 'en', 'index.html'), html);
     enUrls.unshift('/en/');
@@ -2649,6 +2774,9 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   addAlternate(path.join(__dirname, 'wijnreizen.html'), '/wijnreizen', '/en/wine-travel');
   addAlternate(path.join(__dirname, 'wijnkaart.html'), '/wijnkaart', '/en/wine-map');
   addAlternate(path.join(__dirname, 'locaties.html'), '/locaties', '/en/all-locations');
+  addAlternate(path.join(__dirname, 'over.html'), '/over', '/en/about');
+  addAlternate(path.join(__dirname, 'contact.html'), '/contact', '/en/contact');
+  addAlternate(path.join(__dirname, 'privacy.html'), '/privacy', '/en/privacy');
   // Homepage: oude "English"-link weg, daarna hreflang en taalkeuze zoals op de andere pagina's
   {
     const home = path.join(__dirname, 'index.html');
@@ -2766,6 +2894,7 @@ ${enRegions.map(r => `- [${regionTitleEn(r)}](${SITE_URL}${r.enPath})`).join('\n
   </div></main>
   ${igFollowCard()}
   <footer class="footer"><div class="container">
+    ${footerLinksHtml()}
     <p>&copy; 2025 de_wijnparade | <a href="https://www.instagram.com/de_wijnparade/" target="_blank" rel="noopener">@de_wijnparade</a></p>
   </div></footer>
   <script>
