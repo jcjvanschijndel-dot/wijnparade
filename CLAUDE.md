@@ -16,6 +16,7 @@ Statische site over wijnadressen in Europa, met Netlify en Decap CMS. Communicee
 
 - Geen prijzen in teksten.
 - Geen recensies of externe bronnen noemen ("volgens Gault&Millau"), tenzij het echt bijzonder is: een Michelinster, de Michelin Sommelier Award, World's Best Vineyards.
+- Neem ook geen oordelen van anderen over, ook niet parafraserend zonder bron te noemen (bijv. "gasten zijn wisselend over de service" na reviews). Alleen eigen waarneming of harde feiten (geschiedenis, druiven, aantallen, onderscheidingen).
 - Onderscheidingen alleen uit de bron zelf of van de eigen site van de locatie. Zie de skill `onderscheidingen`.
 - Verzin niets. Bij tegenstrijdige bronnen laat je het weg en meld je het.
 - Foto's: gebruik foto's van de eigenaar of foto's die al op de site staan. Neem geen foto's over van andere websites. Zet ze om met ImageMagick: `convert in -resize '1200x>' -quality 82 uploads/<slug>.webp`.
