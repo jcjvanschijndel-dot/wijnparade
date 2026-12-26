@@ -1,7 +1,6 @@
 // Volgbalk onderin: vraagt bezoekers De Wijnparade te volgen op Instagram.
 // Blokkeert niets, verschijnt na een paar seconden of wat scrollen, en komt niet
-// meer terug na wegklikken of als iemand al heeft bevestigd te volgen (wp-gate,
-// dezelfde sleutel als de volgvraag van de studiehulp en de wijnquiz).
+// meer terug na wegklikken of als iemand al heeft bevestigd te volgen (wp-gate).
 // Wordt bij de build in elke pagina gezet door inject-follow-bar.js.
 (function () {
   var KEY_GATE = 'wp-gate', KEY_BAR = 'wp-follow-bar';

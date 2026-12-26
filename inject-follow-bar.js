@@ -1,11 +1,13 @@
-// Zet de volgbalk (/follow-bar.js) in elke gepubliceerde HTML-pagina.
-// Draait als laatste stap in build.sh. Overslaan: de studiehulp en de wijnquiz
-// (die hebben hun eigen volgvraag), het CMS en mappen die niet gepubliceerd worden.
+// Zet de volgbalk (/follow-bar.js) in elke gepubliceerde HTML-pagina, ook de
+// studiehulp en de wijnquiz (die hadden eerder hun eigen blokkerende volgvraag,
+// maar dat is een "intrusive interstitial" waar Google niet blij mee is).
+// Draait als laatste stap in build.sh. Overslaan: het CMS en mappen die niet
+// gepubliceerd worden.
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
-const SKIP_DIRS = new Set(['.git', 'node_modules', 'admin', 'dist-en', 'uploads', 'content', 'studiehulp', 'wijnquiz', 'netlify', '.netlify', '.claude']);
+const SKIP_DIRS = new Set(['.git', 'node_modules', 'admin', 'dist-en', 'uploads', 'content', 'netlify', '.netlify', '.claude']);
 const TAG = '<script src="/follow-bar.js" defer></script>';
 
 let n = 0;
