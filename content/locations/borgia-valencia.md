@@ -4,16 +4,27 @@ type: wijnbar
 address: C/ dels Cavallers, 8, Ciutat Vella, 46001 València, Valencia, Spanje
 lat: 39.4767133
 lng: -0.377082
-description: Mooie wijnbar in het oude centrum van Valencia. Leuke plek om
-  verschillende mooie wijnen te kunnen proberen als je in Valencia bent. Hier
-  kan je diverse Spaanse wijnen proberen van betaalbaar tot topwijnen. Ze hebben
-  ook een menukaart met sublieme tapas en gerechtjes. Dit is dus een must visit
-  in Valencia voor de wijnliefhebber!
+description: >-
+  Wijnbar in het hart van het historische centrum van Valencia, vernoemd naar de
+  machtige Borgia-familie die oorspronkelijk uit de stad kwam. Het concept,
+  bedacht door Jordi Gil, draait om een lange gedeelde tafel in de stijl van een
+  middeleeuws banket, waaraan iedereen samen aanschuift.
+
+  Op de kaart staat een ruime selectie Spaanse wijnen, van toegankelijk tot
+  topwijnen, aangevuld met cocktails op basis van eigen recepturen en plankjes
+  met kaas en charcuterie. Een leuke plek om tijdens een bezoek aan Valencia
+  verschillende Spaanse wijnen naast elkaar te proeven, vlak bij de Catedral en
+  de wijk El Carmen.
 image: /uploads/borgia.webp
 website: https://www.borgiawinebar.com/
 description_en: >-
-  A lovely wine bar in the old centre of Valencia. A nice place to try lots of
-  good wines when you're in Valencia. You can taste a range of Spanish wines
-  here, from affordable to top wines. They also have a menu with sublime tapas
-  and small dishes. So this is a must-visit in Valencia for wine lovers!
+  A wine bar in the heart of Valencia's historic centre, named after the powerful
+  Borgia family who originally came from the city. The concept, created by Jordi
+  Gil, is built around one long shared table in the style of a medieval banquet,
+  where everyone sits together.
+
+  The menu offers a wide selection of Spanish wines, from affordable to top
+  bottles, alongside signature cocktails and boards of cheese and charcuterie. A
+  nice spot to taste a range of Spanish wines side by side when visiting
+  Valencia, close to the Cathedral and the El Carmen district.
 ---
