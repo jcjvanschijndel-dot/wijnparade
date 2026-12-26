@@ -96,17 +96,6 @@ h1{font-family:var(--head);font-size:clamp(28px,6vw,44px);line-height:1.1;margin
 .score{font-family:var(--head);font-size:56px;color:var(--wine);margin:4px 0}
 .back{font:inherit;background:none;border:0;color:var(--pink);font-weight:600;cursor:pointer;padding:6px 0}
 footer{margin-top:36px;font-size:13px;color:var(--muted)}
-#gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow:auto}
-#gate[hidden]{display:none}
-.gcard{max-width:520px;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
-.gcard h2{font-family:var(--head);font-size:clamp(22px,5vw,28px);line-height:1.15;margin:6px 0 12px;color:var(--wine);text-wrap:balance}
-.gcard p{margin:0 0 14px}
-.gcard .small{font-size:13px;color:var(--muted);margin:14px 0 0}
-.gbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font:inherit;font-weight:600;font-size:16px;padding:13px 18px;border-radius:12px;border:1px solid var(--pink);background:var(--pink);color:#fff;text-decoration:none;cursor:pointer;margin-top:6px}
-.gchk{display:flex;align-items:flex-start;gap:10px;margin:16px 0 14px;cursor:pointer}
-.gchk input{width:20px;height:20px;margin-top:2px;accent-color:var(--pink);flex:none}
-.gnext{width:100%;font:inherit;font-weight:600;font-size:16px;padding:13px 18px;border-radius:12px;border:1px solid var(--wine);background:var(--wine);color:var(--bg);cursor:pointer}
-.gnext:disabled{opacity:.4;cursor:default}
 .ig{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:14px;color:var(--muted)}
 .ig svg{flex:none;color:var(--pink)}
 .ig span{flex:1;min-width:0}
@@ -119,17 +108,6 @@ footer{margin-top:36px;font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
-<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt" hidden>
-<div class="gcard">
-<div class="eyebrow">de_wijnparade</div>
-<h2 id="gt">Welkom bij de studiehulp van De Wijnparade</h2>
-<p>Deze studiehulp is gratis. Ik vraag je maar één ding terug: volg De Wijnparade op Instagram. Daar deel ik wijntips, wijnkennis en wijn hotspots, en hoor je als eerste over nieuwe vragen.</p>
-<a class="gbtn" id="gfollow" href="https://www.instagram.com/de_wijnparade/" target="_blank" rel="noopener">Volg @de_wijnparade op Instagram</a>
-<label class="gchk"><input type="checkbox" id="gchk"><span>Ik volg De Wijnparade al</span></label>
-<button class="gnext" id="gnext" disabled>Verder naar de studiehulp</button>
-<p class="small">Het is een eerlijkheidsvraag: er wordt niets gecontroleerd. Je keuze wordt alleen in je eigen browser onthouden.</p>
-</div>
-</div>
 <div class="wrap">
 <nav class="topnav" aria-label="de_wijnparade">
 <div class="brand"><a href="https://wijn-parade.nl/">de_wijnparade</a> <span>studiehulp</span></div>
@@ -363,21 +341,10 @@ function result(){
  else if(h&&L().data[h]) start(h);
  else home();
 })();
-(function(){
- const g=document.getElementById("gate"),chk=document.getElementById("gchk"),nx=document.getElementById("gnext"),fl=document.getElementById("gfollow");
- let seen=false;
- try{seen=localStorage.getItem("wp-gate")==="1"}catch(e){}
- if(seen) return;
- g.hidden=false;
- let clicked=false;
- const upd=()=>{nx.disabled=!(clicked||chk.checked)};
- fl.addEventListener("click",()=>{clicked=true;upd()});
- chk.addEventListener("change",upd);
- nx.addEventListener("click",()=>{try{localStorage.setItem("wp-gate","1")}catch(e){} g.hidden=true});
-})();
 </script>
 <script>
 fetch("/content/locations/_index.json").then(r=>r.ok?r.json():null).then(d=>{if(Array.isArray(d)&&d.length){document.getElementById("loccount").textContent=d.length.toLocaleString("nl-NL")+" locaties"}}).catch(()=>{});
 </script>
+<script src="/follow-bar.js" defer></script>
 </body>
 </html>
