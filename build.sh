@@ -5,6 +5,7 @@
 node geocode-missing.js
 node build-quiz-from-sheet.js
 node build-wijnquiz.js
+node build-own-experience.js
 node build-indexes.js
 node build-en-site.js
 node inject-follow-bar.js

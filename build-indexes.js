@@ -9,6 +9,14 @@ const path = require('path');
 
 const CONTENT_DIR = path.join(__dirname, 'content');
 
+// Eigen ervaring per locatie (slug -> {rating, nl, en}), door build-own-experience.js
+// uit de sheet "Wijnparade locaties — eigen ervaring" gehaald. Ontbreekt het bestand
+// (sheet nog niet opgehaald), dan toont geen enkele locatie dit blok.
+let OWN_EXPERIENCE = {};
+try {
+  OWN_EXPERIENCE = JSON.parse(fs.readFileSync(path.join(__dirname, 'own-experience.json'), 'utf8'));
+} catch { /* bestand ontbreekt nog, geen probleem */ }
+
 // ============================================================
 // INSTAGRAM: volgknop in de header en volgblok onderaan elke pagina
 //   (zelfde HTML staat ook in de vaste pagina's zoals index.html)
@@ -299,6 +307,23 @@ const awardsBlock = (loc, lang) => {
         return `<li><strong>${esc(a.name)}</strong>${rest ? `<span>${rest}</span>` : ''}</li>`;
       }).join('')}</ul></div>`;
 };
+// Eigen ervaring van Hans (sheet via own-experience.json), als blok onder de beschrijving
+const ownExperienceBlock = (loc, lang) => {
+  const entry = OWN_EXPERIENCE[loc._id];
+  if (!entry) return '';
+  const text = (lang === 'en' ? entry.en : entry.nl) || entry.nl;
+  if (!text) return '';
+  const esc = x => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const rating = lang === 'en' ? String(entry.rating).replace(',', '.') : String(entry.rating).replace('.', ',');
+  const label = lang === 'en' ? "Hans's own experience" : 'Eigen ervaring van Hans';
+  return `<div class="own-experience">
+      <div class="own-experience-head">
+        <span class="own-experience-badge">${esc(rating)}</span>
+        <span class="own-experience-label">${esc(label)}</span>
+      </div>
+      <p class="own-experience-text">${esc(text)}</p>
+    </div>`;
+};
 function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typeLabel, city, seoTitle, h1, image, pageUrl, schema,
                               logoHref = '/wijnkaart', headExtra = '', headerExtra = '', afterHeader = '', beforeCard = '' }) {
   const t = LOC_TEXT[lang];
@@ -348,6 +373,11 @@ function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typ
     .info-value{font-size:1rem;color:var(--gray-900);line-height:1.8}
     .info-value p+p{margin-top:1em}
     .website-btn{display:inline-block;padding:0.75rem 1.5rem;background:var(--navy);color:#fff;text-decoration:none;border-radius:8px;font-weight:500;margin:1rem 0}
+    .own-experience{background:#eef2ff;border-left:4px solid var(--navy);border-radius:0 10px 10px 0;padding:1rem 1.1rem;margin-bottom:1.5rem}
+    .own-experience-head{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem}
+    .own-experience-badge{display:inline-flex;align-items:center;justify-content:center;min-width:2.4rem;height:2.4rem;padding:0 .4rem;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:.95rem;flex-shrink:0}
+    .own-experience-label{font-weight:600;color:var(--navy);font-size:.92rem}
+    .own-experience-text{font-size:.9rem;line-height:1.6;color:var(--gray-900);margin:0}
     @media(max-width:768px){.location-hero{height:250px}.location-map{height:300px}.loc-title{font-size:1.3rem}}
   </style>
 </head>
@@ -369,6 +399,7 @@ function renderLocationPage({ lang = 'nl', loc, name, description, metaDesc, typ
     <h1 class="loc-title">${h1 ? String(h1).replace(/&/g, '&amp;').replace(/</g, '&lt;') : `${name} — ${typeLabel}${city ? ` in ${city}` : ''}`}</h1>
     ${awardsBlock(loc, lang)}
     <div class="info-section"><div class="info-value">${String(description).split(/\n+/).map(p => `<p>${p}</p>`).join('')}</div></div>
+    ${ownExperienceBlock(loc, lang)}
     ${tasteBlock(loc, lang)}
     ${stayBlock(loc, lang)}
     ${loc.address || siteUrl(loc) ? `<div class="loc-address">
