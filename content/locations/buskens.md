@@ -4,17 +4,24 @@ type: wijnbar
 address: Berg en Dalseweg 33, 6522 BA Nijmegen
 lat: 51.8422808
 lng: 5.875155599999999
-description: Beste wijnbar van Nederland in 2024. En wat een wijnkaart, dat
-  maakt het bijna een opgaaf om hier heen te gaan. Maar no worries, daar helpt
-  het kundige personeel je wel bij! Veel bites and appetizers, en vergeet ook de
-  menukaart niet. Niet uitgebreid, maar wel steak tartare, snoekbaars en pulpo.
-  Meer hebben we niet nodig.
+description: >-
+  Wijnbar aan de Berg en Dalseweg in Nijmegen, met een wijnkaart die regelmatig
+  wisselt — reden genoeg om er vaker terug te komen. Het kundige personeel helpt
+  je graag door de kaart heen als het aanbod even overweldigt. Eigenaar Daan
+  Akkermans houdt de selectie bewust compact maar scherp gekozen.
+
+  Naast wijn serveert Buskens vooral bites en appetizers, aangevuld met een
+  kleine kaart: steak tartare, snoekbaars en pulpo. Niet uitgebreid, maar precies
+  genoeg voor een avond wijn drinken in Nijmegen.
 image: /uploads/buskens.webp
 website: buskensnijmegen.nl
 description_en: >-
-  Best wine bar in the Netherlands in 2024. And what a wine list: it almost
-  makes going here a challenge. But no worries, the knowledgeable staff will
-  help you out! Lots of bites and appetisers, and don't forget the menu either.
-  Not extensive, but there's steak tartare, pike-perch and octopus. We don't
-  need any more than that.
+  A wine bar on Berg en Dalseweg in Nijmegen, with a wine list that changes
+  regularly — reason enough to keep coming back. The knowledgeable staff are
+  happy to guide you through the list if the choice feels overwhelming. Owner
+  Daan Akkermans deliberately keeps the selection compact but sharply chosen.
+
+  Alongside wine, Buskens mainly serves bites and appetisers, plus a small menu:
+  steak tartare, pike-perch and octopus. Not extensive, but just enough for an
+  evening of wine in Nijmegen.
 ---
