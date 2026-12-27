@@ -2436,6 +2436,7 @@ if (!fs.existsSync(productsDir)) fs.mkdirSync(productsDir);
       ['Wijnwinkels</button>', 'Wine shops</button>'],
       ['Wijnhuizen</button>', 'Wineries</button>'],
       ['Overnachten</button>', 'Stay</button>'],
+      ['Proeverij boeken</button>', 'Book a tasting</button>'],
       [/<!-- REGIO-LINKS -->[\s\S]*?<!-- \/REGIO-LINKS -->/, enRegionListHtml],
       ['<script src="map.js"></script>', '<script src="/map.js"></script>'],
       footerLinksToEn,
